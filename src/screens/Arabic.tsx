@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { playRecording, sayBi, sfx, stopVoice } from '../audio'
 import { QURAN } from '../data'
-import { keys, RECITER, recording } from '../recitation'
+import { keys, RECITER, recording, wordAudio, WORDS_SOURCE } from '../recitation'
+import { AR_WORD_CSS, ArabicWords } from '../ui/ArabicWords'
 import { useStore } from '../store'
 import { Icon } from '../ui/icons'
 import { BiLabel, Page } from '../ui/kit'
@@ -62,13 +63,14 @@ export default function Arabic() {
   const nav = useNavigate()
   const [tab, setTab] = useState<Tab>('letters')
   const [lesson, setLesson] = useState<Lesson | null>(null)
-  const [big, setBig] = useState<{ text: string; name?: string; rec: string } | null>(null)
+  const [big, setBig] = useState<{ text: string; name?: string; src?: string } | null>(null)
   useEffect(() => () => stopVoice(), [])
 
   const tap = (text: string, rec: string, name?: string) => {
     sfx('pop')
-    setBig({ text, name, rec })
-    const src = recording(rec)
+    // a Qari recording added for this cell wins; otherwise the same word recited in the Quran, if it is one
+    const src = recording(rec) ?? wordAudio(text)
+    setBig({ text, name, src })
     if (src) playRecording(src)
   }
 
@@ -150,14 +152,15 @@ export default function Arabic() {
           <div className="card center pop-in" style={{ gap: 8, minWidth: 260 }} onClick={e => e.stopPropagation()}>
             <span className="arabic" style={{ fontSize: 'clamp(90px, 22vw, 170px)', lineHeight: 1.5, color: '#1E6B52' }}>{big.text}</span>
             {big.name && <span style={{ fontSize: 30, fontWeight: 800 }}>{big.name}</span>}
+            {!big.src && <span style={{ fontSize: 15, opacity: .7, maxWidth: 300, textAlign: 'center' }}>Read this with your parent or teacher. Its Qari recording has not been added yet</span>}
             <div className="row" style={{ justifyContent: 'center' }}>
-              {recording(big.rec) && <button className="btn mint" onClick={() => playRecording(recording(big.rec)!)}><Icon.speaker /> Listen</button>}
+              {big.src && <button className="btn mint" onClick={() => playRecording(big.src!)}><Icon.speaker /> Listen</button>}
               <button className="btn" onClick={() => { stopVoice(); setBig(null) }}>Done</button>
             </div>
           </div>
         </div>
       )}
-      <style>{ARABIC_CSS}</style>
+      <style>{ARABIC_CSS + AR_WORD_CSS}</style>
     </Page>
   )
 }
@@ -225,18 +228,22 @@ export function SurahReader() {
           </div>
           {!canPlay && <span style={{ fontSize: 14, opacity: .65 }}>Read with a parent or teacher. The Qari recording for this surah has not been added yet.</span>}
           {canPlay && <span style={{ fontSize: 13, opacity: .65 }}>Recitation: {RECITER.name}, from {RECITER.source}. The first listen needs the internet.</span>}
+          <span style={{ fontSize: 13, opacity: .65 }}>Tap any word to hear it on its own ({WORDS_SOURCE.name})</span>
         </div>
         {s.bismillah && <p className="arabic ayah" style={{ textAlign: 'center' }}>{QURAN.bismillah}</p>}
         {s.ayahs.map((a, i) => (
           <div key={a.n} id={`ayah-${i}`} style={{ borderTop: '2px dashed #E3E0D6', paddingTop: 6 }}>
-            <p className={`arabic ayah ${cur === i ? 'on' : ''}`}>{a.ar}<span className="ayah-no">{arNum(a.n)}</span></p>
+            <div className={`arabic ayah ${cur === i ? 'on' : ''}`} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '0 .2em' }}>
+              <ArabicWords text={a.ar} verse={[s.n, a.n]} className="" onTap={() => { run.current++; setPlaying(false); setCur(-1) }} />
+              <span className="ayah-no">{arNum(a.n)}</span>
+            </div>
             {settings.lang !== 'ur' && <p style={{ fontSize: 17, margin: '2px 8px', opacity: .85 }}>{a.n}. {a.en}</p>}
             {settings.lang !== 'en' && <p className="ur" style={{ fontSize: 18, margin: '2px 8px', opacity: .85 }}>{a.ur}</p>}
           </div>
         ))}
         <p style={{ fontSize: 12, opacity: .6, textAlign: 'center' }}>{QURAN.source}</p>
       </div>
-      <style>{ARABIC_CSS}</style>
+      <style>{ARABIC_CSS + AR_WORD_CSS}</style>
     </Page>
   )
 }

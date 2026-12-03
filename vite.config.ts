@@ -40,6 +40,12 @@ export default defineConfig({
             options: { cacheName: 'quran-recitation', expiration: { maxEntries: 800 }, cacheableResponse: { statuses: [0, 200] }, rangeRequests: true },
           },
           {
+            // single Quran words from Quran.com, kept once played for offline use
+            urlPattern: ({ url }) => url.hostname === 'audio.qurancdn.com' && url.pathname.endsWith('.mp3'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'quran-words', expiration: { maxEntries: 3000 }, cacheableResponse: { statuses: [0, 200] }, rangeRequests: true },
+          },
+          {
             urlPattern: ({ url }) => /\/(voice|songs)\/.+\.mp3$/.test(url.pathname),
             handler: 'CacheFirst',
             options: {

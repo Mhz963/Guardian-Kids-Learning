@@ -21,7 +21,11 @@ export default function Credits() {
       {sec('Animal sounds, Wikimedia Commons', SOUNDS.map(c => ({ what: c.what, who: `${c.author}, ${c.licence}`, src: c.source })))}
       {sec('Money pictures', NOTES.map(n => ({ what: `${n.en}${n.side ? ` (${n.side})` : ''}`, who: `${n.author}, ${n.licence}`, src: n.source || undefined })))}
       {sec('Rhyme and poem videos, played from these YouTube channels', channels.map(c => ({ what: c, who: `${POEMS.filter(p => p.channel === c).length} videos` })))}
-      {sec('Quran recitation', [{ what: 'Sheikh Mahmoud Khalil Al-Husary (teaching style)', who: 'EveryAyah.com', src: 'https://everyayah.com' }])}
+      {sec('Quran recitation', [
+        { what: 'Sheikh Mahmoud Khalil Al-Husary (teaching style)', who: 'EveryAyah.com', src: 'https://everyayah.com' },
+        { what: 'Single words of the Quran, word by word', who: 'Quran.com', src: 'https://quran.com' },
+        { what: 'Duas for waking up, sleeping, leaving the home and the washroom', who: 'Hisn al-Muslim', src: 'https://www.hisnmuslim.com' },
+      ])}
     </div>
   )
 }
