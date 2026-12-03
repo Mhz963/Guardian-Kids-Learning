@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import Art from '../art'
 import { say, sayBi, sfx, stopVoice, type Lang } from '../audio'
 import { EVERYDAY, NUMBERS, type Bi, type Opposite, type OppSide, type MoneyItem } from '../data'
 import Noor from '../noor/Noor'
+import { BanknoteViewer, hasBanknotes } from './Banknotes'
 import { useStore } from '../store'
 import { Icon } from '../ui/icons'
 import { BiLabel, Page, Tile, useReward } from '../ui/kit'
@@ -325,7 +326,7 @@ export function MathsScreen() {
 export function MoneyPic({ m, size = 120 }: { m: MoneyItem; size?: number }) {
   if (m.kind === 'coin') {
     return (
-      <svg viewBox="0 0 100 100" width={size} height={size} role="img" aria-label={m.label}>
+      <svg viewBox="0 0 100 100" width={size >= 1000 ? '100%' : size} height={size >= 1000 ? undefined : size} role="img" aria-label={m.label}>
         <circle cx="50" cy="52" r="44" fill="#00000018" />
         <circle cx="50" cy="48" r="44" fill={m.color} stroke="#2B3550" strokeWidth="3" />
         <circle cx="50" cy="48" r="36" fill="none" stroke="#2B3550" strokeWidth="1.5" strokeDasharray="3 3" opacity=".5" />
@@ -334,13 +335,48 @@ export function MoneyPic({ m, size = 120 }: { m: MoneyItem; size?: number }) {
     )
   }
   return (
-    <svg viewBox="0 0 180 100" width={size * 1.6} height={size * 0.9} role="img" aria-label={m.label}>
+    <svg viewBox="0 0 180 100" width={size >= 1000 ? '100%' : size * 1.6} height={size >= 1000 ? undefined : size * 0.9} role="img" aria-label={m.label}>
       <rect x="6" y="12" width="168" height="80" rx="10" fill="#00000018" />
       <rect x="4" y="8" width="168" height="80" rx="10" fill={m.color} stroke="#2B3550" strokeWidth="3" />
       <rect x="14" y="18" width="148" height="60" rx="6" fill="none" stroke="#2B3550" strokeWidth="1.5" opacity=".4" />
       <circle cx="130" cy="48" r="20" fill="#FFFFFF66" stroke="#2B3550" strokeWidth="1.5" opacity=".7" />
       <text x="60" y="57" textAnchor="middle" fontSize={m.label.length > 5 ? 21 : 28} fontWeight="900" fill="#2B3550" fontFamily="inherit">{m.label}</text>
     </svg>
+  )
+}
+
+/** Notes and coins one at a time, drawn large, moved left and right with the arrows or a swipe. */
+function BigMoney({ list }: { list: MoneyItem[] }) {
+  const { settings, bumpProgress } = useStore()
+  const [i, setI] = useState(0)
+  const touch = useRef<number | null>(null)
+  const m = list[i]
+  useEffect(() => { if (m) { sayBi(m, settings.lang); bumpProgress(`money:${m.kind}s`) } }, [i]) // eslint-disable-line react-hooks/exhaustive-deps
+  if (!m) return null
+  const go = (d: number) => { sfx('page'); setI((i + d + list.length) % list.length) }
+  const big = m.kind === 'coin' ? 'min(62vw, 340px)' : 'min(74vw, 760px)'
+  return (
+    <div className="center" style={{ gap: 12 }}>
+      <div className="row" style={{ justifyContent: 'center', alignItems: 'center', gap: 8, flexWrap: 'nowrap', width: '100%' }}>
+        <button className="btn white" onClick={() => go(-1)} aria-label="Previous" style={{ flex: 'none', padding: '10px 12px' }}><Icon.back /></button>
+        <div key={m.id} className="card pop-in center" style={{ flex: 1, minWidth: 0, maxWidth: 800, minHeight: 'min(50vw, 420px)', padding: 10 }}
+          onTouchStart={e => { touch.current = e.touches[0].clientX }}
+          onTouchEnd={e => { if (touch.current == null) return; const dx = e.changedTouches[0].clientX - touch.current; touch.current = null; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1) }}>
+          <div style={{ width: big }}><MoneyPic m={m} size={1000} /></div>
+        </div>
+        <button className="btn" onClick={() => go(1)} aria-label="Next" style={{ flex: 'none', padding: '10px 12px' }}><Icon.next /></button>
+      </div>
+      <BiLabel en={m.en} ur={m.ur} size={28} />
+      <span style={{ fontWeight: 800, opacity: .6 }}>{i + 1} / {list.length}</span>
+      <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', justifyContent: 'center', maxWidth: 800 }}>
+        {list.map((x, k) => (
+          <button key={x.id} onClick={() => { sfx('tap', 0.4); setI(k) }} aria-label={x.en}
+            style={{ padding: 3, borderRadius: 10, background: '#fff', border: `3px solid ${k === i ? '#1B2A4A' : '#fff'}`, boxShadow: '0 2px 0 rgba(0,0,0,.12)' }}>
+            <MoneyPic m={x} size={x.kind === 'coin' ? 34 : 24} />
+          </button>
+        ))}
+      </div>
+    </div>
   )
 }
 
@@ -388,12 +424,12 @@ function MoneyGame({ list }: { list: MoneyItem[] }) {
 
 export function MoneyScreen() {
   const { settings, setSettings, bumpProgress } = useStore()
-  const [tab, setTab] = useState<'learn' | 'count'>('learn')
+  const [tab, setTab] = useState<'big' | 'learn' | 'count'>('big')
   const [open, setOpen] = useState<MoneyItem | null>(null)
   const list = EVERYDAY.money[settings.currency] ?? EVERYDAY.money.pkr
   return (
     <Page title="Money" titleUr="پیسے" bg="home" back="/home">
-      <Tabs tabs={[['learn', 'Coins and notes', 'سکے اور نوٹ'], ['count', 'Count the money', 'پیسے گنو']]} value={tab} onPick={setTab} />
+      <Tabs tabs={[['big', 'See them big', 'بڑے کر کے دیکھیں'], ['learn', 'Coins and notes', 'سکے اور نوٹ'], ['count', 'Count the money', 'پیسے گنو']]} value={tab} onPick={setTab} />
       <div className="row" style={{ justifyContent: 'center', marginBottom: 12, gap: 6 }}>
         {(['pkr', 'gbp'] as const).map(c => (
           <button key={c} className={`pill ${settings.currency === c ? 'on' : ''}`} style={{ fontSize: 15, padding: '4px 12px' }} onClick={() => { sfx('tap'); setSettings({ currency: c }) }}>
@@ -401,6 +437,7 @@ export function MoneyScreen() {
           </button>
         ))}
       </div>
+      {tab === 'big' && (hasBanknotes ? <BanknoteViewer prefer={settings.currency} /> : <BigMoney key={settings.currency} list={list} />)}
       {tab === 'learn' && (
         <div className="grid">
           {list.map(m => (

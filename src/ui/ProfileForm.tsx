@@ -68,7 +68,7 @@ export default function ProfileForm({ initial, onDone, onCancel }: { initial?: P
         </div>
         <div>
           <div className="h2" style={{ margin: 0 }}>{initial ? 'Edit profile' : 'Add a child'}</div>
-          <div style={{ fontSize: 22, fontWeight: 800, opacity: name ? 1 : .4 }}>{name || 'Your name'}{age ? `, ${age}` : ''}</div>
+          <div style={{ fontSize: 22, fontWeight: 800, opacity: name ? 1 : .4 }}>{name || 'Your name'}{age ? `, ${age} years` : ''}</div>
         </div>
       </div>
 
@@ -87,10 +87,10 @@ export default function ProfileForm({ initial, onDone, onCancel }: { initial?: P
       </div>
 
       <div style={label}>
-        Age
+        Age (years)
         <div className="row" style={{ gap: 6 }}>
           {AGES.map(a => (
-            <button key={a} className={`pill ${age === a ? 'on' : ''}`} style={{ minWidth: 52, justifyContent: 'center' }} onClick={() => pickAge(a)}>{a}</button>
+            <button key={a} className={`pill ${age === a ? 'on' : ''}`} style={{ minWidth: 52, justifyContent: 'center' }} onClick={() => pickAge(a)}>{a} years</button>
           ))}
         </div>
         <span style={{ fontSize: 15, fontWeight: 600, opacity: .7 }}>

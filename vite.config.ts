@@ -29,10 +29,16 @@ export default defineConfig({
       workbox: {
         // The app itself is precached; sounds are cached the first time they play, so a web visit
         // does not download every clip up front. (The Android app bundles everything anyway.)
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}', 'sfx/*.mp3', 'music/*.mp3'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,jpeg,webp,woff2,json}', 'sfx/*.mp3', 'music/*.mp3', 'assets/*.mp3'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallback: 'index.html',
         runtimeCaching: [
+          {
+            // Quran recitation streamed from EveryAyah: keep each verse once played, for offline use
+            urlPattern: ({ url }) => url.hostname === 'everyayah.com' && url.pathname.endsWith('.mp3'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'quran-recitation', expiration: { maxEntries: 800 }, cacheableResponse: { statuses: [0, 200] }, rangeRequests: true },
+          },
           {
             urlPattern: ({ url }) => /\/(voice|songs)\/.+\.mp3$/.test(url.pathname),
             handler: 'CacheFirst',

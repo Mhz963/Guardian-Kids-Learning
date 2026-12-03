@@ -20,21 +20,41 @@ export default function Numbers() {
 
   return (
     <Page title="Numbers" titleUr="گنتی" bg="sky" back="/home">
-      <div className="row" style={{ justifyContent: 'center', marginBottom: 16 }}>
+      <div className="row num-actions" style={{ justifyContent: 'center', marginBottom: 16 }}>
         <button className="btn mint" onClick={() => nav('/games/count')}><Icon.star /> Count game</button>
         <button className="btn" onClick={() => nav('/trace/num/0')}><Icon.pencil /> Trace numbers</button>
         <button className="btn sky" onClick={() => nav('/songs')}><Icon.play /> Counting songs</button>
       </div>
       {sel !== null && <CountView n={sel} max={max} onChange={setSel} onClose={() => setSel(null)} />}
-      <div className="grid small" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(96px, 1fr))' }}>
+      <div className="grid small num-grid">
         {list.map((x, k) => (
-          <button key={x.n} className="tile pop-in" style={{ minHeight: 110, background: TINTS[k % TINTS.length], animationDelay: `${Math.min(k, 30) * 12}ms` }}
+          <button key={x.n} className="tile pop-in num-tile" style={{ background: TINTS[k % TINTS.length], animationDelay: `${Math.min(k, 30) * 12}ms` }}
             onClick={() => { sfx('pop'); setSel(x.n) }}>
-            <span style={{ fontSize: 44, fontWeight: 800, lineHeight: 1 }}>{x.n}</span>
-            {settings.lang !== 'en' && <span className="ur" style={{ fontSize: 22, lineHeight: 1.6 }}>{urDigits(x.n)}</span>}
+            <span className="num-big">{x.n}</span>
+            {settings.lang !== 'en' && <span className="ur num-ur">{urDigits(x.n)}</span>}
           </button>
         ))}
       </div>
+      <style>{`
+        .grid.small.num-grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+        .num-tile { min-height: 110px; }
+        .num-big { font-size: 44px; font-weight: 800; line-height: 1; }
+        .num-ur { font-size: 22px; line-height: 1.6; }
+        .count-n { font-size: 110px; }
+        .count-ur { font-size: 80px; }
+        @media (max-width: 600px) {
+          .num-actions { gap: 8px; flex-wrap: wrap; }
+          .num-actions .btn { font-size: 15px; padding: 8px 14px; min-height: 0; }
+          .num-actions .btn svg { width: 20px; height: 20px; }
+          .grid.small.num-grid { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 8px; }
+          .tile.num-tile { min-height: 72px; padding: 4px; border-radius: 18px; }
+          .num-big { font-size: 30px; }
+          .num-ur { font-size: 16px; line-height: 1.4; }
+          .count-n { font-size: 72px; }
+          .count-ur { font-size: 54px; }
+          .count-card .btn { padding: 8px 14px; font-size: 16px; }
+        }
+      `}</style>
     </Page>
   )
 }
@@ -69,10 +89,10 @@ function CountView({ n, max, onChange, onClose }: { n: number; max: number; onCh
 
   return (
     <div className="overlay" onClick={onClose}>
-      <div className="card center pop-in" style={{ maxWidth: 720, gap: 8 }} onClick={e => e.stopPropagation()}>
+      <div className="card center pop-in count-card" style={{ maxWidth: 720, gap: 8 }} onClick={e => e.stopPropagation()}>
         <div className="row" style={{ justifyContent: 'center', gap: 24 }}>
-          <span style={{ fontSize: 110, fontWeight: 800, lineHeight: 1, color: '#3FA3DD' }}>{n}</span>
-          {settings.lang !== 'en' && <span className="ur" style={{ fontSize: 80, lineHeight: 1.5, color: '#2E8B6A' }}>{urDigits(n)}</span>}
+          <span className="count-n" style={{ fontWeight: 800, lineHeight: 1, color: '#3FA3DD' }}>{n}</span>
+          {settings.lang !== 'en' && <span className="ur count-ur" style={{ lineHeight: 1.5, color: '#2E8B6A' }}>{urDigits(n)}</span>}
         </div>
         {item && (
           <div className="row" style={{ justifyContent: 'center', fontSize: 26, fontWeight: 800 }}>

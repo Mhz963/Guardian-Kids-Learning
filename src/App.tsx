@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo } from 'react'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { ART_IDS } from './art'
-import { playMusic, unlockAudio } from './audio'
+import { playMusic, stopMusic, unlockAudio } from './audio'
 import Noor from './noor/Noor'
 import { StoreProvider, useStore } from './store'
 import { CelebrationLayer } from './ui/kit'
@@ -59,6 +59,7 @@ function MusicDirector() {
   useEffect(() => {
     const p = loc.pathname
     if (p.startsWith('/songs/') || p.startsWith('/music')) return
+    if (p.startsWith('/poems/')) { stopMusic(); return } // the rhyme video has its own sound
     playMusic(p.startsWith('/stories') || p.startsWith('/poems') ? 'story-loop' : 'theme-loop')
   }, [loc.pathname])
   return null

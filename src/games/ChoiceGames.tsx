@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import Art from '../art'
+import { animalSound, playAnimal } from '../animalSounds'
 import { say, sayBi, type Lang } from '../audio'
 import { allItems, COLOURS, NUMBERS, PHONICS, QAIDA, sample, SHAPES, shuffle, WORLD } from '../data'
 import { useStore } from '../store'
@@ -86,16 +87,21 @@ export function FindGame() {
 
 /* ---------------- Animal sounds ---------------- */
 export function SoundsGame() {
-  const pool = allItems().filter(i => i.sound_en)
+  // Real recorded animal voices where we have them; otherwise the spoken sound word.
+  const real = allItems().filter(i => animalSound(i.id))
+  const useReal = real.length >= 4
+  const pool = useReal ? real : allItems().filter(i => i.sound_en)
   return (
-    <ChoiceGame title="Who says that?" titleUr="یہ کون بولتا ہے؟" bg="farm" activity="game:sounds" make={n => {
+    <ChoiceGame title={useReal ? 'Who makes this sound?' : 'Who says that?'} titleUr="یہ کون بولتا ہے؟" bg="farm" activity="game:sounds" make={n => {
       if (pool.length < n) return null
       const ch = sample(pool, n)
       const ans = ch[0]
       return {
         key: ans.id + Math.random(), answer: ans.id,
-        prompt: () => say([`Who says ${ans.sound_en}?`, 'en']),
-        promptView: <span style={{ fontSize: 34, fontWeight: 800 }}>Who says "{ans.sound_en}"?</span>,
+        prompt: useReal ? () => playAnimal(ans.id) : () => say([`Who says ${ans.sound_en}?`, 'en']),
+        promptView: useReal
+          ? <span style={{ fontSize: 30, fontWeight: 800 }}>Listen. Who makes this sound?</span>
+          : <span style={{ fontSize: 34, fontWeight: 800 }}>Who says "{ans.sound_en}"?</span>,
         choices: shuffle(ch).map(c => ({ id: c.id, view: <Art id={c.art} size={120} />, say: () => say([c.en, 'en']) })),
       }
     }} />

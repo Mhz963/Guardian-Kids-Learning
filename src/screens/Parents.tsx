@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Avatar from '../ui/Avatar'
+import Credits from '../ui/Credits'
 import { sfx } from '../audio'
 import { BANDS, today, useStore, type LangMode, type Profile } from '../store'
 import { Icon } from '../ui/icons'
@@ -82,8 +83,9 @@ function Dashboard() {
           </p>
           <p style={{ margin: 0, fontSize: 18 }}>Made by Guardian Angel, the team behind cssguardianangel.com.</p>
           <p style={{ margin: 0, fontSize: 16, opacity: .75 }}>
-            Songs: traditional rhymes are public domain; Urdu poems by Allama Muhammad Iqbal and Ismail Merathi are public domain; all music, art and other songs are Guardian Kids originals.
+            Rhymes and poems play the original videos from their YouTube channels, which are named under each video, and need the internet. Animal sounds and banknote pictures come from Wikimedia Commons under free licences (see Credits). Recitation is by Sheikh Mahmoud Khalil Al-Husary from EveryAyah.com. All other music, art and songs are Guardian Kids originals.
           </p>
+          <Credits />
           <div className="row">
             {!confirmReset
               ? <button className="btn white" onClick={() => setConfirmReset(true)}>Reset all data</button>

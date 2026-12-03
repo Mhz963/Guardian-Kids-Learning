@@ -9,8 +9,23 @@ for (const [path, src] of Object.entries(files)) {
   BY_KEY[key] = src
 }
 
-/** URL of a recording, or undefined when it has not been added yet. */
-export const recording = (key: string): string | undefined => BY_KEY[key.toLowerCase()]
+/* Surah recitation: Sheikh Mahmoud Khalil Al-Husary, Muallim (teaching) style, verse by verse, streamed from
+ * EveryAyah.com. The service worker keeps each verse after its first play so it works offline afterwards.
+ * A local file in src/recitation/ with the same key always wins. */
+export const RECITER = { name: 'Sheikh Mahmoud Khalil Al-Husary (teaching style)', source: 'EveryAyah.com', base: 'https://everyayah.com/data/Husary_Muallim_128kbps/' }
+
+function streamed(key: string): string | undefined {
+  const m = /^surah_(\d{3})_(\d{3})$/.exec(key)
+  if (m) return `${RECITER.base}${m[1]}${m[2]}.mp3`
+  if (key === 'bismillah') return `${RECITER.base}001001.mp3`
+  return undefined
+}
+
+/** URL of a recording, or undefined when there is none. */
+export const recording = (key: string): string | undefined => BY_KEY[key.toLowerCase()] ?? streamed(key.toLowerCase())
+/** True when the recording is streamed from the internet (not bundled). */
+export const isStreamed = (key: string) => !BY_KEY[key.toLowerCase()] && !!streamed(key.toLowerCase())
+
 
 const pad = (n: number) => String(n).padStart(3, '0')
 export const keys = {

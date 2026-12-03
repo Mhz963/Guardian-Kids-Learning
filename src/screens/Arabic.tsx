@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { playRecording, sayBi, sfx, stopVoice } from '../audio'
 import { QURAN } from '../data'
-import { keys, recording } from '../recitation'
+import { keys, RECITER, recording } from '../recitation'
 import { useStore } from '../store'
 import { Icon } from '../ui/icons'
 import { BiLabel, Page } from '../ui/kit'
@@ -186,6 +186,7 @@ export function SurahReader() {
   useEffect(() => { if (s) bumpProgress(`quran:${s.n}`) }, [s?.n]) // eslint-disable-line react-hooks/exhaustive-deps
   if (!s) return <Page title="Surah" back="/arabic"><div className="card">Not found.</div></Page>
 
+  // a whole-surah file is only used when one was added locally; otherwise verse by verse
   const whole = recording(keys.surah(s.n))
   const perAyah = s.ayahs.every(a => recording(keys.ayah(s.n, a.n)))
   const canPlay = !!whole || perAyah
@@ -223,6 +224,7 @@ export function SurahReader() {
             {playing && <button className="btn white" onClick={stop}><Icon.pause /> Stop</button>}
           </div>
           {!canPlay && <span style={{ fontSize: 14, opacity: .65 }}>Read with a parent or teacher. The Qari recording for this surah has not been added yet.</span>}
+          {canPlay && <span style={{ fontSize: 13, opacity: .65 }}>Recitation: {RECITER.name}, from {RECITER.source}. The first listen needs the internet.</span>}
         </div>
         {s.bismillah && <p className="arabic ayah" style={{ textAlign: 'center' }}>{QURAN.bismillah}</p>}
         {s.ayahs.map((a, i) => (

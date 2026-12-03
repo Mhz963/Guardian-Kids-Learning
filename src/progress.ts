@@ -15,7 +15,7 @@ export function sections(): Section[] {
     { id: 'world', en: 'My World', ur: 'میری دنیا', art: 'elephant', color: '#D9CCF5', items: WORLD.map(c => ({ key: `world:${c.id}`, art: c.items.find(i => i.art)?.art, label: c.en })) },
     { id: 'stories', en: 'Stories', ur: 'کہانیاں', art: 'moon', color: '#C9E4F6', items: STORIES.filter(s => s.cat !== 'prophets').map(s => ({ key: `story:${s.id}`, art: s.cover_art, label: s.title_en })) },
     { id: 'prophets', en: 'Prophet Stories', ur: 'انبیاء کے قصے', art: 'mosque', color: '#BFE8C8', islamic: true, items: STORIES.filter(s => s.cat === 'prophets').map(s => ({ key: `story:${s.id}`, art: s.cover_art, label: s.title_en })) },
-    { id: 'poems', en: 'Poems', ur: 'نظمیں', art: 'butterfly', color: '#F5C3E0', items: POEMS.map(p => ({ key: `poem:${p.id}`, art: p.art[0], label: p.title_en })) },
+    { id: 'poems', en: 'Rhymes and Poems', ur: 'نظمیں', art: 'butterfly', color: '#F5C3E0', items: POEMS.map(p => ({ key: `poem:${p.id}`, art: p.art, label: p.lang === 'ur' ? (p.title_ur ?? p.title_en) : p.title_en })) },
     { id: 'songs', en: 'Songs', ur: 'گیت', art: 'star', color: '#FFE7A8', items: SONGS.map(s => ({ key: `song:${s.id}`, art: s.scene.art[0], label: s.title_en })) },
     { id: 'habits', en: 'Good Habits', ur: 'اچھی عادتیں', art: 'toothbrush', color: '#8FDCC2', items: HABITS.map(h => ({ key: `habit:${h.id}`, art: h.art ?? h.steps[0]?.art, label: h.en })) },
     { id: 'duas', en: 'Duas', ur: 'دعائیں', art: 'mosque', color: '#BFE8C8', islamic: true, items: ISLAMIC.duas.map(d => ({ key: `dua:${d.id}`, art: d.art, label: d.title_en })) },

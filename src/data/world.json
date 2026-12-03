@@ -12,7 +12,8 @@
     "ur": "بلی",
     "roman": "billi",
     "art": "cat",
-    "sound_en": "meow"
+    "sound_en": "meow",
+    "group": "farm"
    },
    {
     "id": "dog",
@@ -20,7 +21,8 @@
     "ur": "کتا",
     "roman": "kutta",
     "art": "dog",
-    "sound_en": "woof woof"
+    "sound_en": "woof woof",
+    "group": "farm"
    },
    {
     "id": "cow",
@@ -28,7 +30,8 @@
     "ur": "گائے",
     "roman": "gaaye",
     "art": "cow",
-    "sound_en": "moo"
+    "sound_en": "moo",
+    "group": "farm"
    },
    {
     "id": "goat",
@@ -36,7 +39,8 @@
     "ur": "بکری",
     "roman": "bakri",
     "art": "goat",
-    "sound_en": "maa"
+    "sound_en": "maa",
+    "group": "farm"
    },
    {
     "id": "sheep",
@@ -44,7 +48,8 @@
     "ur": "بھیڑ",
     "roman": "bher",
     "art": "sheep",
-    "sound_en": "baa"
+    "sound_en": "baa",
+    "group": "farm"
    },
    {
     "id": "horse",
@@ -52,7 +57,8 @@
     "ur": "گھوڑا",
     "roman": "ghora",
     "art": "horse",
-    "sound_en": "neigh"
+    "sound_en": "neigh",
+    "group": "farm"
    },
    {
     "id": "ox",
@@ -60,21 +66,24 @@
     "ur": "بیل",
     "roman": "bail",
     "art": "ox",
-    "sound_en": "moo"
+    "sound_en": "moo",
+    "group": "farm"
    },
    {
     "id": "camel",
     "en": "camel",
     "ur": "اونٹ",
     "roman": "oont",
-    "art": "camel"
+    "art": "camel",
+    "group": "farm"
    },
    {
     "id": "yak",
     "en": "yak",
     "ur": "یاک",
     "roman": "yaak",
-    "art": "yak"
+    "art": "yak",
+    "group": "farm"
    },
    {
     "id": "hen",
@@ -82,77 +91,43 @@
     "ur": "مرغی",
     "roman": "murghi",
     "art": "hen",
-    "sound_en": "cluck cluck"
-   },
-   {
-    "id": "duck",
-    "en": "duck",
-    "ur": "بطخ",
-    "roman": "batakh",
-    "art": "duck",
-    "sound_en": "quack quack"
-   },
-   {
-    "id": "bird",
-    "en": "bird",
-    "ur": "چڑیا",
-    "roman": "chiriya",
-    "art": "bird",
-    "sound_en": "tweet tweet"
-   },
-   {
-    "id": "crow",
-    "en": "crow",
-    "ur": "کوا",
-    "roman": "kawwa",
-    "art": "crow",
-    "sound_en": "caw caw"
-   },
-   {
-    "id": "parrot",
-    "en": "parrot",
-    "ur": "طوطا",
-    "roman": "tota",
-    "art": "parrot",
-    "sound_en": "squawk"
-   },
-   {
-    "id": "owl",
-    "en": "owl",
-    "ur": "الو",
-    "roman": "ullu",
-    "art": "owl",
-    "sound_en": "hoo hoo"
-   },
-   {
-    "id": "dove",
-    "en": "dove",
-    "ur": "فاختہ",
-    "roman": "faakhta",
-    "art": "dove",
-    "sound_en": "coo coo"
-   },
-   {
-    "id": "peacock",
-    "en": "peacock",
-    "ur": "مور",
-    "roman": "mor",
-    "art": "peacock"
+    "sound_en": "cluck cluck",
+    "group": "farm"
    },
    {
     "id": "rabbit",
     "en": "rabbit",
     "ur": "خرگوش",
     "roman": "khargosh",
-    "art": "rabbit"
+    "art": "rabbit",
+    "group": "farm"
    },
    {
-    "id": "mouse",
-    "en": "mouse",
-    "ur": "چوہا",
-    "roman": "chooha",
-    "art": "mouse",
-    "sound_en": "squeak"
+    "id": "donkey",
+    "en": "donkey",
+    "ur": "گدھا",
+    "roman": "gadha",
+    "art": "donkey",
+    "sound_en": "hee haw",
+    "group": "farm"
+   },
+   {
+    "id": "buffalo",
+    "en": "buffalo",
+    "ur": "بھینس",
+    "roman": "bhains",
+    "art": "buffalo",
+    "sound_en": "moo",
+    "group": "farm"
+   },
+   {
+    "id": "chick",
+    "en": "chick",
+    "ur": "چوزہ",
+    "roman": "chooza",
+    "art": "chick",
+    "sound_en": "cheep cheep",
+    "group": "farm"
    },
    {
     "id": "lion",
@@ -160,7 +135,8 @@
     "ur": "شیر",
     "roman": "sher",
     "art": "lion",
-    "sound_en": "roar"
+    "sound_en": "roar",
+    "group": "wild"
    },
    {
     "id": "tiger",
@@ -168,7 +144,8 @@
     "ur": "باگھ",
     "roman": "baagh",
     "art": "tiger",
-    "sound_en": "grrr"
+    "sound_en": "grrr",
+    "group": "wild"
    },
    {
     "id": "elephant",
@@ -176,7 +153,8 @@
     "ur": "ہاتھی",
     "roman": "haathi",
     "art": "elephant",
-    "sound_en": "toot toot"
+    "sound_en": "toot toot",
+    "group": "wild"
    },
    {
     "id": "monkey",
@@ -184,7 +162,8 @@
     "ur": "بندر",
     "roman": "bandar",
     "art": "monkey",
-    "sound_en": "ooh ooh aah aah"
+    "sound_en": "ooh ooh aah aah",
+    "group": "wild"
    },
    {
     "id": "bear",
@@ -192,35 +171,40 @@
     "ur": "ریچھ",
     "roman": "reechh",
     "art": "bear",
-    "sound_en": "grrr"
+    "sound_en": "grrr",
+    "group": "wild"
    },
    {
     "id": "giraffe",
     "en": "giraffe",
     "ur": "زرافہ",
     "roman": "zaraafa",
-    "art": "giraffe"
+    "art": "giraffe",
+    "group": "wild"
    },
    {
     "id": "zebra",
     "en": "zebra",
     "ur": "زیبرا",
     "roman": "zebra",
-    "art": "zebra"
+    "art": "zebra",
+    "group": "wild"
    },
    {
     "id": "deer",
     "en": "deer",
     "ur": "ہرن",
     "roman": "hiran",
-    "art": "deer"
+    "art": "deer",
+    "group": "wild"
    },
    {
     "id": "fox",
     "en": "fox",
     "ur": "لومڑی",
     "roman": "lomri",
-    "art": "fox"
+    "art": "fox",
+    "group": "wild"
    },
    {
     "id": "wolf",
@@ -228,22 +212,65 @@
     "ur": "بھیڑیا",
     "roman": "bheriya",
     "art": "wolf",
-    "sound_en": "awoo"
+    "sound_en": "awoo",
+    "group": "wild"
    },
    {
-    "id": "frog",
-    "en": "frog",
-    "ur": "مینڈک",
-    "roman": "meindak",
-    "art": "frog",
-    "sound_en": "ribbit"
+    "id": "panda",
+    "en": "panda",
+    "ur": "پانڈا",
+    "roman": "panda",
+    "art": "panda",
+    "group": "wild"
    },
    {
-    "id": "turtle",
-    "en": "turtle",
-    "ur": "کچھوا",
-    "roman": "kachhwa",
-    "art": "turtle"
+    "id": "hippo",
+    "en": "hippo",
+    "ur": "دریائی گھوڑا",
+    "roman": "daryai ghora",
+    "art": "hippo",
+    "group": "wild"
+   },
+   {
+    "id": "rhino",
+    "en": "rhino",
+    "ur": "گینڈا",
+    "roman": "gainda",
+    "art": "rhino",
+    "group": "wild"
+   },
+   {
+    "id": "kangaroo",
+    "en": "kangaroo",
+    "ur": "کینگرو",
+    "roman": "kangaroo",
+    "art": "kangaroo",
+    "group": "wild"
+   },
+   {
+    "id": "koala",
+    "en": "koala",
+    "ur": "کوالا",
+    "roman": "koala",
+    "art": "koala",
+    "group": "wild"
+   },
+   {
+    "id": "squirrel",
+    "en": "squirrel",
+    "ur": "گلہری",
+    "roman": "gilehri",
+    "art": "squirrel",
+    "group": "wild"
+   },
+   {
+    "id": "mouse",
+    "en": "mouse",
+    "ur": "چوہا",
+    "roman": "chooha",
+    "art": "mouse",
+    "sound_en": "squeak",
+    "group": "wild"
    },
    {
     "id": "snake",
@@ -251,7 +278,126 @@
     "ur": "سانپ",
     "roman": "saanp",
     "art": "snake",
-    "sound_en": "hiss"
+    "sound_en": "hiss",
+    "group": "wild"
+   },
+   {
+    "id": "crocodile",
+    "en": "crocodile",
+    "ur": "مگرمچھ",
+    "roman": "magarmachh",
+    "art": "crocodile",
+    "group": "wild"
+   },
+   {
+    "id": "bat",
+    "en": "bat",
+    "ur": "چمگادڑ",
+    "roman": "chamgadar",
+    "art": "night_bat",
+    "group": "wild"
+   },
+   {
+    "id": "bird",
+    "en": "bird",
+    "ur": "چڑیا",
+    "roman": "chiriya",
+    "art": "bird",
+    "sound_en": "tweet tweet",
+    "group": "birds"
+   },
+   {
+    "id": "crow",
+    "en": "crow",
+    "ur": "کوا",
+    "roman": "kawwa",
+    "art": "crow",
+    "sound_en": "caw caw",
+    "group": "birds"
+   },
+   {
+    "id": "parrot",
+    "en": "parrot",
+    "ur": "طوطا",
+    "roman": "tota",
+    "art": "parrot",
+    "sound_en": "squawk",
+    "group": "birds"
+   },
+   {
+    "id": "owl",
+    "en": "owl",
+    "ur": "الو",
+    "roman": "ullu",
+    "art": "owl",
+    "sound_en": "hoo hoo",
+    "group": "birds"
+   },
+   {
+    "id": "dove",
+    "en": "dove",
+    "ur": "فاختہ",
+    "roman": "faakhta",
+    "art": "dove",
+    "sound_en": "coo coo",
+    "group": "birds"
+   },
+   {
+    "id": "peacock",
+    "en": "peacock",
+    "ur": "مور",
+    "roman": "mor",
+    "art": "peacock",
+    "group": "birds"
+   },
+   {
+    "id": "duck",
+    "en": "duck",
+    "ur": "بطخ",
+    "roman": "batakh",
+    "art": "duck",
+    "sound_en": "quack quack",
+    "group": "birds"
+   },
+   {
+    "id": "eagle",
+    "en": "eagle",
+    "ur": "عقاب",
+    "roman": "uqaab",
+    "art": "eagle",
+    "group": "birds"
+   },
+   {
+    "id": "penguin",
+    "en": "penguin",
+    "ur": "پینگوئن",
+    "roman": "penguin",
+    "art": "penguin",
+    "group": "birds"
+   },
+   {
+    "id": "ostrich",
+    "en": "ostrich",
+    "ur": "شتر مرغ",
+    "roman": "shutar murgh",
+    "art": "ostrich",
+    "group": "birds"
+   },
+   {
+    "id": "swan",
+    "en": "swan",
+    "ur": "ہنس",
+    "roman": "hans",
+    "art": "swan",
+    "group": "birds"
+   },
+   {
+    "id": "flamingo",
+    "en": "flamingo",
+    "ur": "راج ہنس",
+    "roman": "raaj hans",
+    "art": "flamingo",
+    "group": "birds"
    },
    {
     "id": "fish",
@@ -259,21 +405,97 @@
     "ur": "مچھلی",
     "roman": "machhli",
     "art": "fish",
-    "sound_en": "blub blub"
+    "sound_en": "blub blub",
+    "group": "water"
    },
    {
     "id": "whale",
     "en": "whale",
     "ur": "وہیل مچھلی",
     "roman": "whale machhli",
-    "art": "whale"
+    "art": "whale",
+    "group": "water"
+   },
+   {
+    "id": "dolphin",
+    "en": "dolphin",
+    "ur": "ڈولفن",
+    "roman": "dolphin",
+    "art": "dolphin",
+    "group": "water"
+   },
+   {
+    "id": "shark",
+    "en": "shark",
+    "ur": "شارک",
+    "roman": "shark",
+    "art": "shark",
+    "group": "water"
+   },
+   {
+    "id": "octopus",
+    "en": "octopus",
+    "ur": "آکٹوپس",
+    "roman": "octopus",
+    "art": "octopus",
+    "group": "water"
+   },
+   {
+    "id": "crab",
+    "en": "crab",
+    "ur": "کیکڑا",
+    "roman": "kekra",
+    "art": "crab",
+    "group": "water"
+   },
+   {
+    "id": "starfish",
+    "en": "starfish",
+    "ur": "ستارہ مچھلی",
+    "roman": "sitara machhli",
+    "art": "starfish",
+    "group": "water"
+   },
+   {
+    "id": "jellyfish",
+    "en": "jellyfish",
+    "ur": "جیلی فش",
+    "roman": "jelly fish",
+    "art": "jellyfish",
+    "group": "water"
+   },
+   {
+    "id": "clownfish",
+    "en": "clownfish",
+    "ur": "مسخرہ مچھلی",
+    "roman": "maskhara machhli",
+    "art": "clownfish",
+    "group": "water"
+   },
+   {
+    "id": "turtle",
+    "en": "turtle",
+    "ur": "کچھوا",
+    "roman": "kachhwa",
+    "art": "turtle",
+    "group": "water"
+   },
+   {
+    "id": "frog",
+    "en": "frog",
+    "ur": "مینڈک",
+    "roman": "meindak",
+    "art": "frog",
+    "sound_en": "ribbit",
+    "group": "water"
    },
    {
     "id": "butterfly",
     "en": "butterfly",
     "ur": "تتلی",
     "roman": "titli",
-    "art": "butterfly"
+    "art": "butterfly",
+    "group": "bugs"
    },
    {
     "id": "bee",
@@ -281,28 +503,83 @@
     "ur": "شہد کی مکھی",
     "roman": "shehad ki makkhi",
     "art": "bee",
-    "sound_en": "buzz"
+    "sound_en": "buzz",
+    "group": "bugs"
    },
    {
     "id": "ant",
     "en": "ant",
     "ur": "چیونٹی",
     "roman": "chyoonti",
-    "art": "ant"
+    "art": "ant",
+    "group": "bugs"
    },
    {
     "id": "spider",
     "en": "spider",
     "ur": "مکڑی",
     "roman": "makri",
-    "art": "spider"
+    "art": "spider",
+    "group": "bugs"
    },
    {
     "id": "grasshopper",
     "en": "grasshopper",
     "ur": "ٹڈا",
     "roman": "tidda",
-    "art": "grasshopper"
+    "art": "grasshopper",
+    "group": "bugs"
+   },
+   {
+    "id": "ladybird",
+    "en": "ladybird",
+    "ur": "لیڈی برڈ",
+    "roman": "ladybird",
+    "art": "ladybird",
+    "group": "bugs"
+   },
+   {
+    "id": "snail",
+    "en": "snail",
+    "ur": "گھونگا",
+    "roman": "ghonga",
+    "art": "snail",
+    "group": "bugs"
+   },
+   {
+    "id": "dragonfly",
+    "en": "dragonfly",
+    "ur": "بھنبیری",
+    "roman": "bhanbiri",
+    "art": "dragonfly",
+    "group": "bugs"
+   }
+  ],
+  "groups": [
+   {
+    "id": "farm",
+    "en": "Farm animals",
+    "ur": "پالتو جانور"
+   },
+   {
+    "id": "wild",
+    "en": "Wild animals",
+    "ur": "جنگلی جانور"
+   },
+   {
+    "id": "birds",
+    "en": "Birds",
+    "ur": "پرندے"
+   },
+   {
+    "id": "water",
+    "en": "Fish and water animals",
+    "ur": "مچھلیاں اور پانی کے جانور"
+   },
+   {
+    "id": "bugs",
+    "en": "Insects and minibeasts",
+    "ur": "کیڑے مکوڑے"
    }
   ]
  },

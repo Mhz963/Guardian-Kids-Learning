@@ -1,7 +1,7 @@
 // Typed access to the bundled content. Every file is optional at load time so the app
 // keeps working while content is being added.
 const files = import.meta.glob<{ default: unknown }>('./*.json', { eager: true })
-function load<T>(name: string, fallback: T): T {
+export function load<T>(name: string, fallback: T): T {
   const m = files[`./${name}.json`]
   return (m?.default as T) ?? fallback
 }
@@ -12,8 +12,8 @@ export type QaidaLetter = {
   ch: string; name_en: string; say_ur: string; note_en?: string
   word: { ur: string; roman: string; en: string; art?: string | null }
 }
-export type WorldItem = { id: string; en: string; ur: string; roman: string; art?: string | null; sound_en?: string; use_en?: string; use_ur?: string; inside?: boolean }
-export type WorldCat = { id: string; en: string; ur: string; roman: string; color: string; items: WorldItem[] }
+export type WorldItem = { id: string; en: string; ur: string; roman: string; art?: string | null; sound_en?: string; use_en?: string; use_ur?: string; inside?: boolean; group?: string }
+export type WorldCat = { id: string; en: string; ur: string; roman: string; color: string; items: WorldItem[]; groups?: { id: string; en: string; ur: string }[] }
 export type TechCat = { id: string; en: string; ur: string; art: string; color: string; items: WorldItem[] }
 export type Ayah = { n: number; ar: string; en: string; ur: string }
 export type Surah = { n: number; name_ar: string; name_en: string; meaning_en: string; count: number; bismillah: boolean; ayahs: Ayah[] }
@@ -42,7 +42,8 @@ export type Islamic = {
   manner_cats?: { id: string; en: string; ur: string; art: string; color: string }[]
 }
 export type StoryPage = { en: string; ur: string; bg: string; art: string[]; moves?: string[]; noor?: boolean }
-export type Poem = { id: string; title_en: string; title_ur: string; lang: 'en' | 'ur'; color: string; bg: string; art: string[]; lines: { text: string; art?: string }[] }
+/** A rhyme or poem played from its YouTube video (the channel is always credited). */
+export type Poem = { id: string; n: number; lang: 'en' | 'ur'; title_en: string; title_ur?: string; art: string; color: string; video_id: string; channel: string; video_title: string }
 export type Story = {
   id: string; title_en: string; title_ur: string; age: string; color: string; cover_art?: string
   moral_en: string; moral_ur: string; pages: StoryPage[]
@@ -76,7 +77,7 @@ export const HABIT_CATS = load<HabitCat[]>('habit-cats', [])
 export const ISLAMIC = load<Islamic>('islamic', { duas: [], kalimas: [], months: [], pillars: [], manners: [] })
 export const STORIES = load<Story[]>('stories', [])
 export const SONGS = load<Song[]>('songs', [])
-export const POEMS = load<Poem[]>('poems', [])
+export const POEMS = load<Poem[]>('rhymes', [])
 export const QURAN = load<{ source: string; bismillah: string; surahs: Surah[] }>('quran', { source: '', bismillah: '', surahs: [] })
 export const URDU_READING = load<{ words: UrduWord[]; sentences: UrduSentence[] }>('urdu-reading', { words: [], sentences: [] })
 export const EVERYDAY = load<Everyday>('everyday', { days: [], months: [], parts_of_day: [], clock: [], weather: [], seasons: [], opposites: [], money: { pkr: [], gbp: [] }, words: {} })

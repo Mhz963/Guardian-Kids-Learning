@@ -44,7 +44,7 @@ export default function Welcome() {
                   <button className="tile" style={{ background: p.color }} onClick={() => choose(p.id)}>
                     <Avatar p={p} size={96} />
                     <span className="label">{p.name}</span>
-                    {p.age && <span style={{ fontSize: 15, fontWeight: 700, opacity: .7, marginTop: -6 }}>Age {p.age}</span>}
+                    {p.age && <span style={{ fontSize: 15, fontWeight: 700, opacity: .7, marginTop: -6 }}>{p.age} years old</span>}
                     <span className="row" style={{ gap: 4, fontWeight: 800 }}><span style={{ width: 26 }}><Icon.star /></span>{p.stars}</span>
                   </button>
                   <button aria-label={`Edit ${p.name}`} onClick={() => setGate(`edit:${p.id}`)}
