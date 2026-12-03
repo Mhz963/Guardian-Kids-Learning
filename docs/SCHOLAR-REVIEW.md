@@ -12,7 +12,7 @@ Arabic: لَا إِلَٰهَ إِلَّا اللَّهُ مُحَمَّدٌ ر�
 
 Roman: La ilaha illallahu Muhammadur Rasoolullah
 
-English: There is no god but Allah. Muhammad, peace be upon him, is the Messenger of Allah.
+English: There is no God but Allah. Muhammad, peace be upon him, is the Messenger of Allah.
 
 Urdu: اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔
 
@@ -22,7 +22,7 @@ Arabic: أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّ�
 
 Roman: Ash-hadu an la ilaha illallahu wahdahu la shareeka lahu, wa ash-hadu anna Muhammadan abduhu wa rasooluhu
 
-English: I bear witness that there is no god but Allah, He is One and has no partner. And I bear witness that Muhammad, peace be upon him, is His servant and His Messenger.
+English: I bear witness that there is no God but Allah, He is One and has no partner. And I bear witness that Muhammad, peace be upon him, is His servant and His Messenger.
 
 Urdu: میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔
 
@@ -32,7 +32,7 @@ Arabic: سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ 
 
 Roman: Subhanallahi wal hamdu lillahi wa la ilaha illallahu wallahu akbar, wa la hawla wa la quwwata illa billahil aliyyil azeem
 
-English: Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest. There is no power and no strength except with Allah, the Most High, the Most Great.
+English: Glory be to Allah, all praise is for Allah, there is no God but Allah, and Allah is the Greatest. There is no power and no strength except with Allah, the Most High, the Most Great.
 
 Urdu: اللہ پاک ہے، سب تعریفیں اللہ کے لیے ہیں، اللہ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے۔ گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی طرف سے ہے جو بلند اور عظمت والا ہے۔
 
@@ -42,7 +42,7 @@ Arabic: لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَ�
 
 Roman: La ilaha illallahu wahdahu la shareeka lahu, lahul mulku wa lahul hamdu, yuhyi wa yumeetu, wa huwa hayyul la yamootu abadan abada, zul jalali wal ikram, biyadihil khair, wa huwa ala kulli shai'in qadeer
 
-English: There is no god but Allah, He is One and has no partner. His is the kingdom and His is all praise. He gives life and He gives death, and He is Ever Living and will never die. He is the Lord of majesty and honour. All good is in His hand, and He has power over everything.
+English: There is no God but Allah, He is One and has no partner. His is the kingdom and His is all praise. He gives life and He gives death, and He is Ever Living and will never die. He is the Lord of majesty and honour. All good is in His hand, and He has power over everything.
 
 Urdu: اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ اسی کی بادشاہی ہے اور اسی کے لیے سب تعریفیں ہیں۔ وہی زندہ کرتا ہے اور وہی موت دیتا ہے، اور وہ ہمیشہ زندہ ہے، اسے کبھی موت نہیں آئے گی۔ وہ بڑی شان اور عزت والا ہے۔ ہر بھلائی اسی کے ہاتھ میں ہے اور وہ ہر چیز پر قادر ہے۔
 
@@ -62,7 +62,7 @@ Arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ أَ�
 
 Roman: Allahumma inni a'oozu bika min an ushrika bika shai'an wa ana a'lamu bihi, wa astaghfiruka lima la a'lamu bihi, tubtu anhu wa tabarra'tu minal kufri wash shirki wal kizbi wal gheebati wal bid'ati wan nameemati wal fawahishi wal buhtani wal ma'asi kulliha, wa aslamtu wa aqoolu la ilaha illallahu Muhammadur Rasoolullah
 
-English: O Allah, I seek Your protection from knowingly making anything a partner with You, and I ask Your forgiveness for what I do not know. I turn away from it, and I free myself from disbelief, making partners with Allah, lying, backbiting, wrong new ways in religion, telling tales, shameful acts, false blame and all sins. I accept Islam and I say: there is no god but Allah, Muhammad, peace be upon him, is the Messenger of Allah.
+English: O Allah, I seek Your protection from knowingly making anything a partner with You, and I ask Your forgiveness for what I do not know. I turn away from it, and I free myself from disbelief, making partners with Allah, lying, backbiting, wrong new ways in religion, telling tales, shameful acts, false blame and all sins. I accept Islam and I say: there is no God but Allah, Muhammad, peace be upon him, is the Messenger of Allah.
 
 Urdu: اے اللہ! میں تیری پناہ مانگتا ہوں اس بات سے کہ جان بوجھ کر کسی چیز کو تیرا شریک بناؤں، اور تجھ سے معافی مانگتا ہوں اس گناہ کی جو میں نہیں جانتا۔ میں نے اس سے توبہ کی اور میں بیزار ہوا کفر سے، شرک سے، جھوٹ سے، غیبت سے، بدعت سے، چغلی سے، بے حیائی کے کاموں سے، بہتان سے اور ہر قسم کے گناہوں سے۔ اور میں اسلام لایا اور کہتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔
 
@@ -370,7 +370,7 @@ Sources given: Quran 21:87-88; Quran 37:139-148; Quran 68:48-50; Quran 10:98
 
    مچھلی کے پیٹ میں بہت اندھیرا تھا۔ حضرت یونس علیہ السلام نے اللہ کو پکارا۔
 
-5. He said: There is no god but You. Glory be to You. I have done wrong.
+5. He said: There is no God but You. Glory be to You. I have done wrong.
 
    انہوں نے کہا: تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ہی قصور وار تھا۔
 
