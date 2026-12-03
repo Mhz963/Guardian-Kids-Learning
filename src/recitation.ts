@@ -1,11 +1,11 @@
 /* Real Qari recordings for Quran, Kalimas, Duas and the Arabic letters.
  * Drop mp3 files into src/recitation/ named as listed in docs/RECORDINGS.md and rebuild.
  * There is deliberately no computer voice for Arabic: faith content is only ever played from a human recording. */
-const files = import.meta.glob<string>('./recitation/*.mp3', { eager: true, query: '?url', import: 'default' })
+const files = import.meta.glob<string>('./recitation/*.{mp3,ogg}', { eager: true, query: '?url', import: 'default' })
 
 const BY_KEY: Record<string, string> = {}
 for (const [path, src] of Object.entries(files)) {
-  const key = path.split('/').pop()!.replace(/\.mp3$/i, '').toLowerCase()
+  const key = path.split('/').pop()!.replace(/\.(mp3|ogg)$/i, '').toLowerCase()
   BY_KEY[key] = src
 }
 
@@ -36,6 +36,12 @@ export const keys = {
   bismillah: () => 'bismillah',
   letter: (i: number) => `letter_${pad(i + 1)}`,
   qaida: (lesson: string, i: number) => `qaida_${lesson}_${pad(i + 1)}`,
+}
+/* Where each added recording came from, shown under it. */
+const WC = (n: number, lic: string) => `Recited by Hawk786, from Wikimedia Commons (Kalimah${n}.ogg), ${lic}`
+export const RECORDING_CREDITS: Record<string, string> = {
+  kalima_1: WC(1, 'CC BY 3.0'), kalima_2: WC(2, 'CC BY 3.0'), kalima_3: WC(3, 'CC BY-SA 3.0'),
+  kalima_4: WC(4, 'CC BY-SA 3.0'), kalima_5: WC(5, 'CC BY 3.0'), kalima_6: WC(6, 'CC BY-SA 3.0'),
 }
 export const recordingCount = () => Object.keys(BY_KEY).length
 

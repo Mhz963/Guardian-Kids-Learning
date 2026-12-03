@@ -2,7 +2,7 @@ import { useState } from 'react'
 import Art from '../art'
 import { playRecording, playToken, say, sayBi, sfx, stopVoice, type Lang } from '../audio'
 import { ISLAMIC, type Dua } from '../data'
-import { keys, recording, RECITER } from '../recitation'
+import { keys, recording, RECITER, RECORDING_CREDITS } from '../recitation'
 import { useStore } from '../store'
 import { Icon } from '../ui/icons'
 import { BiLabel, Page, useReward } from '../ui/kit'
@@ -156,6 +156,7 @@ function DuaCard({ d, rec, onClose }: { d: Dua; rec: string; onClose: () => void
             From the Quran, {d.quran.ref}. Recited by {RECITER.name}. The first listen needs the internet.
           </p>
         )}
+        {src && RECORDING_CREDITS[rec] && <p style={{ fontSize: 13, opacity: .7, margin: 0, textAlign: 'center' }}>{RECORDING_CREDITS[rec]}</p>}
         {!src && !d.quran && <p style={{ fontSize: 13, opacity: .7, margin: 0, textAlign: 'center' }}>This dua is not recorded by a Qari yet</p>}
         <p style={{ fontSize: 13, opacity: .6, margin: 0 }}>Recite the Arabic with your parents</p>
         <p style={{ fontSize: 12, opacity: .55, margin: 0 }}>Parents: this Arabic text is waiting to be checked by a scholar</p>

@@ -24,6 +24,7 @@ export default function Credits() {
       {sec('Quran recitation', [
         { what: 'Sheikh Mahmoud Khalil Al-Husary (teaching style)', who: 'EveryAyah.com', src: 'https://everyayah.com' },
         { what: 'Word timings used to play part of a verse', who: 'Quran.com', src: 'https://quran.com' },
+        { what: 'The six Kalimas', who: 'Hawk786, Wikimedia Commons, CC BY 3.0 (1, 2, 5) and CC BY-SA 3.0 (3, 4, 6)', src: 'https://en.wikipedia.org/wiki/Six_Kalmas' },
       ])}
     </div>
   )

@@ -29,7 +29,7 @@ export default defineConfig({
       workbox: {
         // The app itself is precached; sounds are cached the first time they play, so a web visit
         // does not download every clip up front. (The Android app bundles everything anyway.)
-        globPatterns: ['**/*.{js,css,html,svg,png,jpg,jpeg,webp,woff2,json}', 'sfx/*.mp3', 'music/*.mp3', 'assets/*.mp3'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,jpeg,webp,woff2,json}', 'sfx/*.mp3', 'music/*.mp3', 'assets/*.{mp3,ogg}'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallback: 'index.html',
         runtimeCaching: [
