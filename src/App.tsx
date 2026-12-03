@@ -23,6 +23,7 @@ const ColoursShapes = lazy(() => import('./screens/ColoursShapes'))
 const Games = lazy(() => import('./screens/Games'))
 const Game = lazy(() => import('./games/GameRouter'))
 const Colouring = lazy(() => import('./screens/Colouring'))
+const Library = lazy(() => import('./screens/Library'))
 const Music = lazy(() => import('./screens/Music'))
 const Stories = lazy(() => import('./screens/Stories'))
 const StoryReader = lazy(() => import('./screens/StoryReader'))
@@ -89,6 +90,8 @@ function Guarded() {
         <Route path="/games" element={<Games />} />
         <Route path="/games/:game" element={<Game />} />
         <Route path="/colouring" element={<Colouring />} />
+        <Route path="/colouring/edit/:itemId" element={<Colouring />} />
+        <Route path="/library" element={<Library />} />
         <Route path="/music" element={<Music />} />
         <Route path="/stories" element={<Stories />} />
         <Route path="/stories/:id" element={<StoryReader />} />

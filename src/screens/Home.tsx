@@ -34,6 +34,7 @@ export const AREAS: Area[] = [
   { to: '/poems', en: 'Poems', ur: 'نظمیں', art: 'butterfly', color: '#F5C3E0' },
   { to: '/computers', en: 'Computers', ur: 'کمپیوٹر', art: 'it_laptop', color: '#BFE3F7' },
   { to: '/colouring', en: 'Colouring', ur: 'رنگ بھریں', art: 'pencil', color: '#FFE08A' },
+  { to: '/library', en: 'My Library', ur: 'میری لائبریری', art: 'book', color: '#D9CCF5' },
   { to: '/music', en: 'Music', ur: 'موسیقی', art: 'drum', color: '#FFB3C7' },
   { to: '/habits', en: 'Good Habits', ur: 'اچھی عادتیں', art: 'toothbrush', color: '#B5E8F7' },
   { to: '/islamic', en: 'My Deen', ur: 'میرا دین', art: 'mosque', color: '#BFE8C8', islamic: true },
