@@ -67,6 +67,11 @@ function Dashboard() {
             <Toggle on={settings.islamic} onClick={() => set({ islamic: !settings.islamic })} />
           </Field>
           <Field label="Background music"><Toggle on={settings.music} onClick={() => set({ music: !settings.music })} /></Field>
+          {settings.music && <Field label="Music loudness">
+            {([[0.1, 'Quiet'], [0.22, 'Medium'], [0.4, 'Loud']] as const).map(([v, l]) =>
+              <button key={l} className={`pill ${Math.abs((settings.musicVol ?? 0.22) - v) < 0.01 ? 'on' : ''}`} onClick={() => set({ musicVol: v })}>{l}</button>)}
+          </Field>}
+          <Field label="Calm mode (fewer moving animations)"><Toggle on={!!settings.calm} onClick={() => set({ calm: !settings.calm })} /></Field>
           <Field label="Sound effects"><Toggle on={settings.sound} onClick={() => set({ sound: !settings.sound })} /></Field>
           <Field label="Noor's voice"><Toggle on={settings.voice} onClick={() => set({ voice: !settings.voice })} /></Field>
           <Field label="Voice speed">

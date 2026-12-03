@@ -231,3 +231,8 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
   [class*="mv-"], .pan-slow, .sparkle, .zzz { animation: none !important; }
 }
+
+/* Calm mode: stop looping and bouncing animations, keep everything visible */
+.calm *, .calm *::before, .calm *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+.settings-box summary { list-style: none; display: flex; align-items: center; gap: 8px; justify-content: center; }
+.settings-box summary svg { width: 24px; height: 24px; }

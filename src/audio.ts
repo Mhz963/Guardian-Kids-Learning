@@ -5,9 +5,10 @@ const url = (p: string) => BASE + p.replace(/^\//, '')
 
 export type Lang = 'en' | 'ur' | 'ar'
 
-let settings = { sound: true, music: true, voice: true, rate: 1, lang: 'both' as 'en' | 'ur' | 'both' }
+let settings = { sound: true, music: true, voice: true, rate: 1, lang: 'both' as 'en' | 'ur' | 'both', musicVol: 0.22 }
 export function configureAudio(s: Partial<typeof settings>) {
   settings = { ...settings, ...s }
+  if (music) music.volume = settings.musicVol
   if (!settings.music) stopMusic()
   else if (wantedLoop) playMusic(wantedLoop)
 }
@@ -70,7 +71,6 @@ function synthBlip(name: string) {
 /* ---------------- Background music ---------------- */
 let music: HTMLAudioElement | null = null
 let wantedLoop: string | null = null
-const MUSIC_VOL = 0.22
 
 export function playMusic(name: string) {
   wantedLoop = name
@@ -84,7 +84,7 @@ export function playMusic(name: string) {
   music = new Audio(src)
   music.dataset.name = name
   music.loop = true
-  music.volume = MUSIC_VOL
+  music.volume = settings.musicVol
   void music.play().catch(() => {})
 }
 export function stopMusic() {
@@ -96,7 +96,7 @@ export function pauseMusic(paused: boolean) {
   else if (settings.music) void music.play().catch(() => {})
 }
 function duck(on: boolean) {
-  if (music) music.volume = on ? MUSIC_VOL * 0.35 : MUSIC_VOL
+  if (music) music.volume = on ? settings.musicVol * 0.35 : settings.musicVol
 }
 
 /* ---------------- Voice ---------------- */

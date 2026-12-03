@@ -11,6 +11,7 @@ import { Icon } from '../ui/icons'
 import Scene from '../ui/Scene'
 import ParentGate from '../ui/ParentGate'
 import ProfileForm from '../ui/ProfileForm'
+import SettingsPanel from '../ui/SettingsPanel'
 import { BANDS, streakOf, today } from '../store'
 
 type Area = { to: string; en: string; ur: string; art: string; color: string; islamic?: boolean; big?: boolean; only?: 'en' | 'ur' }
@@ -122,14 +123,14 @@ export default function Home() {
         </div>
       </main>
       {card === 'view' && profile && (
-        <div className="overlay" onClick={() => setCard(null)}>
+        <div className="overlay" onClick={() => setCard(null)} style={{ overflowY: 'auto', alignItems: 'flex-start', paddingTop: 20, paddingBottom: 20 }}>
           <div className="card center pop-in" style={{ gap: 10, maxWidth: 440, width: '100%' }} onClick={e => e.stopPropagation()}>
             <div style={{ background: profile.color, borderRadius: 36, border: '5px solid #2B3550', padding: 10 }}>
               <Avatar p={profile} size={150} className="bob" />
             </div>
             <div style={{ fontSize: 34, fontWeight: 800, lineHeight: 1.1 }}>{profile.name}</div>
             <div className="row" style={{ justifyContent: 'center', gap: 8 }}>
-              {profile.age && <span className="pill">Age {profile.age}</span>}
+              {profile.age && <span className="pill">{profile.age} years</span>}
               {profile.gender && <span className="pill">{profile.gender === 'boy' ? 'Boy' : 'Girl'}</span>}
               <span className="pill">{BANDS.find(b => b.id === profile.band)?.en}</span>
             </div>
@@ -141,6 +142,10 @@ export default function Home() {
             <div className="row" style={{ justifyContent: 'center', gap: 8, fontWeight: 800 }}>
               Favourite colour <span style={{ width: 34, height: 34, borderRadius: '50%', background: profile.color, border: '3px solid #2B3550', display: 'inline-block' }} />
             </div>
+            <details className="settings-box" style={{ width: '100%' }}>
+              <summary style={{ fontWeight: 900, fontSize: 19, cursor: 'pointer', padding: '6px 0' }}><Icon.gear /> My settings <span className="ur" style={{ fontSize: 16, fontWeight: 400 }}>میری ترتیبات</span></summary>
+              <SettingsPanel />
+            </details>
             <div className="row" style={{ justifyContent: 'center', marginTop: 6 }}>
               <button className="btn white" onClick={() => setCard('gate')}><Icon.pencil /> Edit</button>
               <button className="btn sky" onClick={() => { sfx('tap'); nav('/') }}><Icon.user /> Switch child</button>

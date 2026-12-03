@@ -877,7 +877,7 @@
     "label": "Rs 1",
     "en": "one rupee",
     "ur": "ایک روپیہ",
-    "color": "#D9DCE2"
+    "color": "#D9956A"
    },
    {
     "id": "pkr_coin_2",
@@ -886,7 +886,7 @@
     "label": "Rs 2",
     "en": "two rupees",
     "ur": "دو روپے",
-    "color": "#D9DCE2"
+    "color": "#E2C266"
    },
    {
     "id": "pkr_coin_5",

@@ -37,12 +37,16 @@ export type Settings = {
   dailyGoal: number
   /** money lesson currency */
   currency: 'pkr' | 'gbp'
+  /** background music loudness, 0 to 1 */
+  musicVol: number
+  /** fewer moving animations */
+  calm: boolean
 }
 
 type State = { profiles: Profile[]; current: string | null; settings: Settings; extraMin: Record<string, number> }
 
 const KEY = 'guardian-kids-v1'
-const DEFAULT_SETTINGS: Settings = { lang: 'both', islamic: true, sound: true, music: true, voice: true, limitMin: 0, speechRate: 1, dailyGoal: 5, currency: 'pkr' }
+const DEFAULT_SETTINGS: Settings = { lang: 'both', islamic: true, sound: true, music: true, voice: true, limitMin: 0, speechRate: 1, dailyGoal: 5, currency: 'pkr', musicVol: 0.22, calm: false }
 
 export const today = () => new Date().toISOString().slice(0, 10)
 export const STICKERS_EVERY = 10
@@ -97,7 +101,8 @@ export function StoreProvider({ children, stickerPool }: { children: ReactNode; 
   useEffect(() => { localStorage.setItem(KEY, JSON.stringify(state)) }, [state])
   useEffect(() => {
     const s = state.settings
-    configureAudio({ sound: s.sound, music: s.music, voice: s.voice, rate: s.speechRate, lang: s.lang })
+    configureAudio({ sound: s.sound, music: s.music, voice: s.voice, rate: s.speechRate, lang: s.lang, musicVol: s.musicVol ?? 0.22 })
+    document.documentElement.classList.toggle('calm', !!s.calm)
   }, [state.settings])
 
   const profile = state.profiles.find(p => p.id === state.current) ?? null
