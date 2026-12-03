@@ -2,7 +2,7 @@ import { useState } from 'react'
 import Art from '../art'
 import { playRecording, say, sayBi, sfx, stopVoice, type Lang } from '../audio'
 import { ISLAMIC, type Dua } from '../data'
-import { keys, recording } from '../recitation'
+import { keys, recording, RECITER } from '../recitation'
 import { useStore } from '../store'
 import { Icon } from '../ui/icons'
 import { BiLabel, Page, useReward } from '../ui/kit'
@@ -108,6 +108,20 @@ export default function Islamic() {
   )
 }
 
+/* Duas that are words of the Quran: Al-Husary recites the full verse they come from (the dua is part of it). */
+const QURAN_DUAS: Record<string, { ref: string; verses: [number, number][] }> = {
+  bismillah: { ref: 'Al-Fatiha 1:1', verses: [[1, 1]] },
+  for_parents: { ref: 'Al-Isra 17:24', verses: [[17, 24]] },
+  for_knowledge: { ref: 'Ta-Ha 20:114', verses: [[20, 114]] },
+  travelling: { ref: 'Az-Zukhruf 43:13 to 14', verses: [[43, 13], [43, 14]] },
+}
+async function playVerses(verses: [number, number][]) {
+  for (const [n, a] of verses) {
+    const src = recording(keys.ayah(n, a))
+    if (!src || !(await playRecording(src))) return
+  }
+}
+
 function DuaCard({ d, rec, onClose }: { d: Dua; rec: string; onClose: () => void }) {
   const { settings } = useStore()
   const src = recording(rec)
@@ -122,9 +136,15 @@ function DuaCard({ d, rec, onClose }: { d: Dua; rec: string; onClose: () => void
         {settings.lang !== 'en' && <p className="ur" style={{ fontSize: 22, margin: 0 }}>{d.ur}</p>}
         <div className="row" style={{ justifyContent: 'center', marginTop: 6 }}>
           {src && <button className="btn mint" onClick={() => playRecording(src)}><Icon.speaker /> Listen to the recitation</button>}
+          {!src && QURAN_DUAS[d.id] && <button className="btn mint" onClick={() => playVerses(QURAN_DUAS[d.id].verses)}><Icon.speaker /> Listen to the Quran verse</button>}
           <button className="btn sky" onClick={() => sayBi(d, settings.lang)}><Icon.speaker /> Meaning</button>
           <button className="btn" onClick={() => { reward.correct('dua', { big: true }); onClose() }}><Icon.check /> I learned it</button>
         </div>
+        {!src && QURAN_DUAS[d.id] && (
+          <p style={{ fontSize: 13, opacity: .7, margin: 0, textAlign: 'center' }}>
+            This dua is from the Quran ({QURAN_DUAS[d.id].ref}). {d.id === 'bismillah' ? 'Recited' : 'The whole verse is recited'} by {RECITER.name}. The first listen needs the internet.
+          </p>
+        )}
         <p style={{ fontSize: 13, opacity: .6, margin: 0 }}>Recite the Arabic with your parents</p>
         <p style={{ fontSize: 12, opacity: .55, margin: 0 }}>Parents: this Arabic text is waiting to be checked by a scholar</p>
       </div>
