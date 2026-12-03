@@ -437,7 +437,7 @@ export function MoneyScreen() {
           </button>
         ))}
       </div>
-      {tab === 'big' && (hasBanknotes ? <BanknoteViewer prefer={settings.currency} /> : <BigMoney key={settings.currency} list={list} />)}
+      {tab === 'big' && (hasBanknotes(settings.currency) ? <BanknoteViewer currency={settings.currency} /> : <BigMoney key={settings.currency} list={list} />)}
       {tab === 'learn' && (
         <div className="grid">
           {list.map(m => (
