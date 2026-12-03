@@ -102,6 +102,8 @@ function duck(on: boolean) {
 /* ---------------- Voice ---------------- */
 let current: HTMLAudioElement | null = null
 let token = 0
+/** Changes whenever something new is played or everything is stopped: lets a sequence notice it was interrupted. */
+export const playToken = () => token
 let speakingListeners: ((on: boolean) => void)[] = []
 export function onSpeaking(fn: (on: boolean) => void) {
   speakingListeners.push(fn)

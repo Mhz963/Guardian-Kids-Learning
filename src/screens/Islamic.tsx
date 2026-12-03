@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import Art from '../art'
-import { playRecording, say, sayBi, sfx, stopVoice, type Lang } from '../audio'
+import { playRecording, playToken, say, sayBi, sfx, stopVoice, type Lang } from '../audio'
 import { ISLAMIC, type Dua } from '../data'
 import { keys, recording, RECITER } from '../recitation'
 import { useStore } from '../store'
@@ -117,19 +117,26 @@ export default function Islamic() {
 }
 
 /* Plays the exact words of the dua from the Qari's recitation, clip by clip. */
-async function playQuranDua(clips: NonNullable<Dua['quran']>['clips']) {
-  for (const c of clips) {
-    const src = recording(keys.ayah(c.v[0], c.v[1]))
-    // no fade: the clip already ends inside the Qari's pause, so nothing of the words is cut
-    if (!src || !(await playRecording(src, c.to, c.from, false))) return
+/* The teaching recitation leaves long gaps for children to repeat after the Qari. Each stretch he reads in one go
+ * is played on its own, with about a second between stretches, then the meaning in the chosen language. */
+const wait = (ms: number) => new Promise(r => setTimeout(r, ms))
+async function playQuranDua(d: Dua, lang: 'en' | 'ur' | 'both') {
+  const runs = d.quran!.clips.flatMap(c => c.runs.map(r => ({ src: recording(keys.ayah(c.v[0], c.v[1])), r })))
+  for (let i = 0; i < runs.length; i++) {
+    const { src, r } = runs[i]
+    // no fade: every stretch already ends inside the Qari's pause, so nothing of the words is cut
+    if (!src || !(await playRecording(src, r[1], r[0], false))) return
+    const t = playToken()
+    await wait(i < runs.length - 1 ? 250 : 1000)
+    if (t !== playToken()) return
   }
+  sayBi(d, lang)
 }
 
 function DuaCard({ d, rec, onClose }: { d: Dua; rec: string; onClose: () => void }) {
   const { settings } = useStore()
   const src = recording(rec)
   const reward = useReward()
-  useEffect(() => () => stopVoice(), [])
   return (
     <div className="overlay" onClick={onClose}>
       <div className="card center pop-in" style={{ gap: 8, maxWidth: 760, maxHeight: '90vh', overflowY: 'auto' }} onClick={e => e.stopPropagation()}>
@@ -139,8 +146,8 @@ function DuaCard({ d, rec, onClose }: { d: Dua; rec: string; onClose: () => void
         {settings.lang !== 'ur' && <p style={{ fontSize: 22, fontWeight: 700, margin: 0 }}>{d.en}</p>}
         {settings.lang !== 'en' && <p className="ur" style={{ fontSize: 22, margin: 0 }}>{d.ur}</p>}
         <div className="row" style={{ justifyContent: 'center', marginTop: 6 }}>
-          {src && <button className="btn mint" onClick={() => playRecording(src)}><Icon.speaker /> Listen to the recitation</button>}
-          {!src && d.quran && <button className="btn mint" onClick={() => playQuranDua(d.quran!.clips)}><Icon.speaker /> Listen to the recitation</button>}
+          {src && <button className="btn mint" onClick={async () => { if (await playRecording(src)) { const t = playToken(); await wait(1000); if (t === playToken()) sayBi(d, settings.lang) } }}><Icon.speaker /> Listen to the recitation</button>}
+          {!src && d.quran && <button className="btn mint" onClick={() => playQuranDua(d, settings.lang)}><Icon.speaker /> Listen to the recitation</button>}
           <button className="btn sky" onClick={() => sayBi(d, settings.lang)}><Icon.speaker /> Meaning</button>
           <button className="btn" onClick={() => { reward.correct('dua', { big: true }); onClose() }}><Icon.check /> I learned it</button>
         </div>

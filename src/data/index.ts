@@ -36,7 +36,7 @@ export type HabitCat = { id: string; en: string; ur: string; art: string; color:
 /** quran: the dua is these exact words of the Quran; each clip is a verse, or the part of it between two pauses of the Qari (seconds) */
 export type Dua = {
   id: string; title_en: string; title_ur: string; arabic: string; roman: string; en: string; ur: string; art?: string | null
-  quran?: { ref: string; clips: { v: [number, number]; from?: number; to?: number }[] }
+  quran?: { ref: string; clips: { v: [number, number]; runs: [number, number][] }[] }
 }
 export type Islamic = {
   duas: Dua[]; kalimas: Dua[]

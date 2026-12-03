@@ -43,6 +43,20 @@ export const QAIDA: Lesson[] = [
   { id: 'madd', en: 'Long sounds (madd)', ur: 'حروفِ مدہ', cols: 3, cells: CONS.map(l => l).flatMap(l => [l + FATHA + 'ا', l + KASRA + 'ي', l + DAMMA + 'و']) },
 ]
 
+/* Letters the Qari recites on their own at the start of a surah (Sad 38:1, Qaf 50:1, Al-Qalam 68:1): the verse
+ * recording opens with the letter name and he then pauses for about five seconds, so playing from the start to
+ * inside that pause gives only the letter. Other letters wait for a Qari recording in src/recitation. */
+const LETTER_CLIPS: Record<string, { v: [number, number]; to: number; ref: string }> = {
+  'ص': { v: [38, 1], to: 5.3, ref: 'Sad 38:1' },
+  'ق': { v: [50, 1], to: 5.55, ref: 'Qaf 50:1' },
+  'ن': { v: [68, 1], to: 5.3, ref: 'Al-Qalam 68:1' },
+}
+const letterSound = (text: string): (() => Promise<boolean>) | undefined => {
+  const c = LETTER_CLIPS[text]
+  const src = c && recording(keys.ayah(c.v[0], c.v[1]))
+  return src ? () => playRecording(src, c.to, undefined, false) : undefined
+}
+
 const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩'
 export const arNum = (n: number) => String(n).replace(/\d/g, d => AR_DIGITS[+d])
 const ORDER = [1, ...Array.from({ length: 37 }, (_, i) => 114 - i)]
@@ -62,14 +76,16 @@ export default function Arabic() {
   const nav = useNavigate()
   const [tab, setTab] = useState<Tab>('letters')
   const [lesson, setLesson] = useState<Lesson | null>(null)
-  const [big, setBig] = useState<{ text: string; name?: string; src?: string } | null>(null)
+  const [big, setBig] = useState<{ text: string; name?: string; play?: () => Promise<boolean>; ref?: string } | null>(null)
   useEffect(() => () => stopVoice(), [])
 
   const tap = (text: string, rec: string, name?: string) => {
     sfx('pop')
+    // a Qari recording added for this cell wins; otherwise a letter the Qari recites alone in the Quran
     const src = recording(rec)
-    setBig({ text, name, src })
-    if (src) playRecording(src)
+    const play = src ? () => playRecording(src) : letterSound(text)
+    setBig({ text, name, play, ref: !src ? LETTER_CLIPS[text]?.ref : undefined })
+    play?.()
   }
 
   return (
@@ -150,9 +166,10 @@ export default function Arabic() {
           <div className="card center pop-in" style={{ gap: 8, minWidth: 260 }} onClick={e => e.stopPropagation()}>
             <span className="arabic" style={{ fontSize: 'clamp(90px, 22vw, 170px)', lineHeight: 1.5, color: '#1E6B52' }}>{big.text}</span>
             {big.name && <span style={{ fontSize: 30, fontWeight: 800 }}>{big.name}</span>}
-            {!big.src && <span style={{ fontSize: 15, opacity: .7, maxWidth: 300, textAlign: 'center' }}>Read this with your parent or teacher. Its Qari recording has not been added yet</span>}
+            {big.ref && <span style={{ fontSize: 14, opacity: .7, maxWidth: 320, textAlign: 'center' }}>Recited by {RECITER.name}, from the Quran ({big.ref})</span>}
+            {!big.play && <span style={{ fontSize: 15, opacity: .7, maxWidth: 300, textAlign: 'center' }}>Read this with your parent or teacher. Its Qari recording has not been added yet</span>}
             <div className="row" style={{ justifyContent: 'center' }}>
-              {big.src && <button className="btn mint" onClick={() => playRecording(big.src!)}><Icon.speaker /> Listen</button>}
+              {big.play && <button className="btn mint" onClick={() => big.play!()}><Icon.speaker /> Listen</button>}
               <button className="btn" onClick={() => { stopVoice(); setBig(null) }}>Done</button>
             </div>
           </div>
