@@ -28,17 +28,25 @@ export default function Islamic() {
         {TABS.map(t => <button key={t.id} className={`pill ${tab === t.id ? 'on' : ''}`} onClick={() => { sfx('tap'); setTab(t.id); setMcat(null) }}>{t.en} <span className="ur" style={{ fontSize: 15 }}>{t.ur}</span></button>)}
       </div>
 
-      {(tab === 'duas' || tab === 'kalimas') && (
+      {(tab === 'duas' || tab === 'kalimas') && (tab === 'duas'
+        ? [{ en: 'Duas from the Quran, recited by a Qari', ur: 'قرآنی دعائیں، قاری کی آواز میں', list: ISLAMIC.duas.filter(d => d.quran) },
+           { en: 'Everyday duas, read with your parents', ur: 'روزمرہ کی دعائیں، والدین کے ساتھ پڑھیں', list: ISLAMIC.duas.filter(d => !d.quran) }]
+        : [{ en: '', ur: '', list: ISLAMIC.kalimas }]
+      ).map(group => (
+        <div key={group.en || 'k'} style={{ marginBottom: 18 }}>
+        {group.en && <div className="center" style={{ marginBottom: 10 }}><BiLabel en={group.en} ur={group.ur} size={20} /></div>}
         <div className="grid big">
-          {(tab === 'duas' ? ISLAMIC.duas : ISLAMIC.kalimas).map((d, k) => (
-            <button key={d.id} className="tile pop-in" style={{ background: TINTS[k % TINTS.length], animationDelay: `${k * 30}ms` }}
+          {group.list.map((d, k) => (
+            <button key={d.id} className="tile pop-in" style={{ position: 'relative', background: TINTS[k % TINTS.length], animationDelay: `${k * 30}ms` }}
               onClick={() => { sfx('pop'); bumpProgress(`dua:${d.id}`); setOpen({ d, rec: tab === 'kalimas' ? keys.kalima(k) : keys.dua(d.id) }); sayBi({ en: d.title_en, ur: d.title_ur }, settings.lang) }}>
               {d.art && <Art id={d.art} size={80} />}
               <BiLabel en={d.title_en} ur={d.title_ur} size={21} />
+              {d.quran && <span style={{ position: 'absolute', top: 8, right: 8, width: 26, height: 26, display: 'grid', opacity: .8 }} aria-label="Has a recitation"><Icon.speaker /></span>}
             </button>
           ))}
         </div>
-      )}
+        </div>
+      ))}
 
       {tab === 'pillars' && (
         <div className="grid big">
@@ -108,20 +116,12 @@ export default function Islamic() {
   )
 }
 
-/* Duas that are words of the Quran: Al-Husary recites the full verse they come from (the dua is part of it). */
-/* part: [from, to] in seconds inside the verse recording, used when the dua is the exact words the Qari reads
- * between two pauses (checked against Quran.com word timings), so the child hears only the dua. */
-const QURAN_DUAS: Record<string, { ref: string; verses: [number, number][]; part?: [number, number] }> = {
-  bismillah: { ref: 'Al-Fatiha 1:1', verses: [[1, 1]] },
-  for_parents: { ref: 'Al-Isra 17:24', verses: [[17, 24]] },
-  for_knowledge: { ref: 'Ta-Ha 20:114', verses: [[20, 114]] },
-  travelling: { ref: 'Az-Zukhruf 43:13 to 14', verses: [[43, 13], [43, 14]] },
-  alhamdulillah: { ref: 'An-Nahl 16:75', verses: [[16, 75]], part: [41.06, 44.1] },
-}
-async function playVerses(verses: [number, number][], part?: [number, number]) {
-  for (const [n, a] of verses) {
-    const src = recording(keys.ayah(n, a))
-    if (!src || !(await playRecording(src, part?.[1], part?.[0]))) return
+/* Plays the exact words of the dua from the Qari's recitation, clip by clip. */
+async function playQuranDua(clips: NonNullable<Dua['quran']>['clips']) {
+  for (const c of clips) {
+    const src = recording(keys.ayah(c.v[0], c.v[1]))
+    // no fade: the clip already ends inside the Qari's pause, so nothing of the words is cut
+    if (!src || !(await playRecording(src, c.to, c.from, false))) return
   }
 }
 
@@ -140,15 +140,16 @@ function DuaCard({ d, rec, onClose }: { d: Dua; rec: string; onClose: () => void
         {settings.lang !== 'en' && <p className="ur" style={{ fontSize: 22, margin: 0 }}>{d.ur}</p>}
         <div className="row" style={{ justifyContent: 'center', marginTop: 6 }}>
           {src && <button className="btn mint" onClick={() => playRecording(src)}><Icon.speaker /> Listen to the recitation</button>}
-          {!src && QURAN_DUAS[d.id] && <button className="btn mint" onClick={() => playVerses(QURAN_DUAS[d.id].verses, QURAN_DUAS[d.id].part)}><Icon.speaker /> {QURAN_DUAS[d.id].part ? 'Listen to the recitation' : 'Listen to the Quran verse'}</button>}
+          {!src && d.quran && <button className="btn mint" onClick={() => playQuranDua(d.quran!.clips)}><Icon.speaker /> Listen to the recitation</button>}
           <button className="btn sky" onClick={() => sayBi(d, settings.lang)}><Icon.speaker /> Meaning</button>
           <button className="btn" onClick={() => { reward.correct('dua', { big: true }); onClose() }}><Icon.check /> I learned it</button>
         </div>
-        {!src && QURAN_DUAS[d.id] && (
+        {!src && d.quran && (
           <p style={{ fontSize: 13, opacity: .7, margin: 0, textAlign: 'center' }}>
-            This dua is from the Quran ({QURAN_DUAS[d.id].ref}). {d.id === 'bismillah' || QURAN_DUAS[d.id].part ? 'Recited' : 'The whole verse is recited'} by {RECITER.name}. The first listen needs the internet.
+            From the Quran, {d.quran.ref}. Recited by {RECITER.name}. The first listen needs the internet.
           </p>
         )}
+        {!src && !d.quran && <p style={{ fontSize: 13, opacity: .7, margin: 0, textAlign: 'center' }}>This dua is not recorded by a Qari yet</p>}
         <p style={{ fontSize: 13, opacity: .6, margin: 0 }}>Recite the Arabic with your parents</p>
         <p style={{ fontSize: 12, opacity: .55, margin: 0 }}>Parents: this Arabic text is waiting to be checked by a scholar</p>
       </div>

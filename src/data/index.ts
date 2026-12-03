@@ -33,7 +33,11 @@ export type Shape = { id: string; en: string; ur: string; roman: string; sides?:
 export type Step = { en: string; ur: string; art?: string | null }
 export type Habit = { id: string; cat?: string; en: string; ur: string; color: string; art?: string | null; steps: Step[] }
 export type HabitCat = { id: string; en: string; ur: string; art: string; color: string }
-export type Dua = { id: string; title_en: string; title_ur: string; arabic: string; roman: string; en: string; ur: string; art?: string | null }
+/** quran: the dua is these exact words of the Quran; each clip is a verse, or the part of it between two pauses of the Qari (seconds) */
+export type Dua = {
+  id: string; title_en: string; title_ur: string; arabic: string; roman: string; en: string; ur: string; art?: string | null
+  quran?: { ref: string; clips: { v: [number, number]; from?: number; to?: number }[] }
+}
 export type Islamic = {
   duas: Dua[]; kalimas: Dua[]
   months: { en: string; ur: string; arabic?: string }[]

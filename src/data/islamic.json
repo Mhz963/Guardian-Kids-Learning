@@ -1,2340 +1,2630 @@
 {
-  "duas": [
-    {
-      "id": "bismillah",
-      "title_en": "Bismillah",
-      "title_ur": "بسم اللہ",
-      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-      "roman": "Bismillah hir-Rahman nir-Raheem",
-      "en": "In the name of Allah, the Most Kind, the Most Merciful.",
-      "ur": "اللہ کے نام سے شروع جو بڑا مہربان، نہایت رحم والا ہے۔",
-      "art": null
-    },
-    {
-      "id": "before_eating",
-      "title_en": "Before Eating",
-      "title_ur": "کھانے سے پہلے کی دعا",
-      "arabic": "بِسْمِ اللَّهِ",
-      "roman": "Bismillah",
-      "en": "In the name of Allah.",
-      "ur": "اللہ کے نام سے۔",
-      "art": "plate"
-    },
-    {
-      "id": "forgot_bismillah",
-      "title_en": "If You Forget Bismillah",
-      "title_ur": "بسم اللہ بھول جائیں تو",
-      "arabic": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
-      "roman": "Bismillahi awwalahu wa aakhirahu",
-      "en": "In the name of Allah, at the beginning and at the end.",
-      "ur": "اللہ کے نام سے، اس کے شروع میں بھی اور آخر میں بھی۔",
-      "art": "plate"
-    },
-    {
-      "id": "after_eating",
-      "title_en": "After Eating",
-      "title_ur": "کھانے کے بعد کی دعا",
-      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ",
-      "roman": "Alhamdu lillahil-lazi at'amana wa saqana wa ja'alana muslimeen",
-      "en": "All praise is for Allah, who gave us food and drink and made us Muslims.",
-      "ur": "سب تعریفیں اللہ کے لیے ہیں جس نے ہمیں کھلایا، پلایا اور مسلمان بنایا۔",
-      "art": "plate"
-    },
-    {
-      "id": "before_sleeping",
-      "title_en": "Before Sleeping",
-      "title_ur": "سونے سے پہلے کی دعا",
-      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
-      "roman": "Bismika Allahumma amootu wa ahya",
-      "en": "O Allah, in Your name I die and I live.",
-      "ur": "اے اللہ! تیرے ہی نام سے میں مرتا اور جیتا ہوں۔",
-      "art": "bed"
-    },
-    {
-      "id": "waking_up",
-      "title_en": "Waking Up",
-      "title_ur": "جاگنے کی دعا",
-      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
-      "roman": "Alhamdu lillahil-lazi ahyana ba'da ma amatana wa ilaihin-nushoor",
-      "en": "All praise is for Allah, who gave us life after He made us die in sleep, and to Him we will all return.",
-      "ur": "سب تعریفیں اللہ کے لیے ہیں جس نے ہمیں موت (نیند) کے بعد زندگی دی، اور اسی کی طرف لوٹ کر جانا ہے۔",
-      "art": "sun"
-    },
-    {
-      "id": "leaving_home",
-      "title_en": "Leaving the Home",
-      "title_ur": "گھر سے نکلنے کی دعا",
-      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
-      "roman": "Bismillahi tawakkaltu alallah, wa la hawla wa la quwwata illa billah",
-      "en": "In the name of Allah, I trust in Allah. There is no power and no strength except with Allah.",
-      "ur": "اللہ کے نام سے، میں نے اللہ پر بھروسہ کیا۔ اللہ کی مدد کے بغیر نہ کوئی طاقت ہے نہ قوت۔",
-      "art": "door"
-    },
-    {
-      "id": "entering_home",
-      "title_en": "Entering the Home",
-      "title_ur": "گھر میں داخل ہونے کی دعا",
-      "arabic": "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا",
-      "roman": "Bismillahi walajna, wa bismillahi kharajna, wa ala Rabbina tawakkalna",
-      "en": "In the name of Allah we come in, in the name of Allah we go out, and in our Lord we trust.",
-      "ur": "اللہ کے نام سے ہم اندر آئے، اللہ کے نام سے ہم باہر گئے، اور اپنے رب پر ہم نے بھروسہ کیا۔",
-      "art": "house"
-    },
-    {
-      "id": "entering_washroom",
-      "title_en": "Entering the Washroom",
-      "title_ur": "بیت الخلا میں جانے کی دعا",
-      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
-      "roman": "Allahumma inni a'oozu bika minal khubusi wal khaba'is",
-      "en": "O Allah, I ask You to keep me safe from all bad and harmful things.",
-      "ur": "اے اللہ! میں ہر گندی اور بری چیز سے تیری پناہ مانگتا ہوں۔",
-      "art": null
-    },
-    {
-      "id": "leaving_washroom",
-      "title_en": "Leaving the Washroom",
-      "title_ur": "بیت الخلا سے نکلنے کی دعا",
-      "arabic": "غُفْرَانَكَ",
-      "roman": "Ghufranak",
-      "en": "O Allah, I ask for Your forgiveness.",
-      "ur": "اے اللہ! میں تجھ سے معافی مانگتا ہوں۔",
-      "art": null
-    },
-    {
-      "id": "travelling",
-      "title_en": "When Travelling",
-      "title_ur": "سفر کی دعا",
-      "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَىٰ رَبِّنَا لَمُنْقَلِبُونَ",
-      "roman": "Subhanal-lazi sakhkhara lana haza wa ma kunna lahu muqrineen, wa inna ila Rabbina lamunqaliboon",
-      "en": "Glory be to Allah, who made this ride easy for us. We could not have done it ourselves, and to our Lord we will return.",
-      "ur": "پاک ہے وہ ذات جس نے اسے ہمارے قابو میں کر دیا، ہم خود اسے قابو میں نہیں کر سکتے تھے، اور بے شک ہم اپنے رب کی طرف لوٹ کر جانے والے ہیں۔",
-      "art": "car"
-    },
-    {
-      "id": "alhamdulillah",
-      "title_en": "Saying Alhamdulillah",
-      "title_ur": "الحمد للہ کہنا",
-      "arabic": "الْحَمْدُ لِلَّهِ",
-      "roman": "Alhamdulillah",
-      "en": "All praise is for Allah. We say it when we are thankful, and when we sneeze.",
-      "ur": "سب تعریفیں اللہ کے لیے ہیں۔ ہم یہ شکر ادا کرتے وقت اور چھینک آنے پر کہتے ہیں۔",
-      "art": null
-    },
-    {
-      "id": "sneeze_reply",
-      "title_en": "When Someone Sneezes",
-      "title_ur": "کسی کو چھینک آئے تو",
-      "arabic": "يَرْحَمُكَ اللَّهُ",
-      "roman": "Yarhamukallah",
-      "en": "May Allah have mercy on you. We say this when someone sneezes and says Alhamdulillah.",
-      "ur": "اللہ آپ پر رحم کرے۔ جب کوئی چھینک کر الحمد للہ کہے تو ہم یہ کہتے ہیں۔",
-      "art": "nose"
-    },
-    {
-      "id": "sneeze_answer",
-      "title_en": "Answering Yarhamukallah",
-      "title_ur": "یرحمک اللہ کا جواب",
-      "arabic": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
-      "roman": "Yahdeekumullahu wa yuslihu baalakum",
-      "en": "May Allah guide you and make things good for you.",
-      "ur": "اللہ آپ کو ہدایت دے اور آپ کا حال اچھا کرے۔",
-      "art": null
-    },
-    {
-      "id": "for_parents",
-      "title_en": "Dua for Parents",
-      "title_ur": "والدین کے لیے دعا",
-      "arabic": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
-      "roman": "Rabbir hamhuma kama rabbayani sagheera",
-      "en": "My Lord, have mercy on my parents, as they cared for me when I was little.",
-      "ur": "اے میرے رب! میرے والدین پر رحم فرما، جیسے انہوں نے بچپن میں میری پرورش کی۔",
-      "art": "house"
-    },
-    {
-      "id": "for_knowledge",
-      "title_en": "Dua for Knowledge",
-      "title_ur": "علم کے لیے دعا",
-      "arabic": "رَبِّ زِدْنِي عِلْمًا",
-      "roman": "Rabbi zidni ilma",
-      "en": "My Lord, help me learn more.",
-      "ur": "اے میرے رب! میرے علم میں اضافہ فرما۔",
-      "art": "book"
-    }
-  ],
-  "kalimas": [
-    {
-      "id": "kalima_1",
-      "title_en": "First Kalima (Tayyib)",
-      "title_ur": "پہلا کلمہ طیب",
-      "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ",
-      "roman": "La ilaha illallahu Muhammadur Rasoolullah",
-      "en": "There is no god but Allah. Muhammad, peace be upon him, is the Messenger of Allah.",
-      "ur": "اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
-      "art": null
-    },
-    {
-      "id": "kalima_2",
-      "title_en": "Second Kalima (Shahadat)",
-      "title_ur": "دوسرا کلمہ شہادت",
-      "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
-      "roman": "Ash-hadu an la ilaha illallahu wahdahu la shareeka lahu, wa ash-hadu anna Muhammadan abduhu wa rasooluhu",
-      "en": "I bear witness that there is no god but Allah, He is One and has no partner. And I bear witness that Muhammad, peace be upon him, is His servant and His Messenger.",
-      "ur": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔",
-      "art": null
-    },
-    {
-      "id": "kalima_3",
-      "title_en": "Third Kalima (Tamjeed)",
-      "title_ur": "تیسرا کلمہ تمجید",
-      "arabic": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَٰهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
-      "roman": "Subhanallahi wal hamdu lillahi wa la ilaha illallahu wallahu akbar, wa la hawla wa la quwwata illa billahil aliyyil azeem",
-      "en": "Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest. There is no power and no strength except with Allah, the Most High, the Most Great.",
-      "ur": "اللہ پاک ہے، سب تعریفیں اللہ کے لیے ہیں، اللہ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے۔ گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی طرف سے ہے جو بلند اور عظمت والا ہے۔",
-      "art": null
-    },
-    {
-      "id": "kalima_4",
-      "title_en": "Fourth Kalima (Tauheed)",
-      "title_ur": "چوتھا کلمہ توحید",
-      "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ حَيٌّ لَا يَمُوتُ أَبَدًا أَبَدًا، ذُو الْجَلَالِ وَالْإِكْرَامِ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
-      "roman": "La ilaha illallahu wahdahu la shareeka lahu, lahul mulku wa lahul hamdu, yuhyi wa yumeetu, wa huwa hayyul la yamootu abadan abada, zul jalali wal ikram, biyadihil khair, wa huwa ala kulli shai'in qadeer",
-      "en": "There is no god but Allah, He is One and has no partner. His is the kingdom and His is all praise. He gives life and He gives death, and He is Ever Living and will never die. He is the Lord of majesty and honour. All good is in His hand, and He has power over everything.",
-      "ur": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ اسی کی بادشاہی ہے اور اسی کے لیے سب تعریفیں ہیں۔ وہی زندہ کرتا ہے اور وہی موت دیتا ہے، اور وہ ہمیشہ زندہ ہے، اسے کبھی موت نہیں آئے گی۔ وہ بڑی شان اور عزت والا ہے۔ ہر بھلائی اسی کے ہاتھ میں ہے اور وہ ہر چیز پر قادر ہے۔",
-      "art": null
-    },
-    {
-      "id": "kalima_5",
-      "title_en": "Fifth Kalima (Astaghfar)",
-      "title_ur": "پانچواں کلمہ استغفار",
-      "arabic": "أَسْتَغْفِرُ اللَّهَ رَبِّي مِنْ كُلِّ ذَنْبٍ أَذْنَبْتُهُ عَمْدًا أَوْ خَطَأً، سِرًّا أَوْ عَلَانِيَةً، وَأَتُوبُ إِلَيْهِ مِنَ الذَّنْبِ الَّذِي أَعْلَمُ وَمِنَ الذَّنْبِ الَّذِي لَا أَعْلَمُ، إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ وَسَتَّارُ الْعُيُوبِ وَغَفَّارُ الذُّنُوبِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
-      "roman": "Astaghfirullaha rabbi min kulli zambin aznabtuhu amadan aw khata'an, sirran aw alaniyatan, wa atoobu ilaihi minaz zambil lazi a'lamu wa minaz zambil lazi la a'lamu, innaka anta allamul ghuyoobi wa sattarul uyoobi wa ghaffaruz zunoobi, wa la hawla wa la quwwata illa billahil aliyyil azeem",
-      "en": "I ask forgiveness from Allah, my Lord, for every sin I have done, on purpose or by mistake, in secret or in the open. I turn to Him in repentance for the sins I know and the sins I do not know. You know all that is hidden, You cover our faults and You forgive our sins. There is no power and no strength except with Allah, the Most High, the Most Great.",
-      "ur": "میں اللہ سے معافی مانگتا ہوں جو میرا رب ہے، ہر اس گناہ سے جو میں نے جان بوجھ کر کیا یا بھول کر، چھپ کر کیا یا کھلے عام۔ اور میں اس کی طرف توبہ کرتا ہوں اس گناہ سے جو میں جانتا ہوں اور اس گناہ سے جو میں نہیں جانتا۔ بے شک تو چھپی باتوں کو جاننے والا، عیبوں کو چھپانے والا اور گناہوں کو بخشنے والا ہے۔ اور گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی طرف سے ہے جو بلند اور عظمت والا ہے۔",
-      "art": null
-    },
-    {
-      "id": "kalima_6",
-      "title_en": "Sixth Kalima (Radd-e-Kufr)",
-      "title_ur": "چھٹا کلمہ رد کفر",
-      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ أَنْ أُشْرِكَ بِكَ شَيْئًا وَأَنَا أَعْلَمُ بِهِ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ بِهِ، تُبْتُ عَنْهُ وَتَبَرَّأْتُ مِنَ الْكُفْرِ وَالشِّرْكِ وَالْكِذْبِ وَالْغِيبَةِ وَالْبِدْعَةِ وَالنَّمِيمَةِ وَالْفَوَاحِشِ وَالْبُهْتَانِ وَالْمَعَاصِي كُلِّهَا، وَأَسْلَمْتُ وَأَقُولُ لَا إِلَٰهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ",
-      "roman": "Allahumma inni a'oozu bika min an ushrika bika shai'an wa ana a'lamu bihi, wa astaghfiruka lima la a'lamu bihi, tubtu anhu wa tabarra'tu minal kufri wash shirki wal kizbi wal gheebati wal bid'ati wan nameemati wal fawahishi wal buhtani wal ma'asi kulliha, wa aslamtu wa aqoolu la ilaha illallahu Muhammadur Rasoolullah",
-      "en": "O Allah, I seek Your protection from knowingly making anything a partner with You, and I ask Your forgiveness for what I do not know. I turn away from it, and I free myself from disbelief, making partners with Allah, lying, backbiting, wrong new ways in religion, telling tales, shameful acts, false blame and all sins. I accept Islam and I say: there is no god but Allah, Muhammad, peace be upon him, is the Messenger of Allah.",
-      "ur": "اے اللہ! میں تیری پناہ مانگتا ہوں اس بات سے کہ جان بوجھ کر کسی چیز کو تیرا شریک بناؤں، اور تجھ سے معافی مانگتا ہوں اس گناہ کی جو میں نہیں جانتا۔ میں نے اس سے توبہ کی اور میں بیزار ہوا کفر سے، شرک سے، جھوٹ سے، غیبت سے، بدعت سے، چغلی سے، بے حیائی کے کاموں سے، بہتان سے اور ہر قسم کے گناہوں سے۔ اور میں اسلام لایا اور کہتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
-      "art": null
-    }
-  ],
-  "months": [
-    {
-      "n": 1,
-      "id": "muharram",
-      "en": "Muharram",
-      "ur": "محرم",
-      "roman": "Muharram",
-      "arabic": "مُحَرَّم"
-    },
-    {
-      "n": 2,
-      "id": "safar",
-      "en": "Safar",
-      "ur": "صفر",
-      "roman": "Safar",
-      "arabic": "صَفَر"
-    },
-    {
-      "n": 3,
-      "id": "rabi_ul_awwal",
-      "en": "Rabi ul Awwal",
-      "ur": "ربیع الاول",
-      "roman": "Rabi-ul-Awwal",
-      "arabic": "رَبِيع الأَوَّل"
-    },
-    {
-      "n": 4,
-      "id": "rabi_us_sani",
-      "en": "Rabi us Sani",
-      "ur": "ربیع الثانی",
-      "roman": "Rabi-us-Sani",
-      "arabic": "رَبِيع الآخِر"
-    },
-    {
-      "n": 5,
-      "id": "jumada_al_ula",
-      "en": "Jumada al Ula",
-      "ur": "جمادی الاول",
-      "roman": "Jamadi-ul-Awwal",
-      "arabic": "جُمَادَى الأُولَى"
-    },
-    {
-      "n": 6,
-      "id": "jumada_al_ukhra",
-      "en": "Jumada al Ukhra",
-      "ur": "جمادی الثانی",
-      "roman": "Jamadi-us-Sani",
-      "arabic": "جُمَادَى الآخِرَة"
-    },
-    {
-      "n": 7,
-      "id": "rajab",
-      "en": "Rajab",
-      "ur": "رجب",
-      "roman": "Rajab",
-      "arabic": "رَجَب"
-    },
-    {
-      "n": 8,
-      "id": "shaban",
-      "en": "Shaban",
-      "ur": "شعبان",
-      "roman": "Shaban",
-      "arabic": "شَعْبَان"
-    },
-    {
-      "n": 9,
-      "id": "ramadan",
-      "en": "Ramadan",
-      "ur": "رمضان",
-      "roman": "Ramzan",
-      "arabic": "رَمَضَان"
-    },
-    {
-      "n": 10,
-      "id": "shawwal",
-      "en": "Shawwal",
-      "ur": "شوال",
-      "roman": "Shawwal",
-      "arabic": "شَوَّال"
-    },
-    {
-      "n": 11,
-      "id": "dhul_qadah",
-      "en": "Dhul Qadah",
-      "ur": "ذوالقعدہ",
-      "roman": "Zul-Qa'dah",
-      "arabic": "ذُو القَعْدَة"
-    },
-    {
-      "n": 12,
-      "id": "dhul_hijjah",
-      "en": "Dhul Hijjah",
-      "ur": "ذوالحجہ",
-      "roman": "Zul-Hijjah",
-      "arabic": "ذُو الحِجَّة"
-    }
-  ],
-  "pillars": [
-    {
-      "n": 1,
-      "id": "shahadah",
-      "en": "Shahadah",
-      "ur": "کلمہ شہادت",
-      "roman": "Kalima Shahadat",
-      "explain_en": "We believe there is only one Allah, and Muhammad, peace be upon him, is His Messenger.",
-      "explain_ur": "ہم مانتے ہیں کہ اللہ ایک ہے اور محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
-      "art": null
-    },
-    {
-      "n": 2,
-      "id": "salah",
-      "en": "Salah",
-      "ur": "نماز",
-      "roman": "Namaz",
-      "explain_en": "We pray to Allah five times every day.",
-      "explain_ur": "ہم روزانہ پانچ وقت نماز پڑھتے ہیں۔",
-      "art": null
-    },
-    {
-      "n": 3,
-      "id": "sawm",
-      "en": "Fasting",
-      "ur": "روزہ",
-      "roman": "Roza",
-      "explain_en": "Grown-ups fast in Ramadan, with no food or drink from dawn until sunset.",
-      "explain_ur": "رمضان میں بڑے صبح سے شام تک روزہ رکھتے ہیں اور کچھ نہیں کھاتے پیتے۔",
-      "art": null
-    },
-    {
-      "n": 4,
-      "id": "zakah",
-      "en": "Zakat",
-      "ur": "زکوٰۃ",
-      "roman": "Zakat",
-      "explain_en": "We share part of our money with people who need help.",
-      "explain_ur": "ہم اپنے مال کا کچھ حصہ ضرورت مند لوگوں کو دیتے ہیں۔",
-      "art": null
-    },
-    {
-      "n": 5,
-      "id": "hajj",
-      "en": "Hajj",
-      "ur": "حج",
-      "roman": "Hajj",
-      "explain_en": "Muslims who are able visit the Kaaba in Makkah once in their life.",
-      "explain_ur": "جو مسلمان استطاعت رکھتے ہیں وہ زندگی میں ایک بار مکہ جا کر حج کرتے ہیں۔",
-      "art": null
-    }
-  ],
-  "manners": [
-    {
-      "id": "greet_say_assalamu_alaikum_when_you_meet_someo",
-      "cat": "greet",
-      "en": "Say Assalamu alaikum when you meet someone.",
-      "ur": "کسی سے ملیں تو السلام علیکم کہیں۔",
-      "art": null
-    },
-    {
-      "id": "greet_reply_with_wa_alaikumus_salaam",
-      "cat": "greet",
-      "en": "Reply with Wa alaikumus salaam.",
-      "ur": "سلام کا جواب وعلیکم السلام سے دیں۔",
-      "art": null
-    },
-    {
-      "id": "greet_say_salaam_when_you_come_into_the_house",
-      "cat": "greet",
-      "en": "Say salaam when you come into the house.",
-      "ur": "گھر میں داخل ہوں تو سلام کریں۔",
-      "art": "house"
-    },
-    {
-      "id": "greet_say_salaam_to_people_you_know_and_people",
-      "cat": "greet",
-      "en": "Say salaam to people you know and people you do not know.",
-      "ur": "جان پہچان والوں اور انجان لوگوں، سب کو سلام کریں۔",
-      "art": null
-    },
-    {
-      "id": "greet_say_please_when_you_ask_for_something",
-      "cat": "greet",
-      "en": "Say please when you ask for something.",
-      "ur": "کچھ مانگیں تو مہربانی سے مانگیں۔",
-      "art": null
-    },
-    {
-      "id": "greet_say_thank_you_or_jazakallah_when_someone",
-      "cat": "greet",
-      "en": "Say thank you, or JazakAllah, when someone helps you.",
-      "ur": "کوئی مدد کرے تو شکریہ یا جزاک اللہ کہیں۔",
-      "art": null
-    },
-    {
-      "id": "greet_say_sorry_when_you_make_a_mistake",
-      "cat": "greet",
-      "en": "Say sorry when you make a mistake.",
-      "ur": "غلطی ہو جائے تو معافی مانگیں۔",
-      "art": null
-    },
-    {
-      "id": "greet_speak_softly_do_not_shout",
-      "cat": "greet",
-      "en": "Speak softly. Do not shout.",
-      "ur": "آہستہ اور نرمی سے بولیں، چیخیں نہیں۔",
-      "art": null
-    },
-    {
-      "id": "greet_listen_when_others_are_talking",
-      "cat": "greet",
-      "en": "Listen when others are talking.",
-      "ur": "جب کوئی بات کر رہا ہو تو غور سے سنیں۔",
-      "art": "ear"
-    },
-    {
-      "id": "greet_do_not_interrupt_wait_for_your_turn_to_s",
-      "cat": "greet",
-      "en": "Do not interrupt. Wait for your turn to speak.",
-      "ur": "کسی کی بات نہ کاٹیں، اپنی باری کا انتظار کریں۔",
-      "art": null
-    },
-    {
-      "id": "greet_say_alhamdulillah_when_you_sneeze",
-      "cat": "greet",
-      "en": "Say Alhamdulillah when you sneeze.",
-      "ur": "چھینک آئے تو الحمدللہ کہیں۔",
-      "art": "nose"
-    },
-    {
-      "id": "greet_cover_your_mouth_when_you_sneeze_or_yawn",
-      "cat": "greet",
-      "en": "Cover your mouth when you sneeze or yawn.",
-      "ur": "چھینک یا جمائی آئے تو منہ ڈھانپیں۔",
-      "art": "hand"
-    },
-    {
-      "id": "greet_say_inshaallah_when_you_plan_to_do_somet",
-      "cat": "greet",
-      "en": "Say InshaAllah when you plan to do something.",
-      "ur": "کوئی کام کرنے کا ارادہ ہو تو ان شاء اللہ کہیں۔",
-      "art": null
-    },
-    {
-      "id": "eat_say_bismillah_before_you_eat",
-      "cat": "eat",
-      "en": "Say Bismillah before you eat.",
-      "ur": "کھانے سے پہلے بسم اللہ پڑھیں۔",
-      "art": "plate"
-    },
-    {
-      "id": "eat_wash_your_hands_before_and_after_eating",
-      "cat": "eat",
-      "en": "Wash your hands before and after eating.",
-      "ur": "کھانے سے پہلے اور بعد ہاتھ دھوئیں۔",
-      "art": "soap"
-    },
-    {
-      "id": "eat_eat_and_drink_with_your_right_hand",
-      "cat": "eat",
-      "en": "Eat and drink with your right hand.",
-      "ur": "دائیں ہاتھ سے کھائیں اور پئیں۔",
-      "art": "hand"
-    },
-    {
-      "id": "eat_sit_down_when_you_eat_and_drink",
-      "cat": "eat",
-      "en": "Sit down when you eat and drink.",
-      "ur": "بیٹھ کر کھائیں اور پئیں۔",
-      "art": "chair"
-    },
-    {
-      "id": "eat_eat_from_the_side_of_the_plate_near_you",
-      "cat": "eat",
-      "en": "Eat from the side of the plate near you.",
-      "ur": "پلیٹ میں اپنے سامنے سے کھائیں۔",
-      "art": "plate"
-    },
-    {
-      "id": "eat_take_small_bites_and_chew_well",
-      "cat": "eat",
-      "en": "Take small bites and chew well.",
-      "ur": "چھوٹے نوالے لیں اور اچھی طرح چبائیں۔",
-      "art": "bread"
-    },
-    {
-      "id": "eat_do_not_talk_with_food_in_your_mouth",
-      "cat": "eat",
-      "en": "Do not talk with food in your mouth.",
-      "ur": "منہ میں کھانا ہو تو بات نہ کریں۔",
-      "art": "mouth"
-    },
-    {
-      "id": "eat_take_only_what_you_can_finish",
-      "cat": "eat",
-      "en": "Take only what you can finish.",
-      "ur": "اتنا ہی لیں جتنا کھا سکیں۔",
-      "art": "rice"
-    },
-    {
-      "id": "eat_do_not_waste_food",
-      "cat": "eat",
-      "en": "Do not waste food.",
-      "ur": "کھانا ضائع نہ کریں۔",
-      "art": "apple"
-    },
-    {
-      "id": "eat_never_say_bad_things_about_food",
-      "cat": "eat",
-      "en": "Never say bad things about food.",
-      "ur": "کھانے میں عیب نہ نکالیں۔",
-      "art": "plate"
-    },
-    {
-      "id": "eat_drink_water_in_three_small_sips",
-      "cat": "eat",
-      "en": "Drink water in three small sips.",
-      "ur": "پانی تین سانسوں میں تھوڑا تھوڑا پئیں۔",
-      "art": "cup"
-    },
-    {
-      "id": "eat_say_alhamdulillah_after_you_eat",
-      "cat": "eat",
-      "en": "Say Alhamdulillah after you eat.",
-      "ur": "کھانے کے بعد الحمدللہ کہیں۔",
-      "art": null
-    },
-    {
-      "id": "eat_wait_for_everyone_before_you_start_eatin",
-      "cat": "eat",
-      "en": "Wait for everyone before you start eating.",
-      "ur": "سب کے آنے کا انتظار کریں، پھر کھانا شروع کریں۔",
-      "art": null
-    },
-    {
-      "id": "eat_help_clear_the_table_after_the_meal",
-      "cat": "eat",
-      "en": "Help clear the table after the meal.",
-      "ur": "کھانے کے بعد برتن سمیٹنے میں مدد کریں۔",
-      "art": "spoon"
-    },
-    {
-      "id": "family_listen_to_your_mother_and_father",
-      "cat": "family",
-      "en": "Listen to your mother and father.",
-      "ur": "امی اور ابو کی بات مانیں۔",
-      "art": null
-    },
-    {
-      "id": "family_speak_to_your_parents_with_love_and_resp",
-      "cat": "family",
-      "en": "Speak to your parents with love and respect.",
-      "ur": "والدین سے پیار اور ادب سے بات کریں۔",
-      "art": null
-    },
-    {
-      "id": "family_never_say_uff_to_your_parents",
-      "cat": "family",
-      "en": "Never say uff to your parents.",
-      "ur": "والدین کو کبھی اف تک نہ کہیں۔",
-      "art": null
-    },
-    {
-      "id": "family_make_dua_for_your_parents_every_day",
-      "cat": "family",
-      "en": "Make dua for your parents every day.",
-      "ur": "روزانہ والدین کے لیے دعا کریں۔",
-      "art": null
-    },
-    {
-      "id": "family_help_at_home_without_being_asked",
-      "cat": "family",
-      "en": "Help at home without being asked.",
-      "ur": "کہے بغیر گھر کے کاموں میں مدد کریں۔",
-      "art": "house"
-    },
-    {
-      "id": "family_be_kind_to_your_brothers_and_sisters",
-      "cat": "family",
-      "en": "Be kind to your brothers and sisters.",
-      "ur": "بہن بھائیوں سے پیار سے پیش آئیں۔",
-      "art": null
-    },
-    {
-      "id": "family_ask_before_you_take_something_that_is_no",
-      "cat": "family",
-      "en": "Ask before you take something that is not yours.",
-      "ur": "کسی کی چیز لینے سے پہلے اجازت لیں۔",
-      "art": null
-    },
-    {
-      "id": "family_knock_and_ask_before_you_enter_a_room",
-      "cat": "family",
-      "en": "Knock and ask before you enter a room.",
-      "ur": "کمرے میں جانے سے پہلے دروازہ کھٹکھٹائیں اور اجازت لیں۔",
-      "art": "door"
-    },
-    {
-      "id": "family_tidy_your_toys_after_you_play",
-      "cat": "family",
-      "en": "Tidy your toys after you play.",
-      "ur": "کھیلنے کے بعد اپنے کھلونے سمیٹیں۔",
-      "art": "box"
-    },
-    {
-      "id": "family_love_and_visit_your_grandparents",
-      "cat": "family",
-      "en": "Love and visit your grandparents.",
-      "ur": "دادا دادی اور نانا نانی سے پیار کریں اور ان سے ملنے جائیں۔",
-      "art": null
-    },
-    {
-      "id": "family_kiss_your_mother_s_and_father_s_hands_wi",
-      "cat": "family",
-      "en": "Kiss your mother's and father's hands with love.",
-      "ur": "پیار سے امی ابو کے ہاتھ چومیں۔",
-      "art": "hand"
-    },
-    {
-      "id": "family_hug_your_family_and_tell_them_you_love_t",
-      "cat": "family",
-      "en": "Hug your family and tell them you love them.",
-      "ur": "گھر والوں کو گلے لگائیں اور بتائیں کہ آپ ان سے پیار کرتے ہیں۔",
-      "art": null
-    },
-    {
-      "id": "family_stand_up_when_your_parents_come_into_the",
-      "cat": "family",
-      "en": "Stand up when your parents come into the room.",
-      "ur": "جب امی ابو کمرے میں آئیں تو کھڑے ہو جائیں۔",
-      "art": null
-    },
-    {
-      "id": "family_do_not_walk_in_front_of_your_parents_wal",
-      "cat": "family",
-      "en": "Do not walk in front of your parents. Walk beside or behind them.",
-      "ur": "امی ابو کے آگے نہ چلیں، ان کے ساتھ یا پیچھے چلیں۔",
-      "art": "foot"
-    },
-    {
-      "id": "family_bring_your_parents_a_glass_of_water",
-      "cat": "family",
-      "en": "Bring your parents a glass of water.",
-      "ur": "امی ابو کو پانی کا گلاس لا کر دیں۔",
-      "art": "cup"
-    },
-    {
-      "id": "family_answer_your_parents_when_they_call_you",
-      "cat": "family",
-      "en": "Answer your parents when they call you.",
-      "ur": "امی ابو آواز دیں تو فوراً جواب دیں۔",
-      "art": "ear"
-    },
-    {
-      "id": "family_tell_your_parents_where_you_are_going",
-      "cat": "family",
-      "en": "Tell your parents where you are going.",
-      "ur": "امی ابو کو بتا کر جائیں کہ کہاں جا رہے ہیں۔",
-      "art": null
-    },
-    {
-      "id": "family_take_care_of_your_parents_when_they_are_",
-      "cat": "family",
-      "en": "Take care of your parents when they are sick.",
-      "ur": "امی ابو بیمار ہوں تو ان کا خیال رکھیں۔",
-      "art": null
-    },
-    {
-      "id": "family_be_gentle_with_babies_at_home",
-      "cat": "family",
-      "en": "Be gentle with babies at home.",
-      "ur": "گھر کے چھوٹے بچوں کے ساتھ نرمی سے پیش آئیں۔",
-      "art": null
-    },
-    {
-      "id": "family_do_not_fight_with_your_brothers_and_sist",
-      "cat": "family",
-      "en": "Do not fight with your brothers and sisters.",
-      "ur": "بہن بھائیوں سے لڑائی نہ کریں۔",
-      "art": null
-    },
-    {
-      "id": "family_make_your_parents_smile_with_good_deeds",
-      "cat": "family",
-      "en": "Make your parents smile with good deeds.",
-      "ur": "اچھے کام کر کے امی ابو کو خوش کریں۔",
-      "art": null
-    },
-    {
-      "id": "home_make_your_bed_every_morning",
-      "cat": "home",
-      "en": "Make your bed every morning.",
-      "ur": "ہر صبح اپنا بستر خود ٹھیک کریں۔",
-      "art": "bed"
-    },
-    {
-      "id": "home_fold_your_clothes_and_put_them_away",
-      "cat": "home",
-      "en": "Fold your clothes and put them away.",
-      "ur": "اپنے کپڑے تہہ کر کے رکھیں۔",
-      "art": "shirt"
-    },
-    {
-      "id": "home_put_dirty_clothes_in_the_wash_basket",
-      "cat": "home",
-      "en": "Put dirty clothes in the wash basket.",
-      "ur": "میلے کپڑے دھونے والی ٹوکری میں ڈالیں۔",
-      "art": "sock"
-    },
-    {
-      "id": "home_help_set_the_table_for_meals",
-      "cat": "home",
-      "en": "Help set the table for meals.",
-      "ur": "کھانے کے لیے دسترخوان لگانے میں مدد کریں۔",
-      "art": "plate"
-    },
-    {
-      "id": "home_water_the_plants_at_home",
-      "cat": "home",
-      "en": "Water the plants at home.",
-      "ur": "گھر کے پودوں کو پانی دیں۔",
-      "art": "flower"
-    },
-    {
-      "id": "home_help_carry_the_shopping_bags",
-      "cat": "home",
-      "en": "Help carry the shopping bags.",
-      "ur": "سودے کے تھیلے اٹھانے میں مدد کریں۔",
-      "art": "bag"
-    },
-    {
-      "id": "home_close_the_door_gently_do_not_slam_it",
-      "cat": "home",
-      "en": "Close the door gently. Do not slam it.",
-      "ur": "دروازہ آہستہ بند کریں، زور سے نہ ماریں۔",
-      "art": "door"
-    },
-    {
-      "id": "home_keep_your_things_in_their_place",
-      "cat": "home",
-      "en": "Keep your things in their place.",
-      "ur": "اپنی چیزیں ان کی جگہ پر رکھیں۔",
-      "art": "box"
-    },
-    {
-      "id": "home_wipe_up_what_you_spill",
-      "cat": "home",
-      "en": "Wipe up what you spill.",
-      "ur": "جو چیز گرائیں اسے خود صاف کریں۔",
-      "art": "towel"
-    },
-    {
-      "id": "home_keep_the_house_quiet_when_someone_is_res",
-      "cat": "home",
-      "en": "Keep the house quiet when someone is resting.",
-      "ur": "جب کوئی آرام کر رہا ہو تو گھر میں خاموشی رکھیں۔",
-      "art": "house"
-    },
-    {
-      "id": "home_take_off_your_shoes_at_the_door",
-      "cat": "home",
-      "en": "Take off your shoes at the door.",
-      "ur": "دروازے پر جوتے اتاریں۔",
-      "art": "shoe"
-    },
-    {
-      "id": "home_help_feed_the_pets_at_home",
-      "cat": "home",
-      "en": "Help feed the pets at home.",
-      "ur": "گھر کے پالتو جانوروں کو کھانا دینے میں مدد کریں۔",
-      "art": "cat"
-    },
-    {
-      "id": "elders_greet_elders_first_with_salaam",
-      "cat": "elders",
-      "en": "Greet elders first with salaam.",
-      "ur": "بڑوں کو پہلے سلام کریں۔",
-      "art": null
-    },
-    {
-      "id": "elders_let_elders_speak_first",
-      "cat": "elders",
-      "en": "Let elders speak first.",
-      "ur": "بڑوں کو پہلے بات کرنے دیں۔",
-      "art": null
-    },
-    {
-      "id": "elders_let_elders_eat_first",
-      "cat": "elders",
-      "en": "Let elders eat first.",
-      "ur": "بڑوں کو پہلے کھانا شروع کرنے دیں۔",
-      "art": "plate"
-    },
-    {
-      "id": "elders_give_your_seat_to_an_elder",
-      "cat": "elders",
-      "en": "Give your seat to an elder.",
-      "ur": "بڑوں کو اپنی جگہ بیٹھنے دیں۔",
-      "art": "chair"
-    },
-    {
-      "id": "elders_speak_politely_to_elders",
-      "cat": "elders",
-      "en": "Speak politely to elders.",
-      "ur": "بڑوں سے ادب سے بات کریں۔",
-      "art": null
-    },
-    {
-      "id": "elders_do_not_argue_with_elders",
-      "cat": "elders",
-      "en": "Do not argue with elders.",
-      "ur": "بڑوں سے بحث نہ کریں۔",
-      "art": null
-    },
-    {
-      "id": "elders_help_elders_walk_and_carry_things",
-      "cat": "elders",
-      "en": "Help elders walk and carry things.",
-      "ur": "بڑوں کو چلنے اور سامان اٹھانے میں مدد دیں۔",
-      "art": "bag"
-    },
-    {
-      "id": "elders_listen_to_the_advice_of_elders",
-      "cat": "elders",
-      "en": "Listen to the advice of elders.",
-      "ur": "بڑوں کی نصیحت غور سے سنیں۔",
-      "art": "ear"
-    },
-    {
-      "id": "elders_visit_old_relatives_and_make_them_happy",
-      "cat": "elders",
-      "en": "Visit old relatives and make them happy.",
-      "ur": "بزرگ رشتہ داروں سے ملنے جائیں اور انہیں خوش کریں۔",
-      "art": "house"
-    },
-    {
-      "id": "elders_show_love_to_younger_children_too",
-      "cat": "elders",
-      "en": "Show love to younger children too.",
-      "ur": "چھوٹوں سے بھی پیار کریں۔",
-      "art": null
-    },
-    {
-      "id": "school_respect_your_teachers",
-      "cat": "school",
-      "en": "Respect your teachers.",
-      "ur": "اپنے اساتذہ کا احترام کریں۔",
-      "art": null
-    },
-    {
-      "id": "school_raise_your_hand_before_you_speak_in_clas",
-      "cat": "school",
-      "en": "Raise your hand before you speak in class.",
-      "ur": "کلاس میں بولنے سے پہلے ہاتھ اٹھائیں۔",
-      "art": "hand"
-    },
-    {
-      "id": "school_be_on_time_for_school",
-      "cat": "school",
-      "en": "Be on time for school.",
-      "ur": "وقت پر اسکول پہنچیں۔",
-      "art": "clock"
-    },
-    {
-      "id": "school_keep_your_books_and_bag_neat",
-      "cat": "school",
-      "en": "Keep your books and bag neat.",
-      "ur": "اپنی کتابیں اور بستہ صاف ستھرا رکھیں۔",
-      "art": "bag"
-    },
-    {
-      "id": "school_do_your_homework_yourself",
-      "cat": "school",
-      "en": "Do your homework yourself.",
-      "ur": "اپنا ہوم ورک خود کریں۔",
-      "art": "pencil"
-    },
-    {
-      "id": "school_help_a_friend_who_does_not_understand",
-      "cat": "school",
-      "en": "Help a friend who does not understand.",
-      "ur": "جو دوست بات نہ سمجھے اس کی مدد کریں۔",
-      "art": null
-    },
-    {
-      "id": "school_ask_questions_when_you_want_to_learn",
-      "cat": "school",
-      "en": "Ask questions when you want to learn.",
-      "ur": "سیکھنے کے لیے سوال پوچھیں۔",
-      "art": null
-    },
-    {
-      "id": "school_take_care_of_books_do_not_tear_pages",
-      "cat": "school",
-      "en": "Take care of books. Do not tear pages.",
-      "ur": "کتابوں کا خیال رکھیں، ان کے صفحے نہ پھاڑیں۔",
-      "art": "book"
-    },
-    {
-      "id": "school_return_what_you_borrow",
-      "cat": "school",
-      "en": "Return what you borrow.",
-      "ur": "جو چیز ادھار لیں وہ واپس کریں۔",
-      "art": "pen"
-    },
-    {
-      "id": "school_say_bismillah_before_you_start_to_study",
-      "cat": "school",
-      "en": "Say Bismillah before you start to study.",
-      "ur": "پڑھائی شروع کرنے سے پہلے بسم اللہ پڑھیں۔",
-      "art": "book"
-    },
-    {
-      "id": "school_make_dua_rabbi_zidni_ilma_my_lord_increa",
-      "cat": "school",
-      "en": "Make dua: Rabbi zidni ilma, my Lord, increase my knowledge.",
-      "ur": "دعا کریں: رب زدنی علماً، اے میرے رب میرے علم میں اضافہ فرما۔",
-      "art": null
-    },
-    {
-      "id": "school_greet_your_teacher_with_salaam",
-      "cat": "school",
-      "en": "Greet your teacher with salaam.",
-      "ur": "استاد کو سلام کریں۔",
-      "art": null
-    },
-    {
-      "id": "school_sit_properly_in_class",
-      "cat": "school",
-      "en": "Sit properly in class.",
-      "ur": "کلاس میں سلیقے سے بیٹھیں۔",
-      "art": "chair"
-    },
-    {
-      "id": "school_keep_your_classroom_clean",
-      "cat": "school",
-      "en": "Keep your classroom clean.",
-      "ur": "اپنی کلاس صاف رکھیں۔",
-      "art": "bin"
-    },
-    {
-      "id": "school_do_not_copy_from_others_in_a_test",
-      "cat": "school",
-      "en": "Do not copy from others in a test.",
-      "ur": "امتحان میں کسی کی نقل نہ کریں۔",
-      "art": "pen"
-    },
-    {
-      "id": "school_wear_your_uniform_neatly",
-      "cat": "school",
-      "en": "Wear your uniform neatly.",
-      "ur": "یونیفارم صاف ستھرا پہنیں۔",
-      "art": "shirt"
-    },
-    {
-      "id": "school_be_kind_to_a_new_child_in_class",
-      "cat": "school",
-      "en": "Be kind to a new child in class.",
-      "ur": "کلاس میں نئے بچے سے پیار سے ملیں۔",
-      "art": null
-    },
-    {
-      "id": "study_study_at_the_same_time_every_day",
-      "cat": "study",
-      "en": "Study at the same time every day.",
-      "ur": "روزانہ ایک ہی وقت پر پڑھیں۔",
-      "art": "clock"
-    },
-    {
-      "id": "study_sit_at_a_table_with_good_light_to_read",
-      "cat": "study",
-      "en": "Sit at a table with good light to read.",
-      "ur": "اچھی روشنی میں میز پر بیٹھ کر پڑھیں۔",
-      "art": "lamp"
-    },
-    {
-      "id": "study_sharpen_your_pencils_before_you_start",
-      "cat": "study",
-      "en": "Sharpen your pencils before you start.",
-      "ur": "پڑھائی سے پہلے پنسلیں تیار رکھیں۔",
-      "art": "pencil"
-    },
-    {
-      "id": "study_write_neatly_and_carefully",
-      "cat": "study",
-      "en": "Write neatly and carefully.",
-      "ur": "صاف اور دھیان سے لکھیں۔",
-      "art": "pen"
-    },
-    {
-      "id": "study_read_a_little_every_day",
-      "cat": "study",
-      "en": "Read a little every day.",
-      "ur": "روزانہ تھوڑا سا پڑھیں۔",
-      "art": "book"
-    },
-    {
-      "id": "study_keep_trying_when_something_is_hard",
-      "cat": "study",
-      "en": "Keep trying when something is hard.",
-      "ur": "کوئی چیز مشکل لگے تو کوشش جاری رکھیں۔",
-      "art": null
-    },
-    {
-      "id": "study_learn_from_your_mistakes",
-      "cat": "study",
-      "en": "Learn from your mistakes.",
-      "ur": "اپنی غلطیوں سے سیکھیں۔",
-      "art": null
-    },
-    {
-      "id": "study_pack_your_school_bag_the_night_before",
-      "cat": "study",
-      "en": "Pack your school bag the night before.",
-      "ur": "رات کو ہی اپنا بستہ تیار کر لیں۔",
-      "art": "bag"
-    },
-    {
-      "id": "study_show_your_homework_to_your_parents",
-      "cat": "study",
-      "en": "Show your homework to your parents.",
-      "ur": "اپنا ہوم ورک امی ابو کو دکھائیں۔",
-      "art": "book"
-    },
-    {
-      "id": "study_take_a_short_break_then_study_again",
-      "cat": "study",
-      "en": "Take a short break, then study again.",
-      "ur": "تھوڑا سا آرام کریں، پھر دوبارہ پڑھیں۔",
-      "art": "clock"
-    },
-    {
-      "id": "study_ask_allah_to_help_you_learn",
-      "cat": "study",
-      "en": "Ask Allah to help you learn.",
-      "ur": "سیکھنے کے لیے اللہ سے مدد مانگیں۔",
-      "art": null
-    },
-    {
-      "id": "friends_take_turns_when_you_play",
-      "cat": "friends",
-      "en": "Take turns when you play.",
-      "ur": "کھیلتے وقت باری باری کھیلیں۔",
-      "art": "ball"
-    },
-    {
-      "id": "friends_share_your_toys_with_friends",
-      "cat": "friends",
-      "en": "Share your toys with friends.",
-      "ur": "دوستوں کے ساتھ اپنے کھلونے بانٹیں۔",
-      "art": "kite"
-    },
-    {
-      "id": "friends_let_others_join_your_game",
-      "cat": "friends",
-      "en": "Let others join your game.",
-      "ur": "دوسروں کو بھی اپنے کھیل میں شامل کریں۔",
-      "art": null
-    },
-    {
-      "id": "friends_be_happy_when_your_friend_wins",
-      "cat": "friends",
-      "en": "Be happy when your friend wins.",
-      "ur": "دوست جیتے تو خوش ہوں۔",
-      "art": null
-    },
-    {
-      "id": "friends_do_not_hit_push_or_bite",
-      "cat": "friends",
-      "en": "Do not hit, push or bite.",
-      "ur": "نہ ماریں، نہ دھکا دیں، نہ کاٹیں۔",
-      "art": null
-    },
-    {
-      "id": "friends_never_make_fun_of_anyone",
-      "cat": "friends",
-      "en": "Never make fun of anyone.",
-      "ur": "کبھی کسی کا مذاق نہ اڑائیں۔",
-      "art": null
-    },
-    {
-      "id": "friends_do_not_call_people_bad_names",
-      "cat": "friends",
-      "en": "Do not call people bad names.",
-      "ur": "کسی کو برے نام سے نہ پکاریں۔",
-      "art": null
-    },
-    {
-      "id": "friends_forgive_your_friend_when_they_say_sorry",
-      "cat": "friends",
-      "en": "Forgive your friend when they say sorry.",
-      "ur": "دوست معافی مانگے تو معاف کر دیں۔",
-      "art": null
-    },
-    {
-      "id": "friends_keep_your_promises_to_friends",
-      "cat": "friends",
-      "en": "Keep your promises to friends.",
-      "ur": "دوستوں سے کیے ہوئے وعدے پورے کریں۔",
-      "art": null
-    },
-    {
-      "id": "friends_choose_good_friends_who_do_good_things",
-      "cat": "friends",
-      "en": "Choose good friends who do good things.",
-      "ur": "اچھے کام کرنے والوں کو دوست بنائیں۔",
-      "art": null
-    },
-    {
-      "id": "friends_help_a_friend_who_falls_down",
-      "cat": "friends",
-      "en": "Help a friend who falls down.",
-      "ur": "دوست گر جائے تو اسے اٹھائیں۔",
-      "art": null
-    },
-    {
-      "id": "friends_visit_a_friend_who_is_sick",
-      "cat": "friends",
-      "en": "Visit a friend who is sick.",
-      "ur": "بیمار دوست کی عیادت کریں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_it_is_okay_to_feel_sad_tell_someone_you_",
-      "cat": "feelings",
-      "en": "It is okay to feel sad. Tell someone you trust.",
-      "ur": "اداس ہونا ٹھیک ہے، کسی اپنے کو بتائیں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_when_you_are_angry_take_deep_breaths",
-      "cat": "feelings",
-      "en": "When you are angry, take deep breaths.",
-      "ur": "غصہ آئے تو گہری سانس لیں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_use_words_not_hands_to_show_how_you_feel",
-      "cat": "feelings",
-      "en": "Use words, not hands, to show how you feel.",
-      "ur": "اپنی بات ہاتھ سے نہیں، الفاظ سے بتائیں۔",
-      "art": "hand"
-    },
-    {
-      "id": "feelings_say_alhamdulillah_when_you_feel_happy",
-      "cat": "feelings",
-      "en": "Say Alhamdulillah when you feel happy.",
-      "ur": "خوش ہوں تو الحمدللہ کہیں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_when_you_are_scared_say_a_oozu_billah_an",
-      "cat": "feelings",
-      "en": "When you are scared, say A'oozu billah and make dua.",
-      "ur": "ڈر لگے تو اعوذ باللہ پڑھیں اور دعا کریں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_comfort_a_friend_who_is_crying",
-      "cat": "feelings",
-      "en": "Comfort a friend who is crying.",
-      "ur": "روتے ہوئے دوست کو تسلی دیں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_ask_others_how_they_feel",
-      "cat": "feelings",
-      "en": "Ask others how they feel.",
-      "ur": "دوسروں سے پوچھیں کہ وہ کیسا محسوس کر رہے ہیں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_be_patient_when_you_have_to_wait",
-      "cat": "feelings",
-      "en": "Be patient when you have to wait.",
-      "ur": "انتظار کرنا پڑے تو صبر کریں۔",
-      "art": "clock"
-    },
-    {
-      "id": "feelings_do_not_cry_and_shout_to_get_what_you_wan",
-      "cat": "feelings",
-      "en": "Do not cry and shout to get what you want.",
-      "ur": "اپنی بات منوانے کے لیے رونا چیخنا نہ کریں۔",
-      "art": null
-    },
-    {
-      "id": "feelings_say_sorry_and_make_up_after_a_fight",
-      "cat": "feelings",
-      "en": "Say sorry and make up after a fight.",
-      "ur": "لڑائی کے بعد معافی مانگیں اور صلح کر لیں۔",
-      "art": null
-    },
-    {
-      "id": "clean_brush_your_teeth_in_the_morning_and_at_n",
-      "cat": "clean",
-      "en": "Brush your teeth in the morning and at night.",
-      "ur": "صبح اور رات کو دانت صاف کریں۔",
-      "art": "toothbrush"
-    },
-    {
-      "id": "clean_take_a_bath_and_keep_your_body_clean",
-      "cat": "clean",
-      "en": "Take a bath and keep your body clean.",
-      "ur": "نہائیں اور جسم کو صاف رکھیں۔",
-      "art": "soap"
-    },
-    {
-      "id": "clean_comb_your_hair",
-      "cat": "clean",
-      "en": "Comb your hair.",
-      "ur": "بالوں میں کنگھی کریں۔",
-      "art": "comb"
-    },
-    {
-      "id": "clean_keep_your_nails_short_and_clean",
-      "cat": "clean",
-      "en": "Keep your nails short and clean.",
-      "ur": "ناخن چھوٹے اور صاف رکھیں۔",
-      "art": "hand"
-    },
-    {
-      "id": "clean_wear_clean_clothes",
-      "cat": "clean",
-      "en": "Wear clean clothes.",
-      "ur": "صاف کپڑے پہنیں۔",
-      "art": "shirt"
-    },
-    {
-      "id": "clean_wash_your_hands_after_using_the_toilet",
-      "cat": "clean",
-      "en": "Wash your hands after using the toilet.",
-      "ur": "بیت الخلا کے بعد ہاتھ دھوئیں۔",
-      "art": "soap"
-    },
-    {
-      "id": "clean_enter_the_toilet_with_your_left_foot_and",
-      "cat": "clean",
-      "en": "Enter the toilet with your left foot and leave with your right foot.",
-      "ur": "بیت الخلا میں بایاں پاؤں پہلے رکھیں اور دایاں پاؤں پہلے نکالیں۔",
-      "art": "foot"
-    },
-    {
-      "id": "clean_put_rubbish_in_the_bin",
-      "cat": "clean",
-      "en": "Put rubbish in the bin.",
-      "ur": "کچرا کوڑے دان میں ڈالیں۔",
-      "art": "bin"
-    },
-    {
-      "id": "clean_keep_your_room_tidy",
-      "cat": "clean",
-      "en": "Keep your room tidy.",
-      "ur": "اپنا کمرہ صاف ستھرا رکھیں۔",
-      "art": "bed"
-    },
-    {
-      "id": "clean_put_your_shoes_neatly_in_their_place",
-      "cat": "clean",
-      "en": "Put your shoes neatly in their place.",
-      "ur": "جوتے سلیقے سے ان کی جگہ پر رکھیں۔",
-      "art": "shoe"
-    },
-    {
-      "id": "clean_use_a_tissue_when_you_blow_your_nose",
-      "cat": "clean",
-      "en": "Use a tissue when you blow your nose.",
-      "ur": "ناک صاف کرنے کے لیے ٹشو استعمال کریں۔",
-      "art": "nose"
-    },
-    {
-      "id": "clean_keep_the_bathroom_clean_for_the_next_per",
-      "cat": "clean",
-      "en": "Keep the bathroom clean for the next person.",
-      "ur": "باتھ روم اگلے شخص کے لیے صاف چھوڑیں۔",
-      "art": "towel"
-    },
-    {
-      "id": "health_eat_fruits_and_vegetables_every_day",
-      "cat": "health",
-      "en": "Eat fruits and vegetables every day.",
-      "ur": "روزانہ پھل اور سبزیاں کھائیں۔",
-      "art": "carrot"
-    },
-    {
-      "id": "health_drink_plenty_of_water",
-      "cat": "health",
-      "en": "Drink plenty of water.",
-      "ur": "خوب پانی پئیں۔",
-      "art": "water"
-    },
-    {
-      "id": "health_do_not_eat_too_many_sweets",
-      "cat": "health",
-      "en": "Do not eat too many sweets.",
-      "ur": "زیادہ میٹھا نہ کھائیں۔",
-      "art": "icecream"
-    },
-    {
-      "id": "health_do_not_overeat_leave_room_in_your_tummy",
-      "cat": "health",
-      "en": "Do not overeat. Leave room in your tummy.",
-      "ur": "پیٹ بھر کر نہ کھائیں، کچھ جگہ خالی رکھیں۔",
-      "art": "plate"
-    },
-    {
-      "id": "health_run_jump_and_play_every_day",
-      "cat": "health",
-      "en": "Run, jump and play every day.",
-      "ur": "روزانہ دوڑیں، کودیں اور کھیلیں۔",
-      "art": "ball"
-    },
-    {
-      "id": "health_sleep_well_so_your_body_can_grow",
-      "cat": "health",
-      "en": "Sleep well so your body can grow.",
-      "ur": "اچھی نیند لیں تاکہ جسم بڑھ سکے۔",
-      "art": "bed"
-    },
-    {
-      "id": "health_sit_and_stand_up_straight",
-      "cat": "health",
-      "en": "Sit and stand up straight.",
-      "ur": "سیدھے بیٹھیں اور سیدھے کھڑے ہوں۔",
-      "art": "chair"
-    },
-    {
-      "id": "health_tell_your_parents_when_you_feel_unwell",
-      "cat": "health",
-      "en": "Tell your parents when you feel unwell.",
-      "ur": "طبیعت خراب ہو تو امی ابو کو بتائیں۔",
-      "art": null
-    },
-    {
-      "id": "health_take_medicine_only_from_a_grown_up",
-      "cat": "health",
-      "en": "Take medicine only from a grown up.",
-      "ur": "دوا صرف بڑوں کے ہاتھ سے لیں۔",
-      "art": null
-    },
-    {
-      "id": "health_go_out_in_the_fresh_air_and_sunshine",
-      "cat": "health",
-      "en": "Go out in the fresh air and sunshine.",
-      "ur": "تازہ ہوا اور دھوپ میں باہر جائیں۔",
-      "art": "sun"
-    },
-    {
-      "id": "masjid_make_wudu_before_you_pray",
-      "cat": "masjid",
-      "en": "Make wudu before you pray.",
-      "ur": "نماز سے پہلے وضو کریں۔",
-      "art": "water"
-    },
-    {
-      "id": "masjid_enter_the_masjid_with_your_right_foot",
-      "cat": "masjid",
-      "en": "Enter the masjid with your right foot.",
-      "ur": "مسجد میں دایاں پاؤں پہلے رکھیں۔",
-      "art": "mosque"
-    },
-    {
-      "id": "masjid_walk_calmly_to_the_masjid_do_not_run",
-      "cat": "masjid",
-      "en": "Walk calmly to the masjid. Do not run.",
-      "ur": "مسجد کی طرف آرام سے چلیں، دوڑیں نہیں۔",
-      "art": "mosque"
-    },
-    {
-      "id": "masjid_be_quiet_in_the_masjid",
-      "cat": "masjid",
-      "en": "Be quiet in the masjid.",
-      "ur": "مسجد میں خاموش رہیں۔",
-      "art": "mosque"
-    },
-    {
-      "id": "masjid_do_not_walk_in_front_of_someone_who_is_p",
-      "cat": "masjid",
-      "en": "Do not walk in front of someone who is praying.",
-      "ur": "نماز پڑھنے والے کے آگے سے نہ گزریں۔",
-      "art": null
-    },
-    {
-      "id": "masjid_stand_in_a_straight_line_for_prayer",
-      "cat": "masjid",
-      "en": "Stand in a straight line for prayer.",
-      "ur": "نماز کے لیے سیدھی صف میں کھڑے ہوں۔",
-      "art": null
-    },
-    {
-      "id": "masjid_listen_quietly_to_the_adhan",
-      "cat": "masjid",
-      "en": "Listen quietly to the adhan.",
-      "ur": "اذان خاموشی سے سنیں۔",
-      "art": "ear"
-    },
-    {
-      "id": "masjid_pray_on_time",
-      "cat": "masjid",
-      "en": "Pray on time.",
-      "ur": "وقت پر نماز پڑھیں۔",
-      "art": "clock"
-    },
-    {
-      "id": "masjid_keep_the_masjid_clean",
-      "cat": "masjid",
-      "en": "Keep the masjid clean.",
-      "ur": "مسجد کو صاف رکھیں۔",
-      "art": "mosque"
-    },
-    {
-      "id": "masjid_wear_clean_clothes_for_prayer",
-      "cat": "masjid",
-      "en": "Wear clean clothes for prayer.",
-      "ur": "نماز کے لیے صاف کپڑے پہنیں۔",
-      "art": "shirt"
-    },
-    {
-      "id": "masjid_recite_the_quran_gently_and_beautifully",
-      "cat": "masjid",
-      "en": "Recite the Quran gently and beautifully.",
-      "ur": "قرآن آہستہ اور خوبصورت آواز میں پڑھیں۔",
-      "art": "book"
-    },
-    {
-      "id": "masjid_keep_the_quran_in_a_high_and_clean_place",
-      "cat": "masjid",
-      "en": "Keep the Quran in a high and clean place.",
-      "ur": "قرآن کو اونچی اور صاف جگہ پر رکھیں۔",
-      "art": "book"
-    },
-    {
-      "id": "guests_welcome_guests_with_a_smile",
-      "cat": "guests",
-      "en": "Welcome guests with a smile.",
-      "ur": "مہمانوں کا مسکرا کر استقبال کریں۔",
-      "art": "door"
-    },
-    {
-      "id": "guests_offer_water_and_food_to_guests",
-      "cat": "guests",
-      "en": "Offer water and food to guests.",
-      "ur": "مہمانوں کو پانی اور کھانا پیش کریں۔",
-      "art": "cup"
-    },
-    {
-      "id": "guests_let_guests_sit_first",
-      "cat": "guests",
-      "en": "Let guests sit first.",
-      "ur": "مہمانوں کو پہلے بٹھائیں۔",
-      "art": "chair"
-    },
-    {
-      "id": "guests_walk_your_guests_to_the_door_when_they_l",
-      "cat": "guests",
-      "en": "Walk your guests to the door when they leave.",
-      "ur": "مہمان جائیں تو انہیں دروازے تک چھوڑنے جائیں۔",
-      "art": "door"
-    },
-    {
-      "id": "guests_be_a_good_guest_say_thank_you_to_your_ho",
-      "cat": "guests",
-      "en": "Be a good guest. Say thank you to your host.",
-      "ur": "اچھے مہمان بنیں اور میزبان کا شکریہ ادا کریں۔",
-      "art": null
-    },
-    {
-      "id": "guests_ask_before_you_touch_things_in_someone_s",
-      "cat": "guests",
-      "en": "Ask before you touch things in someone's house.",
-      "ur": "کسی کے گھر میں چیزوں کو ہاتھ لگانے سے پہلے پوچھیں۔",
-      "art": "house"
-    },
-    {
-      "id": "guests_knock_three_times_if_no_one_answers_go_b",
-      "cat": "guests",
-      "en": "Knock three times. If no one answers, go back.",
-      "ur": "تین بار دستک دیں، جواب نہ ملے تو واپس آ جائیں۔",
-      "art": "door"
-    },
-    {
-      "id": "guests_be_kind_to_your_neighbours",
-      "cat": "guests",
-      "en": "Be kind to your neighbours.",
-      "ur": "اپنے پڑوسیوں سے اچھا سلوک کریں۔",
-      "art": "house"
-    },
-    {
-      "id": "guests_share_food_with_your_neighbours",
-      "cat": "guests",
-      "en": "Share food with your neighbours.",
-      "ur": "پڑوسیوں کے ساتھ کھانا بانٹیں۔",
-      "art": "plate"
-    },
-    {
-      "id": "guests_do_not_make_loud_noise_that_troubles_nei",
-      "cat": "guests",
-      "en": "Do not make loud noise that troubles neighbours.",
-      "ur": "اتنا شور نہ کریں کہ پڑوسیوں کو تکلیف ہو۔",
-      "art": "drum"
-    },
-    {
-      "id": "guests_help_a_neighbour_who_needs_help",
-      "cat": "guests",
-      "en": "Help a neighbour who needs help.",
-      "ur": "ضرورت مند پڑوسی کی مدد کریں۔",
-      "art": null
-    },
-    {
-      "id": "nature_be_gentle_with_animals",
-      "cat": "nature",
-      "en": "Be gentle with animals.",
-      "ur": "جانوروں کے ساتھ نرمی کریں۔",
-      "art": "cat"
-    },
-    {
-      "id": "nature_give_water_to_thirsty_animals",
-      "cat": "nature",
-      "en": "Give water to thirsty animals.",
-      "ur": "پیاسے جانوروں کو پانی پلائیں۔",
-      "art": "dog"
-    },
-    {
-      "id": "nature_feed_birds_and_do_not_scare_them",
-      "cat": "nature",
-      "en": "Feed birds and do not scare them.",
-      "ur": "پرندوں کو دانہ ڈالیں اور انہیں نہ ڈرائیں۔",
-      "art": "bird"
-    },
-    {
-      "id": "nature_never_hurt_insects_for_fun",
-      "cat": "nature",
-      "en": "Never hurt insects for fun.",
-      "ur": "کھیل میں کیڑوں کو تکلیف نہ دیں۔",
-      "art": "ant"
-    },
-    {
-      "id": "nature_do_not_break_plants_and_flowers",
-      "cat": "nature",
-      "en": "Do not break plants and flowers.",
-      "ur": "پودے اور پھول نہ توڑیں۔",
-      "art": "flower"
-    },
-    {
-      "id": "nature_plant_a_tree_it_is_a_sadqah_jaariyah",
-      "cat": "nature",
-      "en": "Plant a tree. It is a Sadqah Jaariyah.",
-      "ur": "درخت لگائیں، یہ صدقہ جاریہ ہے۔",
-      "art": "tree"
-    },
-    {
-      "id": "nature_water_the_plants",
-      "cat": "nature",
-      "en": "Water the plants.",
-      "ur": "پودوں کو پانی دیں۔",
-      "art": "leaf"
-    },
-    {
-      "id": "nature_do_not_waste_water_even_when_you_make_wu",
-      "cat": "nature",
-      "en": "Do not waste water, even when you make wudu.",
-      "ur": "پانی ضائع نہ کریں، وضو کرتے وقت بھی نہیں۔",
-      "art": "water"
-    },
-    {
-      "id": "nature_turn_off_the_tap_after_use",
-      "cat": "nature",
-      "en": "Turn off the tap after use.",
-      "ur": "استعمال کے بعد نل بند کریں۔",
-      "art": "water"
-    },
-    {
-      "id": "nature_switch_off_lights_and_fans_you_are_not_u",
-      "cat": "nature",
-      "en": "Switch off lights and fans you are not using.",
-      "ur": "جو بتی اور پنکھا استعمال نہ ہو رہا ہو اسے بند کریں۔",
-      "art": "lamp"
-    },
-    {
-      "id": "nature_do_not_throw_litter_in_parks_or_rivers",
-      "cat": "nature",
-      "en": "Do not throw litter in parks or rivers.",
-      "ur": "پارک اور دریا میں کچرا نہ پھینکیں۔",
-      "art": "river"
-    },
-    {
-      "id": "nature_look_at_the_sky_and_the_trees_and_say_su",
-      "cat": "nature",
-      "en": "Look at the sky and the trees, and say SubhanAllah.",
-      "ur": "آسمان اور درختوں کو دیکھیں اور سبحان اللہ کہیں۔",
-      "art": "rainbow"
-    },
-    {
-      "id": "outside_hold_a_grown_up_s_hand_when_you_cross_th",
-      "cat": "outside",
-      "en": "Hold a grown up's hand when you cross the road.",
-      "ur": "سڑک پار کرتے وقت کسی بڑے کا ہاتھ پکڑیں۔",
-      "art": "traffic_light"
-    },
-    {
-      "id": "outside_stop_at_the_red_light_go_at_the_green_li",
-      "cat": "outside",
-      "en": "Stop at the red light, go at the green light.",
-      "ur": "لال بتی پر رکیں، ہری بتی پر چلیں۔",
-      "art": "traffic_light"
-    },
-    {
-      "id": "outside_wear_your_seat_belt_in_the_car",
-      "cat": "outside",
-      "en": "Wear your seat belt in the car.",
-      "ur": "گاڑی میں سیٹ بیلٹ باندھیں۔",
-      "art": "car"
-    },
-    {
-      "id": "outside_stay_close_to_your_family_in_busy_places",
-      "cat": "outside",
-      "en": "Stay close to your family in busy places.",
-      "ur": "رش والی جگہوں پر گھر والوں کے پاس رہیں۔",
-      "art": null
-    },
-    {
-      "id": "outside_never_go_anywhere_with_a_stranger",
-      "cat": "outside",
-      "en": "Never go anywhere with a stranger.",
-      "ur": "کسی اجنبی کے ساتھ کہیں نہ جائیں۔",
-      "art": null
-    },
-    {
-      "id": "outside_wait_for_your_turn_in_a_queue",
-      "cat": "outside",
-      "en": "Wait for your turn in a queue.",
-      "ur": "قطار میں اپنی باری کا انتظار کریں۔",
-      "art": null
-    },
-    {
-      "id": "outside_give_your_seat_to_an_elder_on_the_bus",
-      "cat": "outside",
-      "en": "Give your seat to an elder on the bus.",
-      "ur": "بس میں کسی بڑے کو اپنی سیٹ دیں۔",
-      "art": "bus"
-    },
-    {
-      "id": "outside_say_the_travel_dua_when_you_start_a_jour",
-      "cat": "outside",
-      "en": "Say the travel dua when you start a journey.",
-      "ur": "سفر شروع کرتے وقت سفر کی دعا پڑھیں۔",
-      "art": "plane"
-    },
-    {
-      "id": "outside_move_a_stone_or_thorn_out_of_the_path",
-      "cat": "outside",
-      "en": "Move a stone or thorn out of the path.",
-      "ur": "راستے سے پتھر یا کانٹا ہٹا دیں۔",
-      "art": null
-    },
-    {
-      "id": "outside_do_not_write_or_draw_on_walls",
-      "cat": "outside",
-      "en": "Do not write or draw on walls.",
-      "ur": "دیواروں پر نہ لکھیں اور نہ تصویریں بنائیں۔",
-      "art": "pencil"
-    },
-    {
-      "id": "outside_walk_on_the_footpath_not_on_the_road",
-      "cat": "outside",
-      "en": "Walk on the footpath, not on the road.",
-      "ur": "سڑک کے بجائے فٹ پاتھ پر چلیں۔",
-      "art": null
-    },
-    {
-      "id": "outside_be_gentle_with_the_things_in_the_park_so",
-      "cat": "outside",
-      "en": "Be gentle with the things in the park so others can enjoy them too.",
-      "ur": "پارک کی چیزوں کا خیال رکھیں تاکہ دوسرے بھی ان سے خوش ہوں۔",
-      "art": "tree"
-    },
-    {
-      "id": "safety_learn_your_full_name_and_your_parents_ph",
-      "cat": "safety",
-      "en": "Learn your full name and your parents' phone number.",
-      "ur": "اپنا پورا نام اور امی ابو کا فون نمبر یاد رکھیں۔",
-      "art": null
-    },
-    {
-      "id": "safety_do_not_open_the_door_to_strangers",
-      "cat": "safety",
-      "en": "Do not open the door to strangers.",
-      "ur": "اجنبیوں کے لیے دروازہ نہ کھولیں۔",
-      "art": "door"
-    },
-    {
-      "id": "safety_do_not_take_sweets_or_gifts_from_strange",
-      "cat": "safety",
-      "en": "Do not take sweets or gifts from strangers.",
-      "ur": "اجنبیوں سے ٹافی یا تحفہ نہ لیں۔",
-      "art": "gift"
-    },
-    {
-      "id": "safety_keep_away_from_fire_and_the_stove",
-      "cat": "safety",
-      "en": "Keep away from fire and the stove.",
-      "ur": "آگ اور چولہے سے دور رہیں۔",
-      "art": "fire"
-    },
-    {
-      "id": "safety_do_not_touch_sockets_and_wires",
-      "cat": "safety",
-      "en": "Do not touch sockets and wires.",
-      "ur": "بجلی کے ساکٹ اور تاروں کو ہاتھ نہ لگائیں۔",
-      "art": null
-    },
-    {
-      "id": "safety_do_not_play_with_knives_or_sharp_things",
-      "cat": "safety",
-      "en": "Do not play with knives or sharp things.",
-      "ur": "چھری یا نوکیلی چیزوں سے نہ کھیلیں۔",
-      "art": null
-    },
-    {
-      "id": "safety_never_go_near_water_without_a_grown_up",
-      "cat": "safety",
-      "en": "Never go near water without a grown up.",
-      "ur": "کسی بڑے کے بغیر پانی کے پاس نہ جائیں۔",
-      "art": "river"
-    },
-    {
-      "id": "safety_if_you_get_lost_stay_where_you_are_and_a",
-      "cat": "safety",
-      "en": "If you get lost, stay where you are and ask a police officer or a shopkeeper for help.",
-      "ur": "کھو جائیں تو وہیں رکیں اور پولیس والے یا دکاندار سے مدد مانگیں۔",
-      "art": null
-    },
-    {
-      "id": "safety_tell_your_parents_if_anyone_makes_you_fe",
-      "cat": "safety",
-      "en": "Tell your parents if anyone makes you feel unsafe.",
-      "ur": "کوئی آپ کو ڈرائے یا پریشان کرے تو امی ابو کو بتائیں۔",
-      "art": null
-    },
-    {
-      "id": "safety_do_not_climb_on_high_places",
-      "cat": "safety",
-      "en": "Do not climb on high places.",
-      "ur": "اونچی جگہوں پر نہ چڑھیں۔",
-      "art": null
-    },
-    {
-      "id": "screens_ask_before_you_use_a_phone_or_tablet",
-      "cat": "screens",
-      "en": "Ask before you use a phone or tablet.",
-      "ur": "فون یا ٹیبلٹ استعمال کرنے سے پہلے اجازت لیں۔",
-      "art": null
-    },
-    {
-      "id": "screens_stop_when_your_screen_time_is_over",
-      "cat": "screens",
-      "en": "Stop when your screen time is over.",
-      "ur": "اسکرین کا وقت ختم ہو تو رک جائیں۔",
-      "art": "clock"
-    },
-    {
-      "id": "screens_do_not_watch_screens_while_eating",
-      "cat": "screens",
-      "en": "Do not watch screens while eating.",
-      "ur": "کھانا کھاتے وقت اسکرین نہ دیکھیں۔",
-      "art": "plate"
-    },
-    {
-      "id": "screens_sit_far_from_the_screen_to_keep_your_eye",
-      "cat": "screens",
-      "en": "Sit far from the screen to keep your eyes healthy.",
-      "ur": "آنکھوں کی حفاظت کے لیے اسکرین سے دور بیٹھیں۔",
-      "art": "eye"
-    },
-    {
-      "id": "screens_never_talk_to_strangers_online",
-      "cat": "screens",
-      "en": "Never talk to strangers online.",
-      "ur": "انٹرنیٹ پر اجنبیوں سے بات نہ کریں۔",
-      "art": null
-    },
-    {
-      "id": "screens_tell_your_parents_if_you_see_something_b",
-      "cat": "screens",
-      "en": "Tell your parents if you see something bad online.",
-      "ur": "انٹرنیٹ پر کچھ برا دیکھیں تو امی ابو کو بتائیں۔",
-      "art": null
-    },
-    {
-      "id": "screens_play_outside_more_than_you_play_on_scree",
-      "cat": "screens",
-      "en": "Play outside more than you play on screens.",
-      "ur": "اسکرین سے زیادہ باہر کھیلیں۔",
-      "art": "ball"
-    },
-    {
-      "id": "screens_put_the_phone_away_when_someone_talks_to",
-      "cat": "screens",
-      "en": "Put the phone away when someone talks to you.",
-      "ur": "جب کوئی بات کرے تو فون رکھ دیں۔",
-      "art": "ear"
-    },
-    {
-      "id": "things_take_care_of_your_toys",
-      "cat": "things",
-      "en": "Take care of your toys.",
-      "ur": "اپنے کھلونوں کا خیال رکھیں۔",
-      "art": "yoyo"
-    },
-    {
-      "id": "things_take_care_of_things_that_belong_to_other",
-      "cat": "things",
-      "en": "Take care of things that belong to others.",
-      "ur": "دوسروں کی چیزوں کا بھی خیال رکھیں۔",
-      "art": null
-    },
-    {
-      "id": "things_do_not_break_or_throw_things",
-      "cat": "things",
-      "en": "Do not break or throw things.",
-      "ur": "چیزیں نہ توڑیں اور نہ پھینکیں۔",
-      "art": "vase"
-    },
-    {
-      "id": "things_do_not_waste_paper_use_both_sides",
-      "cat": "things",
-      "en": "Do not waste paper. Use both sides.",
-      "ur": "کاغذ ضائع نہ کریں، دونوں طرف استعمال کریں۔",
-      "art": "book"
-    },
-    {
-      "id": "things_put_the_lids_back_on_pens_and_glue",
-      "cat": "things",
-      "en": "Put the lids back on pens and glue.",
-      "ur": "قلم اور گوند کے ڈھکن واپس لگائیں۔",
-      "art": "pen"
-    },
-    {
-      "id": "things_fix_or_tell_someone_when_something_break",
-      "cat": "things",
-      "en": "Fix or tell someone when something breaks.",
-      "ur": "کوئی چیز ٹوٹ جائے تو ٹھیک کریں یا کسی کو بتائیں۔",
-      "art": null
-    },
-    {
-      "id": "things_be_thankful_for_what_you_have",
-      "cat": "things",
-      "en": "Be thankful for what you have.",
-      "ur": "جو کچھ آپ کے پاس ہے اس پر شکر کریں۔",
-      "art": "gift"
-    },
-    {
-      "id": "things_do_not_ask_for_everything_you_see_in_the",
-      "cat": "things",
-      "en": "Do not ask for everything you see in the shop.",
-      "ur": "دکان میں ہر چیز کی ضد نہ کریں۔",
-      "art": null
-    },
-    {
-      "id": "time_wake_up_for_fajr",
-      "cat": "time",
-      "en": "Wake up for Fajr.",
-      "ur": "فجر کے لیے اٹھیں۔",
-      "art": "sun"
-    },
-    {
-      "id": "time_be_on_time_for_everything",
-      "cat": "time",
-      "en": "Be on time for everything.",
-      "ur": "ہر کام وقت پر کریں۔",
-      "art": "clock"
-    },
-    {
-      "id": "time_finish_your_work_before_you_play",
-      "cat": "time",
-      "en": "Finish your work before you play.",
-      "ur": "کھیلنے سے پہلے اپنا کام ختم کریں۔",
-      "art": "pencil"
-    },
-    {
-      "id": "time_do_not_put_off_today_s_work_until_tomorr",
-      "cat": "time",
-      "en": "Do not put off today's work until tomorrow.",
-      "ur": "آج کا کام کل پر نہ چھوڑیں۔",
-      "art": null
-    },
-    {
-      "id": "time_plan_your_day_with_your_parents",
-      "cat": "time",
-      "en": "Plan your day with your parents.",
-      "ur": "امی ابو کے ساتھ اپنے دن کا منصوبہ بنائیں۔",
-      "art": null
-    },
-    {
-      "id": "time_spend_some_time_each_day_reading_the_qur",
-      "cat": "time",
-      "en": "Spend some time each day reading the Quran.",
-      "ur": "روزانہ کچھ وقت قرآن پڑھیں۔",
-      "art": "book"
-    },
-    {
-      "id": "time_spend_time_with_your_family",
-      "cat": "time",
-      "en": "Spend time with your family.",
-      "ur": "اپنے گھر والوں کے ساتھ وقت گزاریں۔",
-      "art": "house"
-    },
-    {
-      "id": "time_do_not_waste_time_doing_nothing_useful",
-      "cat": "time",
-      "en": "Do not waste time doing nothing useful.",
-      "ur": "فضول کاموں میں وقت ضائع نہ کریں۔",
-      "art": "watch"
-    },
-    {
-      "id": "sleep_make_wudu_before_you_sleep",
-      "cat": "sleep",
-      "en": "Make wudu before you sleep.",
-      "ur": "سونے سے پہلے وضو کریں۔",
-      "art": "water"
-    },
-    {
-      "id": "sleep_say_the_dua_before_you_sleep",
-      "cat": "sleep",
-      "en": "Say the dua before you sleep.",
-      "ur": "سونے سے پہلے سونے کی دعا پڑھیں۔",
-      "art": "moon"
-    },
-    {
-      "id": "sleep_sleep_on_your_right_side",
-      "cat": "sleep",
-      "en": "Sleep on your right side.",
-      "ur": "دائیں کروٹ پر سوئیں۔",
-      "art": "bed"
-    },
-    {
-      "id": "sleep_go_to_bed_early_and_wake_up_early",
-      "cat": "sleep",
-      "en": "Go to bed early and wake up early.",
-      "ur": "جلدی سوئیں اور جلدی اٹھیں۔",
-      "art": "clock"
-    },
-    {
-      "id": "sleep_brush_your_teeth_before_bed",
-      "cat": "sleep",
-      "en": "Brush your teeth before bed.",
-      "ur": "سونے سے پہلے دانت صاف کریں۔",
-      "art": "toothbrush"
-    },
-    {
-      "id": "sleep_say_the_dua_when_you_wake_up",
-      "cat": "sleep",
-      "en": "Say the dua when you wake up.",
-      "ur": "جاگنے پر جاگنے کی دعا پڑھیں۔",
-      "art": "sun"
-    },
-    {
-      "id": "sleep_say_good_morning_and_salaam_to_your_fami",
-      "cat": "sleep",
-      "en": "Say good morning and salaam to your family.",
-      "ur": "صبح گھر والوں کو سلام کریں۔",
-      "art": "sun"
-    },
-    {
-      "id": "sleep_make_your_bed_in_the_morning",
-      "cat": "sleep",
-      "en": "Make your bed in the morning.",
-      "ur": "صبح اپنا بستر ٹھیک کریں۔",
-      "art": "bed"
-    },
-    {
-      "id": "sleep_put_away_screens_before_bedtime",
-      "cat": "sleep",
-      "en": "Put away screens before bedtime.",
-      "ur": "سونے سے پہلے فون اور ٹی وی بند کر دیں۔",
-      "art": "moon"
-    },
-    {
-      "id": "sleep_be_quiet_when_others_are_sleeping",
-      "cat": "sleep",
-      "en": "Be quiet when others are sleeping.",
-      "ur": "جب کوئی سو رہا ہو تو خاموش رہیں۔",
-      "art": "quilt"
-    },
-    {
-      "id": "heart_always_tell_the_truth",
-      "cat": "heart",
-      "en": "Always tell the truth.",
-      "ur": "ہمیشہ سچ بولیں۔",
-      "art": null
-    },
-    {
-      "id": "heart_keep_your_promises",
-      "cat": "heart",
-      "en": "Keep your promises.",
-      "ur": "اپنے وعدے پورے کریں۔",
-      "art": null
-    },
-    {
-      "id": "heart_be_patient_when_things_are_hard",
-      "cat": "heart",
-      "en": "Be patient when things are hard.",
-      "ur": "مشکل وقت میں صبر کریں۔",
-      "art": null
-    },
-    {
-      "id": "heart_control_your_anger_stay_calm",
-      "cat": "heart",
-      "en": "Control your anger. Stay calm.",
-      "ur": "غصے پر قابو رکھیں اور پرسکون رہیں۔",
-      "art": null
-    },
-    {
-      "id": "heart_when_you_feel_angry_sit_down_and_stay_qu",
-      "cat": "heart",
-      "en": "When you feel angry, sit down and stay quiet.",
-      "ur": "غصہ آئے تو بیٹھ جائیں اور خاموش ہو جائیں۔",
-      "art": "chair"
-    },
-    {
-      "id": "heart_be_thankful_to_allah_for_everything",
-      "cat": "heart",
-      "en": "Be thankful to Allah for everything.",
-      "ur": "ہر چیز کے لیے اللہ کا شکر ادا کریں۔",
-      "art": "sun"
-    },
-    {
-      "id": "heart_do_not_show_off",
-      "cat": "heart",
-      "en": "Do not show off.",
-      "ur": "دکھاوا نہ کریں۔",
-      "art": null
-    },
-    {
-      "id": "heart_do_not_be_jealous_be_happy_for_others",
-      "cat": "heart",
-      "en": "Do not be jealous. Be happy for others.",
-      "ur": "حسد نہ کریں، دوسروں کی خوشی میں خوش ہوں۔",
-      "art": null
-    },
-    {
-      "id": "heart_do_not_talk_about_people_behind_their_ba",
-      "cat": "heart",
-      "en": "Do not talk about people behind their backs.",
-      "ur": "کسی کی پیٹھ پیچھے برائی نہ کریں۔",
-      "art": null
-    },
-    {
-      "id": "heart_never_take_what_belongs_to_someone_else",
-      "cat": "heart",
-      "en": "Never take what belongs to someone else.",
-      "ur": "کسی دوسرے کی چیز کبھی نہ لیں۔",
-      "art": null
-    },
-    {
-      "id": "heart_be_brave_and_do_the_right_thing",
-      "cat": "heart",
-      "en": "Be brave and do the right thing.",
-      "ur": "بہادر بنیں اور صحیح کام کریں۔",
-      "art": null
-    },
-    {
-      "id": "heart_smile_a_smile_is_a_good_deed",
-      "cat": "heart",
-      "en": "Smile. A smile is a good deed.",
-      "ur": "مسکرائیں، مسکرانا بھی نیکی ہے۔",
-      "art": null
-    },
-    {
-      "id": "heart_be_humble_do_not_boast",
-      "cat": "heart",
-      "en": "Be humble. Do not boast.",
-      "ur": "عاجزی اختیار کریں، شیخی نہ ماریں۔",
-      "art": null
-    },
-    {
-      "id": "heart_remember_allah_often",
-      "cat": "heart",
-      "en": "Remember Allah often.",
-      "ur": "اللہ کو کثرت سے یاد کریں۔",
-      "art": null
-    },
-    {
-      "id": "share_give_some_of_your_pocket_money_in_charit",
-      "cat": "share",
-      "en": "Give some of your pocket money in charity.",
-      "ur": "اپنے جیب خرچ میں سے کچھ صدقہ کریں۔",
-      "art": "box"
-    },
-    {
-      "id": "share_help_people_who_are_poor",
-      "cat": "share",
-      "en": "Help people who are poor.",
-      "ur": "غریبوں کی مدد کریں۔",
-      "art": null
-    },
-    {
-      "id": "share_give_good_things_not_broken_things_as_gi",
-      "cat": "share",
-      "en": "Give good things, not broken things, as gifts.",
-      "ur": "تحفے میں اچھی چیز دیں، ٹوٹی پھوٹی نہیں۔",
-      "art": "gift"
-    },
-    {
-      "id": "share_give_gifts_gifts_bring_love",
-      "cat": "share",
-      "en": "Give gifts. Gifts bring love.",
-      "ur": "تحفے دیں، تحفے سے محبت بڑھتی ہے۔",
-      "art": "gift"
-    },
-    {
-      "id": "share_share_your_food_with_a_friend",
-      "cat": "share",
-      "en": "Share your food with a friend.",
-      "ur": "دوست کے ساتھ اپنا کھانا بانٹیں۔",
-      "art": "banana"
-    },
-    {
-      "id": "share_give_clothes_and_toys_you_do_not_use_to_",
-      "cat": "share",
-      "en": "Give clothes and toys you do not use to children who need them.",
-      "ur": "جو کپڑے اور کھلونے استعمال نہ ہوں وہ ضرورت مند بچوں کو دے دیں۔",
-      "art": "shirt"
-    },
-    {
-      "id": "share_be_kind_to_orphans",
-      "cat": "share",
-      "en": "Be kind to orphans.",
-      "ur": "یتیموں کے ساتھ پیار سے پیش آئیں۔",
-      "art": null
-    },
-    {
-      "id": "share_help_an_old_person_carry_their_things",
-      "cat": "share",
-      "en": "Help an old person carry their things.",
-      "ur": "کسی بزرگ کا سامان اٹھانے میں مدد کریں۔",
-      "art": "bag"
-    },
-    {
-      "id": "share_teach_others_what_you_have_learned",
-      "cat": "share",
-      "en": "Teach others what you have learned.",
-      "ur": "جو سیکھا ہے وہ دوسروں کو بھی سکھائیں۔",
-      "art": "book"
-    },
-    {
-      "id": "share_help_without_waiting_for_a_reward",
-      "cat": "share",
-      "en": "Help without waiting for a reward.",
-      "ur": "بدلے کی امید کے بغیر مدد کریں۔",
-      "art": null
-    },
-    {
-      "id": "share_make_dua_for_others_not_only_for_yoursel",
-      "cat": "share",
-      "en": "Make dua for others, not only for yourself.",
-      "ur": "صرف اپنے لیے نہیں، دوسروں کے لیے بھی دعا کریں۔",
-      "art": null
-    }
-  ],
-  "manner_cats": [
-    {
-      "id": "greet",
-      "en": "Greeting and Talking",
-      "ur": "سلام اور بات چیت",
-      "art": "mouth",
-      "color": "#FFE7A8"
-    },
-    {
-      "id": "eat",
-      "en": "Eating and Drinking",
-      "ur": "کھانا اور پینا",
-      "art": "plate",
-      "color": "#FFD9C7"
-    },
-    {
-      "id": "family",
-      "en": "Parents and Family",
-      "ur": "والدین اور گھر والے",
-      "art": "house",
-      "color": "#BFE8C8"
-    },
-    {
-      "id": "home",
-      "en": "Home and Chores",
-      "ur": "گھر اور کام کاج",
-      "art": "lamp",
-      "color": "#C9F0E8"
-    },
-    {
-      "id": "elders",
-      "en": "Respecting Elders",
-      "ur": "بڑوں کا ادب",
-      "art": "glasses",
-      "color": "#FFD9C7"
-    },
-    {
-      "id": "school",
-      "en": "School and Learning",
-      "ur": "اسکول اور پڑھائی",
-      "art": "book",
-      "color": "#CFE3FF"
-    },
-    {
-      "id": "study",
-      "en": "Studying Well",
-      "ur": "اچھی پڑھائی",
-      "art": "pencil",
-      "color": "#CFE3FF"
-    },
-    {
-      "id": "friends",
-      "en": "Friends and Play",
-      "ur": "دوست اور کھیل",
-      "art": "ball",
-      "color": "#E3D7FF"
-    },
-    {
-      "id": "feelings",
-      "en": "Feelings",
-      "ur": "جذبات",
-      "art": "balloon",
-      "color": "#FFD9C7"
-    },
-    {
-      "id": "clean",
-      "en": "Staying Clean",
-      "ur": "صفائی",
-      "art": "soap",
-      "color": "#C9F0E8"
-    },
-    {
-      "id": "health",
-      "en": "Healthy Body",
-      "ur": "صحت مند جسم",
-      "art": "apple",
-      "color": "#BFE8C8"
-    },
-    {
-      "id": "masjid",
-      "en": "Masjid and Prayer",
-      "ur": "مسجد اور نماز",
-      "art": "mosque",
-      "color": "#BFE8C8"
-    },
-    {
-      "id": "guests",
-      "en": "Guests and Neighbours",
-      "ur": "مہمان اور پڑوسی",
-      "art": "door",
-      "color": "#FFE7A8"
-    },
-    {
-      "id": "nature",
-      "en": "Animals and Nature",
-      "ur": "جانور اور قدرت",
-      "art": "tree",
-      "color": "#C9F0E8"
-    },
-    {
-      "id": "outside",
-      "en": "Outside and Travel",
-      "ur": "باہر اور سفر",
-      "art": "bus",
-      "color": "#CFE3FF"
-    },
-    {
-      "id": "safety",
-      "en": "Staying Safe",
-      "ur": "حفاظت",
-      "art": "umbrella",
-      "color": "#FFE7A8"
-    },
-    {
-      "id": "screens",
-      "en": "Phones and Screens",
-      "ur": "فون اور اسکرین",
-      "art": "watch",
-      "color": "#E3D7FF"
-    },
-    {
-      "id": "things",
-      "en": "Taking Care of Things",
-      "ur": "چیزوں کا خیال",
-      "art": "box",
-      "color": "#C9F0E8"
-    },
-    {
-      "id": "time",
-      "en": "Using Time Well",
-      "ur": "وقت کی قدر",
-      "art": "clock",
-      "color": "#CFE3FF"
-    },
-    {
-      "id": "sleep",
-      "en": "Sleeping and Waking",
-      "ur": "سونا اور جاگنا",
-      "art": "bed",
-      "color": "#E3D7FF"
-    },
-    {
-      "id": "heart",
-      "en": "A Good Heart",
-      "ur": "اچھا دل",
-      "art": "star",
-      "color": "#FFD9C7"
-    },
-    {
-      "id": "share",
-      "en": "Sharing and Giving",
-      "ur": "بانٹنا اور دینا",
-      "art": "gift",
-      "color": "#FFE7A8"
-    }
-  ]
+ "duas": [
+  {
+   "id": "bismillah",
+   "title_en": "Bismillah",
+   "title_ur": "بسم اللہ",
+   "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+   "roman": "Bismillah hir-Rahman nir-Raheem",
+   "en": "In the name of Allah, the Most Kind, the Most Merciful.",
+   "ur": "اللہ کے نام سے شروع جو بڑا مہربان، نہایت رحم والا ہے۔",
+   "art": null,
+   "quran": {
+    "ref": "Al-Fatiha 1:1",
+    "clips": [
+     {
+      "v": [
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "alhamdulillah",
+   "title_en": "Saying Alhamdulillah",
+   "title_ur": "الحمد للہ کہنا",
+   "arabic": "الْحَمْدُ لِلَّهِ",
+   "roman": "Alhamdulillah",
+   "en": "All praise is for Allah. We say it when we are thankful, and when we sneeze.",
+   "ur": "سب تعریفیں اللہ کے لیے ہیں۔ ہم یہ شکر ادا کرتے وقت اور چھینک آنے پر کہتے ہیں۔",
+   "art": null,
+   "quran": {
+    "ref": "An-Nahl 16:75",
+    "clips": [
+     {
+      "v": [
+       16,
+       75
+      ],
+      "from": 41.15,
+      "to": 43.8
+     }
+    ]
+   }
+  },
+  {
+   "id": "guide_us",
+   "title_en": "Show Us the Straight Path",
+   "title_ur": "سیدھے راستے کی دعا",
+   "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+   "roman": "Ihdinas-siraatal-mustaqeem",
+   "en": "Guide us to the straight path.",
+   "ur": "ہمیں سیدھا راستہ دکھا۔",
+   "art": "star",
+   "quran": {
+    "ref": "Al-Fatiha 1:6",
+    "clips": [
+     {
+      "v": [
+       1,
+       6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "only_you",
+   "title_en": "Only You We Worship",
+   "title_ur": "ہم تیری ہی عبادت کرتے ہیں",
+   "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+   "roman": "Iyyaaka na'budu wa iyyaaka nasta'een",
+   "en": "You alone we worship, and You alone we ask for help.",
+   "ur": "ہم تیری ہی عبادت کرتے ہیں اور تجھ ہی سے مدد مانگتے ہیں۔",
+   "art": "mosque",
+   "quran": {
+    "ref": "Al-Fatiha 1:5",
+    "clips": [
+     {
+      "v": [
+       1,
+       5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "for_knowledge",
+   "title_en": "Dua for Knowledge",
+   "title_ur": "علم کے لیے دعا",
+   "arabic": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+   "roman": "Wa qur-rabbi zidnee 'ilmaa",
+   "en": "And say: My Lord, increase me in knowledge.",
+   "ur": "اور کہو: اے میرے رب! میرے علم میں اضافہ فرما۔",
+   "art": "book",
+   "quran": {
+    "ref": "Ta-Ha 20:114",
+    "clips": [
+     {
+      "v": [
+       20,
+       114
+      ],
+      "from": 24.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "easy_task",
+   "title_en": "Make My Work Easy",
+   "title_ur": "آسانی کی دعا",
+   "arabic": "وَيَسِّرْ لِي أَمْرِي، وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي، يَفْقَهُوا قَوْلِي",
+   "roman": "Wa yassir lee amree, wahlul 'uqdatam-mil-lisaanee, yafqahoo qawlee",
+   "en": "Make my work easy for me, and untie the knot from my tongue, so that people understand what I say.",
+   "ur": "میرے کام کو میرے لیے آسان کر دے، اور میری زبان کی گرہ کھول دے، تاکہ لوگ میری بات سمجھ لیں۔",
+   "art": "book",
+   "quran": {
+    "ref": "Ta-Ha 20:26 to 28",
+    "clips": [
+     {
+      "v": [
+       20,
+       26
+      ]
+     },
+     {
+      "v": [
+       20,
+       27
+      ]
+     },
+     {
+      "v": [
+       20,
+       28
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "for_parents",
+   "title_en": "Dua for Parents",
+   "title_ur": "والدین کے لیے دعا",
+   "arabic": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+   "roman": "Wakhfid lahumaa janaahadh-dhulli minar-rahmati wa qur-rabbir-hamhumaa kamaa rabbayaanee sagheeraa",
+   "en": "Be humble and gentle with your parents out of mercy, and say: My Lord, have mercy on them, as they cared for me when I was little.",
+   "ur": "اور ان کے آگے محبت سے عاجزی کے ساتھ جھکے رہو، اور کہو: اے میرے رب! ان دونوں پر رحم فرما جیسے انہوں نے بچپن میں میری پرورش کی۔",
+   "art": "house",
+   "quran": {
+    "ref": "Al-Isra 17:24",
+    "clips": [
+     {
+      "v": [
+       17,
+       24
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "forgive_parents",
+   "title_en": "Forgive Me and My Parents",
+   "title_ur": "والدین کی بخشش کی دعا",
+   "arabic": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+   "roman": "Rabbanagh-fir lee wa li-waalidayya wa lil-mu'mineena yawma yaqoomul-hisaab",
+   "en": "Our Lord, forgive me, my parents and all the believers on the Day when everyone is judged.",
+   "ur": "اے ہمارے رب! مجھے، میرے والدین کو اور سب ایمان والوں کو اس دن بخش دے جس دن حساب ہوگا۔",
+   "art": "house",
+   "quran": {
+    "ref": "Ibrahim 14:41",
+    "clips": [
+     {
+      "v": [
+       14,
+       41
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep_praying",
+   "title_en": "Help Me Keep Up My Prayers",
+   "title_ur": "نماز قائم رکھنے کی دعا",
+   "arabic": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+   "roman": "Rabbij-'alnee muqeemas-salaati wa min dhurriyyatee, rabbanaa wa taqabbal du'aa'",
+   "en": "My Lord, make me and my children people who keep up the prayer. Our Lord, accept my dua.",
+   "ur": "اے میرے رب! مجھے اور میری اولاد کو نماز قائم کرنے والا بنا، اے ہمارے رب! اور میری دعا قبول فرما۔",
+   "art": "mosque",
+   "quran": {
+    "ref": "Ibrahim 14:40",
+    "clips": [
+     {
+      "v": [
+       14,
+       40
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "firm_hearts",
+   "title_en": "Keep Our Hearts Firm",
+   "title_ur": "دلوں کی مضبوطی کی دعا",
+   "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً إِنَّكَ أَنتَ الْوَهَّابُ",
+   "roman": "Rabbanaa laa tuzigh quloobanaa ba'da idh hadaytanaa wa hab lanaa mil-ladunka rahmah, innaka antal-wahhaab",
+   "en": "Our Lord, do not let our hearts turn away after You have guided us, and give us mercy from You. You are the One who gives.",
+   "ur": "اے ہمارے رب! ہدایت دینے کے بعد ہمارے دلوں کو ٹیڑھا نہ کر، اور ہمیں اپنے پاس سے رحمت عطا فرما، بے شک تو ہی سب کچھ عطا کرنے والا ہے۔",
+   "art": null,
+   "quran": {
+    "ref": "Al Imran 3:8",
+    "clips": [
+     {
+      "v": [
+       3,
+       8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "need_good",
+   "title_en": "I Need Your Goodness",
+   "title_ur": "بھلائی مانگنے کی دعا",
+   "arabic": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+   "roman": "Rabbi innee limaa anzalta ilayya min khayrin faqeer",
+   "en": "My Lord, I truly need any good that You send down to me.",
+   "ur": "اے میرے رب! جو بھلائی بھی تو میری طرف اتارے، میں اس کا محتاج ہوں۔",
+   "art": "sun",
+   "quran": {
+    "ref": "Al-Qasas 28:24",
+    "clips": [
+     {
+      "v": [
+       28,
+       24
+      ],
+      "from": 14.37
+     }
+    ]
+   }
+  },
+  {
+   "id": "forgive_mercy",
+   "title_en": "Forgive Me and Have Mercy",
+   "title_ur": "بخشش اور رحمت کی دعا",
+   "arabic": "وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ",
+   "roman": "Wa qur-rabbigh-fir warham wa anta khayrur-raahimeen",
+   "en": "And say: My Lord, forgive and have mercy, You are the best of those who show mercy.",
+   "ur": "اور کہو: اے میرے رب! بخش دے اور رحم فرما، اور تو سب سے بہتر رحم کرنے والا ہے۔",
+   "art": null,
+   "quran": {
+    "ref": "Al-Mu'minun 23:118",
+    "clips": [
+     {
+      "v": [
+       23,
+       118
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "our_light",
+   "title_en": "Complete Our Light",
+   "title_ur": "نور کی دعا",
+   "arabic": "رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+   "roman": "Rabbanaa atmim lanaa nooranaa waghfir lanaa, innaka 'alaa kulli shay'in qadeer",
+   "en": "Our Lord, complete our light for us and forgive us. You have power over everything.",
+   "ur": "اے ہمارے رب! ہمارے لیے ہمارا نور پورا کر دے اور ہمیں بخش دے، بے شک تو ہر چیز پر قادر ہے۔",
+   "art": "lamp",
+   "quran": {
+    "ref": "At-Tahrim 66:8",
+    "clips": [
+     {
+      "v": [
+       66,
+       8
+      ],
+      "from": 78.63
+     }
+    ]
+   }
+  },
+  {
+   "id": "travelling",
+   "title_en": "When Travelling",
+   "title_ur": "سفر کی دعا",
+   "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+   "roman": "Subhanal-lazi sakhkhara lana haza wa ma kunna lahu muqrineen, wa inna ila Rabbina lamunqaliboon",
+   "en": "Glory be to Allah, who made this ride easy for us. We could not have done it ourselves, and to our Lord we will return.",
+   "ur": "پاک ہے وہ ذات جس نے اسے ہمارے قابو میں کر دیا، ہم خود اسے قابو میں نہیں کر سکتے تھے، اور بے شک ہم اپنے رب کی طرف لوٹ کر جانے والے ہیں۔",
+   "art": "car",
+   "quran": {
+    "ref": "Az-Zukhruf 43:13 to 14",
+    "clips": [
+     {
+      "v": [
+       43,
+       13
+      ],
+      "from": 17.46
+     },
+     {
+      "v": [
+       43,
+       14
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "do_not_burden",
+   "title_en": "Do Not Give Us Too Much",
+   "title_ur": "آسانی اور معافی کی دعا",
+   "arabic": "رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+   "roman": "Rabbanaa laa tu'aakhidhnaa in naseenaa aw akhta'naa, rabbanaa wa laa tahmil 'alaynaa isran kamaa hamaltahoo 'alal-ladheena min qablinaa, rabbanaa wa laa tuhammilnaa maa laa taaqata lanaa bih, wa'fu 'annaa waghfir lanaa warhamnaa, anta mawlaanaa fansurnaa 'alal-qawmil-kaafireen",
+   "en": "Our Lord, do not blame us if we forget or make a mistake. Our Lord, do not put on us a heavy load like the one You put on those before us. Our Lord, do not give us more than we can carry. Pardon us, forgive us and have mercy on us. You are our Protector, so help us against those who reject the truth.",
+   "ur": "اے ہمارے رب! اگر ہم بھول جائیں یا غلطی کریں تو ہماری پکڑ نہ کر۔ اے ہمارے رب! ہم پر ایسا بوجھ نہ ڈال جیسا ہم سے پہلے لوگوں پر ڈالا تھا۔ اے ہمارے رب! ہم پر اتنا بوجھ نہ ڈال جس کی ہم میں طاقت نہیں۔ ہمیں معاف کر دے، ہمیں بخش دے اور ہم پر رحم فرما۔ تو ہی ہمارا مالک ہے، پس کافروں کے مقابلے میں ہماری مدد فرما۔",
+   "art": null,
+   "quran": {
+    "ref": "Al-Baqarah 2:286",
+    "clips": [
+     {
+      "v": [
+       2,
+       286
+      ],
+      "from": 23.45
+     }
+    ]
+   }
+  },
+  {
+   "id": "before_eating",
+   "title_en": "Before Eating",
+   "title_ur": "کھانے سے پہلے کی دعا",
+   "arabic": "بِسْمِ اللَّهِ",
+   "roman": "Bismillah",
+   "en": "In the name of Allah.",
+   "ur": "اللہ کے نام سے۔",
+   "art": "plate"
+  },
+  {
+   "id": "forgot_bismillah",
+   "title_en": "If You Forget Bismillah",
+   "title_ur": "بسم اللہ بھول جائیں تو",
+   "arabic": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+   "roman": "Bismillahi awwalahu wa aakhirahu",
+   "en": "In the name of Allah, at the beginning and at the end.",
+   "ur": "اللہ کے نام سے، اس کے شروع میں بھی اور آخر میں بھی۔",
+   "art": "plate"
+  },
+  {
+   "id": "after_eating",
+   "title_en": "After Eating",
+   "title_ur": "کھانے کے بعد کی دعا",
+   "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ",
+   "roman": "Alhamdu lillahil-lazi at'amana wa saqana wa ja'alana muslimeen",
+   "en": "All praise is for Allah, who gave us food and drink and made us Muslims.",
+   "ur": "سب تعریفیں اللہ کے لیے ہیں جس نے ہمیں کھلایا، پلایا اور مسلمان بنایا۔",
+   "art": "plate"
+  },
+  {
+   "id": "before_sleeping",
+   "title_en": "Before Sleeping",
+   "title_ur": "سونے سے پہلے کی دعا",
+   "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+   "roman": "Bismika Allahumma amootu wa ahya",
+   "en": "O Allah, in Your name I die and I live.",
+   "ur": "اے اللہ! تیرے ہی نام سے میں مرتا اور جیتا ہوں۔",
+   "art": "bed"
+  },
+  {
+   "id": "waking_up",
+   "title_en": "Waking Up",
+   "title_ur": "جاگنے کی دعا",
+   "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+   "roman": "Alhamdu lillahil-lazi ahyana ba'da ma amatana wa ilaihin-nushoor",
+   "en": "All praise is for Allah, who gave us life after He made us die in sleep, and to Him we will all return.",
+   "ur": "سب تعریفیں اللہ کے لیے ہیں جس نے ہمیں موت (نیند) کے بعد زندگی دی، اور اسی کی طرف لوٹ کر جانا ہے۔",
+   "art": "sun"
+  },
+  {
+   "id": "leaving_home",
+   "title_en": "Leaving the Home",
+   "title_ur": "گھر سے نکلنے کی دعا",
+   "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+   "roman": "Bismillahi tawakkaltu alallah, wa la hawla wa la quwwata illa billah",
+   "en": "In the name of Allah, I trust in Allah. There is no power and no strength except with Allah.",
+   "ur": "اللہ کے نام سے، میں نے اللہ پر بھروسہ کیا۔ اللہ کی مدد کے بغیر نہ کوئی طاقت ہے نہ قوت۔",
+   "art": "door"
+  },
+  {
+   "id": "entering_home",
+   "title_en": "Entering the Home",
+   "title_ur": "گھر میں داخل ہونے کی دعا",
+   "arabic": "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا",
+   "roman": "Bismillahi walajna, wa bismillahi kharajna, wa ala Rabbina tawakkalna",
+   "en": "In the name of Allah we come in, in the name of Allah we go out, and in our Lord we trust.",
+   "ur": "اللہ کے نام سے ہم اندر آئے، اللہ کے نام سے ہم باہر گئے، اور اپنے رب پر ہم نے بھروسہ کیا۔",
+   "art": "house"
+  },
+  {
+   "id": "entering_washroom",
+   "title_en": "Entering the Washroom",
+   "title_ur": "بیت الخلا میں جانے کی دعا",
+   "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+   "roman": "Allahumma inni a'oozu bika minal khubusi wal khaba'is",
+   "en": "O Allah, I ask You to keep me safe from all bad and harmful things.",
+   "ur": "اے اللہ! میں ہر گندی اور بری چیز سے تیری پناہ مانگتا ہوں۔",
+   "art": null
+  },
+  {
+   "id": "leaving_washroom",
+   "title_en": "Leaving the Washroom",
+   "title_ur": "بیت الخلا سے نکلنے کی دعا",
+   "arabic": "غُفْرَانَكَ",
+   "roman": "Ghufranak",
+   "en": "O Allah, I ask for Your forgiveness.",
+   "ur": "اے اللہ! میں تجھ سے معافی مانگتا ہوں۔",
+   "art": null
+  },
+  {
+   "id": "sneeze_reply",
+   "title_en": "When Someone Sneezes",
+   "title_ur": "کسی کو چھینک آئے تو",
+   "arabic": "يَرْحَمُكَ اللَّهُ",
+   "roman": "Yarhamukallah",
+   "en": "May Allah have mercy on you. We say this when someone sneezes and says Alhamdulillah.",
+   "ur": "اللہ آپ پر رحم کرے۔ جب کوئی چھینک کر الحمد للہ کہے تو ہم یہ کہتے ہیں۔",
+   "art": "nose"
+  },
+  {
+   "id": "sneeze_answer",
+   "title_en": "Answering Yarhamukallah",
+   "title_ur": "یرحمک اللہ کا جواب",
+   "arabic": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+   "roman": "Yahdeekumullahu wa yuslihu baalakum",
+   "en": "May Allah guide you and make things good for you.",
+   "ur": "اللہ آپ کو ہدایت دے اور آپ کا حال اچھا کرے۔",
+   "art": null
+  }
+ ],
+ "kalimas": [
+  {
+   "id": "kalima_1",
+   "title_en": "First Kalima (Tayyib)",
+   "title_ur": "پہلا کلمہ طیب",
+   "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ",
+   "roman": "La ilaha illallahu Muhammadur Rasoolullah",
+   "en": "There is no god but Allah. Muhammad, peace be upon him, is the Messenger of Allah.",
+   "ur": "اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
+   "art": null
+  },
+  {
+   "id": "kalima_2",
+   "title_en": "Second Kalima (Shahadat)",
+   "title_ur": "دوسرا کلمہ شہادت",
+   "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+   "roman": "Ash-hadu an la ilaha illallahu wahdahu la shareeka lahu, wa ash-hadu anna Muhammadan abduhu wa rasooluhu",
+   "en": "I bear witness that there is no god but Allah, He is One and has no partner. And I bear witness that Muhammad, peace be upon him, is His servant and His Messenger.",
+   "ur": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔",
+   "art": null
+  },
+  {
+   "id": "kalima_3",
+   "title_en": "Third Kalima (Tamjeed)",
+   "title_ur": "تیسرا کلمہ تمجید",
+   "arabic": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَٰهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+   "roman": "Subhanallahi wal hamdu lillahi wa la ilaha illallahu wallahu akbar, wa la hawla wa la quwwata illa billahil aliyyil azeem",
+   "en": "Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest. There is no power and no strength except with Allah, the Most High, the Most Great.",
+   "ur": "اللہ پاک ہے، سب تعریفیں اللہ کے لیے ہیں، اللہ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے۔ گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی طرف سے ہے جو بلند اور عظمت والا ہے۔",
+   "art": null
+  },
+  {
+   "id": "kalima_4",
+   "title_en": "Fourth Kalima (Tauheed)",
+   "title_ur": "چوتھا کلمہ توحید",
+   "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ حَيٌّ لَا يَمُوتُ أَبَدًا أَبَدًا، ذُو الْجَلَالِ وَالْإِكْرَامِ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+   "roman": "La ilaha illallahu wahdahu la shareeka lahu, lahul mulku wa lahul hamdu, yuhyi wa yumeetu, wa huwa hayyul la yamootu abadan abada, zul jalali wal ikram, biyadihil khair, wa huwa ala kulli shai'in qadeer",
+   "en": "There is no god but Allah, He is One and has no partner. His is the kingdom and His is all praise. He gives life and He gives death, and He is Ever Living and will never die. He is the Lord of majesty and honour. All good is in His hand, and He has power over everything.",
+   "ur": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ اسی کی بادشاہی ہے اور اسی کے لیے سب تعریفیں ہیں۔ وہی زندہ کرتا ہے اور وہی موت دیتا ہے، اور وہ ہمیشہ زندہ ہے، اسے کبھی موت نہیں آئے گی۔ وہ بڑی شان اور عزت والا ہے۔ ہر بھلائی اسی کے ہاتھ میں ہے اور وہ ہر چیز پر قادر ہے۔",
+   "art": null
+  },
+  {
+   "id": "kalima_5",
+   "title_en": "Fifth Kalima (Astaghfar)",
+   "title_ur": "پانچواں کلمہ استغفار",
+   "arabic": "أَسْتَغْفِرُ اللَّهَ رَبِّي مِنْ كُلِّ ذَنْبٍ أَذْنَبْتُهُ عَمْدًا أَوْ خَطَأً، سِرًّا أَوْ عَلَانِيَةً، وَأَتُوبُ إِلَيْهِ مِنَ الذَّنْبِ الَّذِي أَعْلَمُ وَمِنَ الذَّنْبِ الَّذِي لَا أَعْلَمُ، إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ وَسَتَّارُ الْعُيُوبِ وَغَفَّارُ الذُّنُوبِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+   "roman": "Astaghfirullaha rabbi min kulli zambin aznabtuhu amadan aw khata'an, sirran aw alaniyatan, wa atoobu ilaihi minaz zambil lazi a'lamu wa minaz zambil lazi la a'lamu, innaka anta allamul ghuyoobi wa sattarul uyoobi wa ghaffaruz zunoobi, wa la hawla wa la quwwata illa billahil aliyyil azeem",
+   "en": "I ask forgiveness from Allah, my Lord, for every sin I have done, on purpose or by mistake, in secret or in the open. I turn to Him in repentance for the sins I know and the sins I do not know. You know all that is hidden, You cover our faults and You forgive our sins. There is no power and no strength except with Allah, the Most High, the Most Great.",
+   "ur": "میں اللہ سے معافی مانگتا ہوں جو میرا رب ہے، ہر اس گناہ سے جو میں نے جان بوجھ کر کیا یا بھول کر، چھپ کر کیا یا کھلے عام۔ اور میں اس کی طرف توبہ کرتا ہوں اس گناہ سے جو میں جانتا ہوں اور اس گناہ سے جو میں نہیں جانتا۔ بے شک تو چھپی باتوں کو جاننے والا، عیبوں کو چھپانے والا اور گناہوں کو بخشنے والا ہے۔ اور گناہوں سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی طرف سے ہے جو بلند اور عظمت والا ہے۔",
+   "art": null
+  },
+  {
+   "id": "kalima_6",
+   "title_en": "Sixth Kalima (Radd-e-Kufr)",
+   "title_ur": "چھٹا کلمہ رد کفر",
+   "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ أَنْ أُشْرِكَ بِكَ شَيْئًا وَأَنَا أَعْلَمُ بِهِ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ بِهِ، تُبْتُ عَنْهُ وَتَبَرَّأْتُ مِنَ الْكُفْرِ وَالشِّرْكِ وَالْكِذْبِ وَالْغِيبَةِ وَالْبِدْعَةِ وَالنَّمِيمَةِ وَالْفَوَاحِشِ وَالْبُهْتَانِ وَالْمَعَاصِي كُلِّهَا، وَأَسْلَمْتُ وَأَقُولُ لَا إِلَٰهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ",
+   "roman": "Allahumma inni a'oozu bika min an ushrika bika shai'an wa ana a'lamu bihi, wa astaghfiruka lima la a'lamu bihi, tubtu anhu wa tabarra'tu minal kufri wash shirki wal kizbi wal gheebati wal bid'ati wan nameemati wal fawahishi wal buhtani wal ma'asi kulliha, wa aslamtu wa aqoolu la ilaha illallahu Muhammadur Rasoolullah",
+   "en": "O Allah, I seek Your protection from knowingly making anything a partner with You, and I ask Your forgiveness for what I do not know. I turn away from it, and I free myself from disbelief, making partners with Allah, lying, backbiting, wrong new ways in religion, telling tales, shameful acts, false blame and all sins. I accept Islam and I say: there is no god but Allah, Muhammad, peace be upon him, is the Messenger of Allah.",
+   "ur": "اے اللہ! میں تیری پناہ مانگتا ہوں اس بات سے کہ جان بوجھ کر کسی چیز کو تیرا شریک بناؤں، اور تجھ سے معافی مانگتا ہوں اس گناہ کی جو میں نہیں جانتا۔ میں نے اس سے توبہ کی اور میں بیزار ہوا کفر سے، شرک سے، جھوٹ سے، غیبت سے، بدعت سے، چغلی سے، بے حیائی کے کاموں سے، بہتان سے اور ہر قسم کے گناہوں سے۔ اور میں اسلام لایا اور کہتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
+   "art": null
+  }
+ ],
+ "months": [
+  {
+   "n": 1,
+   "id": "muharram",
+   "en": "Muharram",
+   "ur": "محرم",
+   "roman": "Muharram",
+   "arabic": "مُحَرَّم"
+  },
+  {
+   "n": 2,
+   "id": "safar",
+   "en": "Safar",
+   "ur": "صفر",
+   "roman": "Safar",
+   "arabic": "صَفَر"
+  },
+  {
+   "n": 3,
+   "id": "rabi_ul_awwal",
+   "en": "Rabi ul Awwal",
+   "ur": "ربیع الاول",
+   "roman": "Rabi-ul-Awwal",
+   "arabic": "رَبِيع الأَوَّل"
+  },
+  {
+   "n": 4,
+   "id": "rabi_us_sani",
+   "en": "Rabi us Sani",
+   "ur": "ربیع الثانی",
+   "roman": "Rabi-us-Sani",
+   "arabic": "رَبِيع الآخِر"
+  },
+  {
+   "n": 5,
+   "id": "jumada_al_ula",
+   "en": "Jumada al Ula",
+   "ur": "جمادی الاول",
+   "roman": "Jamadi-ul-Awwal",
+   "arabic": "جُمَادَى الأُولَى"
+  },
+  {
+   "n": 6,
+   "id": "jumada_al_ukhra",
+   "en": "Jumada al Ukhra",
+   "ur": "جمادی الثانی",
+   "roman": "Jamadi-us-Sani",
+   "arabic": "جُمَادَى الآخِرَة"
+  },
+  {
+   "n": 7,
+   "id": "rajab",
+   "en": "Rajab",
+   "ur": "رجب",
+   "roman": "Rajab",
+   "arabic": "رَجَب"
+  },
+  {
+   "n": 8,
+   "id": "shaban",
+   "en": "Shaban",
+   "ur": "شعبان",
+   "roman": "Shaban",
+   "arabic": "شَعْبَان"
+  },
+  {
+   "n": 9,
+   "id": "ramadan",
+   "en": "Ramadan",
+   "ur": "رمضان",
+   "roman": "Ramzan",
+   "arabic": "رَمَضَان"
+  },
+  {
+   "n": 10,
+   "id": "shawwal",
+   "en": "Shawwal",
+   "ur": "شوال",
+   "roman": "Shawwal",
+   "arabic": "شَوَّال"
+  },
+  {
+   "n": 11,
+   "id": "dhul_qadah",
+   "en": "Dhul Qadah",
+   "ur": "ذوالقعدہ",
+   "roman": "Zul-Qa'dah",
+   "arabic": "ذُو القَعْدَة"
+  },
+  {
+   "n": 12,
+   "id": "dhul_hijjah",
+   "en": "Dhul Hijjah",
+   "ur": "ذوالحجہ",
+   "roman": "Zul-Hijjah",
+   "arabic": "ذُو الحِجَّة"
+  }
+ ],
+ "pillars": [
+  {
+   "n": 1,
+   "id": "shahadah",
+   "en": "Shahadah",
+   "ur": "کلمہ شہادت",
+   "roman": "Kalima Shahadat",
+   "explain_en": "We believe there is only one Allah, and Muhammad, peace be upon him, is His Messenger.",
+   "explain_ur": "ہم مانتے ہیں کہ اللہ ایک ہے اور محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
+   "art": null
+  },
+  {
+   "n": 2,
+   "id": "salah",
+   "en": "Salah",
+   "ur": "نماز",
+   "roman": "Namaz",
+   "explain_en": "We pray to Allah five times every day.",
+   "explain_ur": "ہم روزانہ پانچ وقت نماز پڑھتے ہیں۔",
+   "art": null
+  },
+  {
+   "n": 3,
+   "id": "sawm",
+   "en": "Fasting",
+   "ur": "روزہ",
+   "roman": "Roza",
+   "explain_en": "Grown-ups fast in Ramadan, with no food or drink from dawn until sunset.",
+   "explain_ur": "رمضان میں بڑے صبح سے شام تک روزہ رکھتے ہیں اور کچھ نہیں کھاتے پیتے۔",
+   "art": null
+  },
+  {
+   "n": 4,
+   "id": "zakah",
+   "en": "Zakat",
+   "ur": "زکوٰۃ",
+   "roman": "Zakat",
+   "explain_en": "We share part of our money with people who need help.",
+   "explain_ur": "ہم اپنے مال کا کچھ حصہ ضرورت مند لوگوں کو دیتے ہیں۔",
+   "art": null
+  },
+  {
+   "n": 5,
+   "id": "hajj",
+   "en": "Hajj",
+   "ur": "حج",
+   "roman": "Hajj",
+   "explain_en": "Muslims who are able visit the Kaaba in Makkah once in their life.",
+   "explain_ur": "جو مسلمان استطاعت رکھتے ہیں وہ زندگی میں ایک بار مکہ جا کر حج کرتے ہیں۔",
+   "art": null
+  }
+ ],
+ "manners": [
+  {
+   "id": "greet_say_assalamu_alaikum_when_you_meet_someo",
+   "cat": "greet",
+   "en": "Say Assalamu alaikum when you meet someone.",
+   "ur": "کسی سے ملیں تو السلام علیکم کہیں۔",
+   "art": null
+  },
+  {
+   "id": "greet_reply_with_wa_alaikumus_salaam",
+   "cat": "greet",
+   "en": "Reply with Wa alaikumus salaam.",
+   "ur": "سلام کا جواب وعلیکم السلام سے دیں۔",
+   "art": null
+  },
+  {
+   "id": "greet_say_salaam_when_you_come_into_the_house",
+   "cat": "greet",
+   "en": "Say salaam when you come into the house.",
+   "ur": "گھر میں داخل ہوں تو سلام کریں۔",
+   "art": "house"
+  },
+  {
+   "id": "greet_say_salaam_to_people_you_know_and_people",
+   "cat": "greet",
+   "en": "Say salaam to people you know and people you do not know.",
+   "ur": "جان پہچان والوں اور انجان لوگوں، سب کو سلام کریں۔",
+   "art": null
+  },
+  {
+   "id": "greet_say_please_when_you_ask_for_something",
+   "cat": "greet",
+   "en": "Say please when you ask for something.",
+   "ur": "کچھ مانگیں تو مہربانی سے مانگیں۔",
+   "art": null
+  },
+  {
+   "id": "greet_say_thank_you_or_jazakallah_when_someone",
+   "cat": "greet",
+   "en": "Say thank you, or JazakAllah, when someone helps you.",
+   "ur": "کوئی مدد کرے تو شکریہ یا جزاک اللہ کہیں۔",
+   "art": null
+  },
+  {
+   "id": "greet_say_sorry_when_you_make_a_mistake",
+   "cat": "greet",
+   "en": "Say sorry when you make a mistake.",
+   "ur": "غلطی ہو جائے تو معافی مانگیں۔",
+   "art": null
+  },
+  {
+   "id": "greet_speak_softly_do_not_shout",
+   "cat": "greet",
+   "en": "Speak softly. Do not shout.",
+   "ur": "آہستہ اور نرمی سے بولیں، چیخیں نہیں۔",
+   "art": null
+  },
+  {
+   "id": "greet_listen_when_others_are_talking",
+   "cat": "greet",
+   "en": "Listen when others are talking.",
+   "ur": "جب کوئی بات کر رہا ہو تو غور سے سنیں۔",
+   "art": "ear"
+  },
+  {
+   "id": "greet_do_not_interrupt_wait_for_your_turn_to_s",
+   "cat": "greet",
+   "en": "Do not interrupt. Wait for your turn to speak.",
+   "ur": "کسی کی بات نہ کاٹیں، اپنی باری کا انتظار کریں۔",
+   "art": null
+  },
+  {
+   "id": "greet_say_alhamdulillah_when_you_sneeze",
+   "cat": "greet",
+   "en": "Say Alhamdulillah when you sneeze.",
+   "ur": "چھینک آئے تو الحمدللہ کہیں۔",
+   "art": "nose"
+  },
+  {
+   "id": "greet_cover_your_mouth_when_you_sneeze_or_yawn",
+   "cat": "greet",
+   "en": "Cover your mouth when you sneeze or yawn.",
+   "ur": "چھینک یا جمائی آئے تو منہ ڈھانپیں۔",
+   "art": "hand"
+  },
+  {
+   "id": "greet_say_inshaallah_when_you_plan_to_do_somet",
+   "cat": "greet",
+   "en": "Say InshaAllah when you plan to do something.",
+   "ur": "کوئی کام کرنے کا ارادہ ہو تو ان شاء اللہ کہیں۔",
+   "art": null
+  },
+  {
+   "id": "eat_say_bismillah_before_you_eat",
+   "cat": "eat",
+   "en": "Say Bismillah before you eat.",
+   "ur": "کھانے سے پہلے بسم اللہ پڑھیں۔",
+   "art": "plate"
+  },
+  {
+   "id": "eat_wash_your_hands_before_and_after_eating",
+   "cat": "eat",
+   "en": "Wash your hands before and after eating.",
+   "ur": "کھانے سے پہلے اور بعد ہاتھ دھوئیں۔",
+   "art": "soap"
+  },
+  {
+   "id": "eat_eat_and_drink_with_your_right_hand",
+   "cat": "eat",
+   "en": "Eat and drink with your right hand.",
+   "ur": "دائیں ہاتھ سے کھائیں اور پئیں۔",
+   "art": "hand"
+  },
+  {
+   "id": "eat_sit_down_when_you_eat_and_drink",
+   "cat": "eat",
+   "en": "Sit down when you eat and drink.",
+   "ur": "بیٹھ کر کھائیں اور پئیں۔",
+   "art": "chair"
+  },
+  {
+   "id": "eat_eat_from_the_side_of_the_plate_near_you",
+   "cat": "eat",
+   "en": "Eat from the side of the plate near you.",
+   "ur": "پلیٹ میں اپنے سامنے سے کھائیں۔",
+   "art": "plate"
+  },
+  {
+   "id": "eat_take_small_bites_and_chew_well",
+   "cat": "eat",
+   "en": "Take small bites and chew well.",
+   "ur": "چھوٹے نوالے لیں اور اچھی طرح چبائیں۔",
+   "art": "bread"
+  },
+  {
+   "id": "eat_do_not_talk_with_food_in_your_mouth",
+   "cat": "eat",
+   "en": "Do not talk with food in your mouth.",
+   "ur": "منہ میں کھانا ہو تو بات نہ کریں۔",
+   "art": "mouth"
+  },
+  {
+   "id": "eat_take_only_what_you_can_finish",
+   "cat": "eat",
+   "en": "Take only what you can finish.",
+   "ur": "اتنا ہی لیں جتنا کھا سکیں۔",
+   "art": "rice"
+  },
+  {
+   "id": "eat_do_not_waste_food",
+   "cat": "eat",
+   "en": "Do not waste food.",
+   "ur": "کھانا ضائع نہ کریں۔",
+   "art": "apple"
+  },
+  {
+   "id": "eat_never_say_bad_things_about_food",
+   "cat": "eat",
+   "en": "Never say bad things about food.",
+   "ur": "کھانے میں عیب نہ نکالیں۔",
+   "art": "plate"
+  },
+  {
+   "id": "eat_drink_water_in_three_small_sips",
+   "cat": "eat",
+   "en": "Drink water in three small sips.",
+   "ur": "پانی تین سانسوں میں تھوڑا تھوڑا پئیں۔",
+   "art": "cup"
+  },
+  {
+   "id": "eat_say_alhamdulillah_after_you_eat",
+   "cat": "eat",
+   "en": "Say Alhamdulillah after you eat.",
+   "ur": "کھانے کے بعد الحمدللہ کہیں۔",
+   "art": null
+  },
+  {
+   "id": "eat_wait_for_everyone_before_you_start_eatin",
+   "cat": "eat",
+   "en": "Wait for everyone before you start eating.",
+   "ur": "سب کے آنے کا انتظار کریں، پھر کھانا شروع کریں۔",
+   "art": null
+  },
+  {
+   "id": "eat_help_clear_the_table_after_the_meal",
+   "cat": "eat",
+   "en": "Help clear the table after the meal.",
+   "ur": "کھانے کے بعد برتن سمیٹنے میں مدد کریں۔",
+   "art": "spoon"
+  },
+  {
+   "id": "family_listen_to_your_mother_and_father",
+   "cat": "family",
+   "en": "Listen to your mother and father.",
+   "ur": "امی اور ابو کی بات مانیں۔",
+   "art": null
+  },
+  {
+   "id": "family_speak_to_your_parents_with_love_and_resp",
+   "cat": "family",
+   "en": "Speak to your parents with love and respect.",
+   "ur": "والدین سے پیار اور ادب سے بات کریں۔",
+   "art": null
+  },
+  {
+   "id": "family_never_say_uff_to_your_parents",
+   "cat": "family",
+   "en": "Never say uff to your parents.",
+   "ur": "والدین کو کبھی اف تک نہ کہیں۔",
+   "art": null
+  },
+  {
+   "id": "family_make_dua_for_your_parents_every_day",
+   "cat": "family",
+   "en": "Make dua for your parents every day.",
+   "ur": "روزانہ والدین کے لیے دعا کریں۔",
+   "art": null
+  },
+  {
+   "id": "family_help_at_home_without_being_asked",
+   "cat": "family",
+   "en": "Help at home without being asked.",
+   "ur": "کہے بغیر گھر کے کاموں میں مدد کریں۔",
+   "art": "house"
+  },
+  {
+   "id": "family_be_kind_to_your_brothers_and_sisters",
+   "cat": "family",
+   "en": "Be kind to your brothers and sisters.",
+   "ur": "بہن بھائیوں سے پیار سے پیش آئیں۔",
+   "art": null
+  },
+  {
+   "id": "family_ask_before_you_take_something_that_is_no",
+   "cat": "family",
+   "en": "Ask before you take something that is not yours.",
+   "ur": "کسی کی چیز لینے سے پہلے اجازت لیں۔",
+   "art": null
+  },
+  {
+   "id": "family_knock_and_ask_before_you_enter_a_room",
+   "cat": "family",
+   "en": "Knock and ask before you enter a room.",
+   "ur": "کمرے میں جانے سے پہلے دروازہ کھٹکھٹائیں اور اجازت لیں۔",
+   "art": "door"
+  },
+  {
+   "id": "family_tidy_your_toys_after_you_play",
+   "cat": "family",
+   "en": "Tidy your toys after you play.",
+   "ur": "کھیلنے کے بعد اپنے کھلونے سمیٹیں۔",
+   "art": "box"
+  },
+  {
+   "id": "family_love_and_visit_your_grandparents",
+   "cat": "family",
+   "en": "Love and visit your grandparents.",
+   "ur": "دادا دادی اور نانا نانی سے پیار کریں اور ان سے ملنے جائیں۔",
+   "art": null
+  },
+  {
+   "id": "family_kiss_your_mother_s_and_father_s_hands_wi",
+   "cat": "family",
+   "en": "Kiss your mother's and father's hands with love.",
+   "ur": "پیار سے امی ابو کے ہاتھ چومیں۔",
+   "art": "hand"
+  },
+  {
+   "id": "family_hug_your_family_and_tell_them_you_love_t",
+   "cat": "family",
+   "en": "Hug your family and tell them you love them.",
+   "ur": "گھر والوں کو گلے لگائیں اور بتائیں کہ آپ ان سے پیار کرتے ہیں۔",
+   "art": null
+  },
+  {
+   "id": "family_stand_up_when_your_parents_come_into_the",
+   "cat": "family",
+   "en": "Stand up when your parents come into the room.",
+   "ur": "جب امی ابو کمرے میں آئیں تو کھڑے ہو جائیں۔",
+   "art": null
+  },
+  {
+   "id": "family_do_not_walk_in_front_of_your_parents_wal",
+   "cat": "family",
+   "en": "Do not walk in front of your parents. Walk beside or behind them.",
+   "ur": "امی ابو کے آگے نہ چلیں، ان کے ساتھ یا پیچھے چلیں۔",
+   "art": "foot"
+  },
+  {
+   "id": "family_bring_your_parents_a_glass_of_water",
+   "cat": "family",
+   "en": "Bring your parents a glass of water.",
+   "ur": "امی ابو کو پانی کا گلاس لا کر دیں۔",
+   "art": "cup"
+  },
+  {
+   "id": "family_answer_your_parents_when_they_call_you",
+   "cat": "family",
+   "en": "Answer your parents when they call you.",
+   "ur": "امی ابو آواز دیں تو فوراً جواب دیں۔",
+   "art": "ear"
+  },
+  {
+   "id": "family_tell_your_parents_where_you_are_going",
+   "cat": "family",
+   "en": "Tell your parents where you are going.",
+   "ur": "امی ابو کو بتا کر جائیں کہ کہاں جا رہے ہیں۔",
+   "art": null
+  },
+  {
+   "id": "family_take_care_of_your_parents_when_they_are_",
+   "cat": "family",
+   "en": "Take care of your parents when they are sick.",
+   "ur": "امی ابو بیمار ہوں تو ان کا خیال رکھیں۔",
+   "art": null
+  },
+  {
+   "id": "family_be_gentle_with_babies_at_home",
+   "cat": "family",
+   "en": "Be gentle with babies at home.",
+   "ur": "گھر کے چھوٹے بچوں کے ساتھ نرمی سے پیش آئیں۔",
+   "art": null
+  },
+  {
+   "id": "family_do_not_fight_with_your_brothers_and_sist",
+   "cat": "family",
+   "en": "Do not fight with your brothers and sisters.",
+   "ur": "بہن بھائیوں سے لڑائی نہ کریں۔",
+   "art": null
+  },
+  {
+   "id": "family_make_your_parents_smile_with_good_deeds",
+   "cat": "family",
+   "en": "Make your parents smile with good deeds.",
+   "ur": "اچھے کام کر کے امی ابو کو خوش کریں۔",
+   "art": null
+  },
+  {
+   "id": "home_make_your_bed_every_morning",
+   "cat": "home",
+   "en": "Make your bed every morning.",
+   "ur": "ہر صبح اپنا بستر خود ٹھیک کریں۔",
+   "art": "bed"
+  },
+  {
+   "id": "home_fold_your_clothes_and_put_them_away",
+   "cat": "home",
+   "en": "Fold your clothes and put them away.",
+   "ur": "اپنے کپڑے تہہ کر کے رکھیں۔",
+   "art": "shirt"
+  },
+  {
+   "id": "home_put_dirty_clothes_in_the_wash_basket",
+   "cat": "home",
+   "en": "Put dirty clothes in the wash basket.",
+   "ur": "میلے کپڑے دھونے والی ٹوکری میں ڈالیں۔",
+   "art": "sock"
+  },
+  {
+   "id": "home_help_set_the_table_for_meals",
+   "cat": "home",
+   "en": "Help set the table for meals.",
+   "ur": "کھانے کے لیے دسترخوان لگانے میں مدد کریں۔",
+   "art": "plate"
+  },
+  {
+   "id": "home_water_the_plants_at_home",
+   "cat": "home",
+   "en": "Water the plants at home.",
+   "ur": "گھر کے پودوں کو پانی دیں۔",
+   "art": "flower"
+  },
+  {
+   "id": "home_help_carry_the_shopping_bags",
+   "cat": "home",
+   "en": "Help carry the shopping bags.",
+   "ur": "سودے کے تھیلے اٹھانے میں مدد کریں۔",
+   "art": "bag"
+  },
+  {
+   "id": "home_close_the_door_gently_do_not_slam_it",
+   "cat": "home",
+   "en": "Close the door gently. Do not slam it.",
+   "ur": "دروازہ آہستہ بند کریں، زور سے نہ ماریں۔",
+   "art": "door"
+  },
+  {
+   "id": "home_keep_your_things_in_their_place",
+   "cat": "home",
+   "en": "Keep your things in their place.",
+   "ur": "اپنی چیزیں ان کی جگہ پر رکھیں۔",
+   "art": "box"
+  },
+  {
+   "id": "home_wipe_up_what_you_spill",
+   "cat": "home",
+   "en": "Wipe up what you spill.",
+   "ur": "جو چیز گرائیں اسے خود صاف کریں۔",
+   "art": "towel"
+  },
+  {
+   "id": "home_keep_the_house_quiet_when_someone_is_res",
+   "cat": "home",
+   "en": "Keep the house quiet when someone is resting.",
+   "ur": "جب کوئی آرام کر رہا ہو تو گھر میں خاموشی رکھیں۔",
+   "art": "house"
+  },
+  {
+   "id": "home_take_off_your_shoes_at_the_door",
+   "cat": "home",
+   "en": "Take off your shoes at the door.",
+   "ur": "دروازے پر جوتے اتاریں۔",
+   "art": "shoe"
+  },
+  {
+   "id": "home_help_feed_the_pets_at_home",
+   "cat": "home",
+   "en": "Help feed the pets at home.",
+   "ur": "گھر کے پالتو جانوروں کو کھانا دینے میں مدد کریں۔",
+   "art": "cat"
+  },
+  {
+   "id": "elders_greet_elders_first_with_salaam",
+   "cat": "elders",
+   "en": "Greet elders first with salaam.",
+   "ur": "بڑوں کو پہلے سلام کریں۔",
+   "art": null
+  },
+  {
+   "id": "elders_let_elders_speak_first",
+   "cat": "elders",
+   "en": "Let elders speak first.",
+   "ur": "بڑوں کو پہلے بات کرنے دیں۔",
+   "art": null
+  },
+  {
+   "id": "elders_let_elders_eat_first",
+   "cat": "elders",
+   "en": "Let elders eat first.",
+   "ur": "بڑوں کو پہلے کھانا شروع کرنے دیں۔",
+   "art": "plate"
+  },
+  {
+   "id": "elders_give_your_seat_to_an_elder",
+   "cat": "elders",
+   "en": "Give your seat to an elder.",
+   "ur": "بڑوں کو اپنی جگہ بیٹھنے دیں۔",
+   "art": "chair"
+  },
+  {
+   "id": "elders_speak_politely_to_elders",
+   "cat": "elders",
+   "en": "Speak politely to elders.",
+   "ur": "بڑوں سے ادب سے بات کریں۔",
+   "art": null
+  },
+  {
+   "id": "elders_do_not_argue_with_elders",
+   "cat": "elders",
+   "en": "Do not argue with elders.",
+   "ur": "بڑوں سے بحث نہ کریں۔",
+   "art": null
+  },
+  {
+   "id": "elders_help_elders_walk_and_carry_things",
+   "cat": "elders",
+   "en": "Help elders walk and carry things.",
+   "ur": "بڑوں کو چلنے اور سامان اٹھانے میں مدد دیں۔",
+   "art": "bag"
+  },
+  {
+   "id": "elders_listen_to_the_advice_of_elders",
+   "cat": "elders",
+   "en": "Listen to the advice of elders.",
+   "ur": "بڑوں کی نصیحت غور سے سنیں۔",
+   "art": "ear"
+  },
+  {
+   "id": "elders_visit_old_relatives_and_make_them_happy",
+   "cat": "elders",
+   "en": "Visit old relatives and make them happy.",
+   "ur": "بزرگ رشتہ داروں سے ملنے جائیں اور انہیں خوش کریں۔",
+   "art": "house"
+  },
+  {
+   "id": "elders_show_love_to_younger_children_too",
+   "cat": "elders",
+   "en": "Show love to younger children too.",
+   "ur": "چھوٹوں سے بھی پیار کریں۔",
+   "art": null
+  },
+  {
+   "id": "school_respect_your_teachers",
+   "cat": "school",
+   "en": "Respect your teachers.",
+   "ur": "اپنے اساتذہ کا احترام کریں۔",
+   "art": null
+  },
+  {
+   "id": "school_raise_your_hand_before_you_speak_in_clas",
+   "cat": "school",
+   "en": "Raise your hand before you speak in class.",
+   "ur": "کلاس میں بولنے سے پہلے ہاتھ اٹھائیں۔",
+   "art": "hand"
+  },
+  {
+   "id": "school_be_on_time_for_school",
+   "cat": "school",
+   "en": "Be on time for school.",
+   "ur": "وقت پر اسکول پہنچیں۔",
+   "art": "clock"
+  },
+  {
+   "id": "school_keep_your_books_and_bag_neat",
+   "cat": "school",
+   "en": "Keep your books and bag neat.",
+   "ur": "اپنی کتابیں اور بستہ صاف ستھرا رکھیں۔",
+   "art": "bag"
+  },
+  {
+   "id": "school_do_your_homework_yourself",
+   "cat": "school",
+   "en": "Do your homework yourself.",
+   "ur": "اپنا ہوم ورک خود کریں۔",
+   "art": "pencil"
+  },
+  {
+   "id": "school_help_a_friend_who_does_not_understand",
+   "cat": "school",
+   "en": "Help a friend who does not understand.",
+   "ur": "جو دوست بات نہ سمجھے اس کی مدد کریں۔",
+   "art": null
+  },
+  {
+   "id": "school_ask_questions_when_you_want_to_learn",
+   "cat": "school",
+   "en": "Ask questions when you want to learn.",
+   "ur": "سیکھنے کے لیے سوال پوچھیں۔",
+   "art": null
+  },
+  {
+   "id": "school_take_care_of_books_do_not_tear_pages",
+   "cat": "school",
+   "en": "Take care of books. Do not tear pages.",
+   "ur": "کتابوں کا خیال رکھیں، ان کے صفحے نہ پھاڑیں۔",
+   "art": "book"
+  },
+  {
+   "id": "school_return_what_you_borrow",
+   "cat": "school",
+   "en": "Return what you borrow.",
+   "ur": "جو چیز ادھار لیں وہ واپس کریں۔",
+   "art": "pen"
+  },
+  {
+   "id": "school_say_bismillah_before_you_start_to_study",
+   "cat": "school",
+   "en": "Say Bismillah before you start to study.",
+   "ur": "پڑھائی شروع کرنے سے پہلے بسم اللہ پڑھیں۔",
+   "art": "book"
+  },
+  {
+   "id": "school_make_dua_rabbi_zidni_ilma_my_lord_increa",
+   "cat": "school",
+   "en": "Make dua: Rabbi zidni ilma, my Lord, increase my knowledge.",
+   "ur": "دعا کریں: رب زدنی علماً، اے میرے رب میرے علم میں اضافہ فرما۔",
+   "art": null
+  },
+  {
+   "id": "school_greet_your_teacher_with_salaam",
+   "cat": "school",
+   "en": "Greet your teacher with salaam.",
+   "ur": "استاد کو سلام کریں۔",
+   "art": null
+  },
+  {
+   "id": "school_sit_properly_in_class",
+   "cat": "school",
+   "en": "Sit properly in class.",
+   "ur": "کلاس میں سلیقے سے بیٹھیں۔",
+   "art": "chair"
+  },
+  {
+   "id": "school_keep_your_classroom_clean",
+   "cat": "school",
+   "en": "Keep your classroom clean.",
+   "ur": "اپنی کلاس صاف رکھیں۔",
+   "art": "bin"
+  },
+  {
+   "id": "school_do_not_copy_from_others_in_a_test",
+   "cat": "school",
+   "en": "Do not copy from others in a test.",
+   "ur": "امتحان میں کسی کی نقل نہ کریں۔",
+   "art": "pen"
+  },
+  {
+   "id": "school_wear_your_uniform_neatly",
+   "cat": "school",
+   "en": "Wear your uniform neatly.",
+   "ur": "یونیفارم صاف ستھرا پہنیں۔",
+   "art": "shirt"
+  },
+  {
+   "id": "school_be_kind_to_a_new_child_in_class",
+   "cat": "school",
+   "en": "Be kind to a new child in class.",
+   "ur": "کلاس میں نئے بچے سے پیار سے ملیں۔",
+   "art": null
+  },
+  {
+   "id": "study_study_at_the_same_time_every_day",
+   "cat": "study",
+   "en": "Study at the same time every day.",
+   "ur": "روزانہ ایک ہی وقت پر پڑھیں۔",
+   "art": "clock"
+  },
+  {
+   "id": "study_sit_at_a_table_with_good_light_to_read",
+   "cat": "study",
+   "en": "Sit at a table with good light to read.",
+   "ur": "اچھی روشنی میں میز پر بیٹھ کر پڑھیں۔",
+   "art": "lamp"
+  },
+  {
+   "id": "study_sharpen_your_pencils_before_you_start",
+   "cat": "study",
+   "en": "Sharpen your pencils before you start.",
+   "ur": "پڑھائی سے پہلے پنسلیں تیار رکھیں۔",
+   "art": "pencil"
+  },
+  {
+   "id": "study_write_neatly_and_carefully",
+   "cat": "study",
+   "en": "Write neatly and carefully.",
+   "ur": "صاف اور دھیان سے لکھیں۔",
+   "art": "pen"
+  },
+  {
+   "id": "study_read_a_little_every_day",
+   "cat": "study",
+   "en": "Read a little every day.",
+   "ur": "روزانہ تھوڑا سا پڑھیں۔",
+   "art": "book"
+  },
+  {
+   "id": "study_keep_trying_when_something_is_hard",
+   "cat": "study",
+   "en": "Keep trying when something is hard.",
+   "ur": "کوئی چیز مشکل لگے تو کوشش جاری رکھیں۔",
+   "art": null
+  },
+  {
+   "id": "study_learn_from_your_mistakes",
+   "cat": "study",
+   "en": "Learn from your mistakes.",
+   "ur": "اپنی غلطیوں سے سیکھیں۔",
+   "art": null
+  },
+  {
+   "id": "study_pack_your_school_bag_the_night_before",
+   "cat": "study",
+   "en": "Pack your school bag the night before.",
+   "ur": "رات کو ہی اپنا بستہ تیار کر لیں۔",
+   "art": "bag"
+  },
+  {
+   "id": "study_show_your_homework_to_your_parents",
+   "cat": "study",
+   "en": "Show your homework to your parents.",
+   "ur": "اپنا ہوم ورک امی ابو کو دکھائیں۔",
+   "art": "book"
+  },
+  {
+   "id": "study_take_a_short_break_then_study_again",
+   "cat": "study",
+   "en": "Take a short break, then study again.",
+   "ur": "تھوڑا سا آرام کریں، پھر دوبارہ پڑھیں۔",
+   "art": "clock"
+  },
+  {
+   "id": "study_ask_allah_to_help_you_learn",
+   "cat": "study",
+   "en": "Ask Allah to help you learn.",
+   "ur": "سیکھنے کے لیے اللہ سے مدد مانگیں۔",
+   "art": null
+  },
+  {
+   "id": "friends_take_turns_when_you_play",
+   "cat": "friends",
+   "en": "Take turns when you play.",
+   "ur": "کھیلتے وقت باری باری کھیلیں۔",
+   "art": "ball"
+  },
+  {
+   "id": "friends_share_your_toys_with_friends",
+   "cat": "friends",
+   "en": "Share your toys with friends.",
+   "ur": "دوستوں کے ساتھ اپنے کھلونے بانٹیں۔",
+   "art": "kite"
+  },
+  {
+   "id": "friends_let_others_join_your_game",
+   "cat": "friends",
+   "en": "Let others join your game.",
+   "ur": "دوسروں کو بھی اپنے کھیل میں شامل کریں۔",
+   "art": null
+  },
+  {
+   "id": "friends_be_happy_when_your_friend_wins",
+   "cat": "friends",
+   "en": "Be happy when your friend wins.",
+   "ur": "دوست جیتے تو خوش ہوں۔",
+   "art": null
+  },
+  {
+   "id": "friends_do_not_hit_push_or_bite",
+   "cat": "friends",
+   "en": "Do not hit, push or bite.",
+   "ur": "نہ ماریں، نہ دھکا دیں، نہ کاٹیں۔",
+   "art": null
+  },
+  {
+   "id": "friends_never_make_fun_of_anyone",
+   "cat": "friends",
+   "en": "Never make fun of anyone.",
+   "ur": "کبھی کسی کا مذاق نہ اڑائیں۔",
+   "art": null
+  },
+  {
+   "id": "friends_do_not_call_people_bad_names",
+   "cat": "friends",
+   "en": "Do not call people bad names.",
+   "ur": "کسی کو برے نام سے نہ پکاریں۔",
+   "art": null
+  },
+  {
+   "id": "friends_forgive_your_friend_when_they_say_sorry",
+   "cat": "friends",
+   "en": "Forgive your friend when they say sorry.",
+   "ur": "دوست معافی مانگے تو معاف کر دیں۔",
+   "art": null
+  },
+  {
+   "id": "friends_keep_your_promises_to_friends",
+   "cat": "friends",
+   "en": "Keep your promises to friends.",
+   "ur": "دوستوں سے کیے ہوئے وعدے پورے کریں۔",
+   "art": null
+  },
+  {
+   "id": "friends_choose_good_friends_who_do_good_things",
+   "cat": "friends",
+   "en": "Choose good friends who do good things.",
+   "ur": "اچھے کام کرنے والوں کو دوست بنائیں۔",
+   "art": null
+  },
+  {
+   "id": "friends_help_a_friend_who_falls_down",
+   "cat": "friends",
+   "en": "Help a friend who falls down.",
+   "ur": "دوست گر جائے تو اسے اٹھائیں۔",
+   "art": null
+  },
+  {
+   "id": "friends_visit_a_friend_who_is_sick",
+   "cat": "friends",
+   "en": "Visit a friend who is sick.",
+   "ur": "بیمار دوست کی عیادت کریں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_it_is_okay_to_feel_sad_tell_someone_you_",
+   "cat": "feelings",
+   "en": "It is okay to feel sad. Tell someone you trust.",
+   "ur": "اداس ہونا ٹھیک ہے، کسی اپنے کو بتائیں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_when_you_are_angry_take_deep_breaths",
+   "cat": "feelings",
+   "en": "When you are angry, take deep breaths.",
+   "ur": "غصہ آئے تو گہری سانس لیں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_use_words_not_hands_to_show_how_you_feel",
+   "cat": "feelings",
+   "en": "Use words, not hands, to show how you feel.",
+   "ur": "اپنی بات ہاتھ سے نہیں، الفاظ سے بتائیں۔",
+   "art": "hand"
+  },
+  {
+   "id": "feelings_say_alhamdulillah_when_you_feel_happy",
+   "cat": "feelings",
+   "en": "Say Alhamdulillah when you feel happy.",
+   "ur": "خوش ہوں تو الحمدللہ کہیں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_when_you_are_scared_say_a_oozu_billah_an",
+   "cat": "feelings",
+   "en": "When you are scared, say A'oozu billah and make dua.",
+   "ur": "ڈر لگے تو اعوذ باللہ پڑھیں اور دعا کریں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_comfort_a_friend_who_is_crying",
+   "cat": "feelings",
+   "en": "Comfort a friend who is crying.",
+   "ur": "روتے ہوئے دوست کو تسلی دیں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_ask_others_how_they_feel",
+   "cat": "feelings",
+   "en": "Ask others how they feel.",
+   "ur": "دوسروں سے پوچھیں کہ وہ کیسا محسوس کر رہے ہیں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_be_patient_when_you_have_to_wait",
+   "cat": "feelings",
+   "en": "Be patient when you have to wait.",
+   "ur": "انتظار کرنا پڑے تو صبر کریں۔",
+   "art": "clock"
+  },
+  {
+   "id": "feelings_do_not_cry_and_shout_to_get_what_you_wan",
+   "cat": "feelings",
+   "en": "Do not cry and shout to get what you want.",
+   "ur": "اپنی بات منوانے کے لیے رونا چیخنا نہ کریں۔",
+   "art": null
+  },
+  {
+   "id": "feelings_say_sorry_and_make_up_after_a_fight",
+   "cat": "feelings",
+   "en": "Say sorry and make up after a fight.",
+   "ur": "لڑائی کے بعد معافی مانگیں اور صلح کر لیں۔",
+   "art": null
+  },
+  {
+   "id": "clean_brush_your_teeth_in_the_morning_and_at_n",
+   "cat": "clean",
+   "en": "Brush your teeth in the morning and at night.",
+   "ur": "صبح اور رات کو دانت صاف کریں۔",
+   "art": "toothbrush"
+  },
+  {
+   "id": "clean_take_a_bath_and_keep_your_body_clean",
+   "cat": "clean",
+   "en": "Take a bath and keep your body clean.",
+   "ur": "نہائیں اور جسم کو صاف رکھیں۔",
+   "art": "soap"
+  },
+  {
+   "id": "clean_comb_your_hair",
+   "cat": "clean",
+   "en": "Comb your hair.",
+   "ur": "بالوں میں کنگھی کریں۔",
+   "art": "comb"
+  },
+  {
+   "id": "clean_keep_your_nails_short_and_clean",
+   "cat": "clean",
+   "en": "Keep your nails short and clean.",
+   "ur": "ناخن چھوٹے اور صاف رکھیں۔",
+   "art": "hand"
+  },
+  {
+   "id": "clean_wear_clean_clothes",
+   "cat": "clean",
+   "en": "Wear clean clothes.",
+   "ur": "صاف کپڑے پہنیں۔",
+   "art": "shirt"
+  },
+  {
+   "id": "clean_wash_your_hands_after_using_the_toilet",
+   "cat": "clean",
+   "en": "Wash your hands after using the toilet.",
+   "ur": "بیت الخلا کے بعد ہاتھ دھوئیں۔",
+   "art": "soap"
+  },
+  {
+   "id": "clean_enter_the_toilet_with_your_left_foot_and",
+   "cat": "clean",
+   "en": "Enter the toilet with your left foot and leave with your right foot.",
+   "ur": "بیت الخلا میں بایاں پاؤں پہلے رکھیں اور دایاں پاؤں پہلے نکالیں۔",
+   "art": "foot"
+  },
+  {
+   "id": "clean_put_rubbish_in_the_bin",
+   "cat": "clean",
+   "en": "Put rubbish in the bin.",
+   "ur": "کچرا کوڑے دان میں ڈالیں۔",
+   "art": "bin"
+  },
+  {
+   "id": "clean_keep_your_room_tidy",
+   "cat": "clean",
+   "en": "Keep your room tidy.",
+   "ur": "اپنا کمرہ صاف ستھرا رکھیں۔",
+   "art": "bed"
+  },
+  {
+   "id": "clean_put_your_shoes_neatly_in_their_place",
+   "cat": "clean",
+   "en": "Put your shoes neatly in their place.",
+   "ur": "جوتے سلیقے سے ان کی جگہ پر رکھیں۔",
+   "art": "shoe"
+  },
+  {
+   "id": "clean_use_a_tissue_when_you_blow_your_nose",
+   "cat": "clean",
+   "en": "Use a tissue when you blow your nose.",
+   "ur": "ناک صاف کرنے کے لیے ٹشو استعمال کریں۔",
+   "art": "nose"
+  },
+  {
+   "id": "clean_keep_the_bathroom_clean_for_the_next_per",
+   "cat": "clean",
+   "en": "Keep the bathroom clean for the next person.",
+   "ur": "باتھ روم اگلے شخص کے لیے صاف چھوڑیں۔",
+   "art": "towel"
+  },
+  {
+   "id": "health_eat_fruits_and_vegetables_every_day",
+   "cat": "health",
+   "en": "Eat fruits and vegetables every day.",
+   "ur": "روزانہ پھل اور سبزیاں کھائیں۔",
+   "art": "carrot"
+  },
+  {
+   "id": "health_drink_plenty_of_water",
+   "cat": "health",
+   "en": "Drink plenty of water.",
+   "ur": "خوب پانی پئیں۔",
+   "art": "water"
+  },
+  {
+   "id": "health_do_not_eat_too_many_sweets",
+   "cat": "health",
+   "en": "Do not eat too many sweets.",
+   "ur": "زیادہ میٹھا نہ کھائیں۔",
+   "art": "icecream"
+  },
+  {
+   "id": "health_do_not_overeat_leave_room_in_your_tummy",
+   "cat": "health",
+   "en": "Do not overeat. Leave room in your tummy.",
+   "ur": "پیٹ بھر کر نہ کھائیں، کچھ جگہ خالی رکھیں۔",
+   "art": "plate"
+  },
+  {
+   "id": "health_run_jump_and_play_every_day",
+   "cat": "health",
+   "en": "Run, jump and play every day.",
+   "ur": "روزانہ دوڑیں، کودیں اور کھیلیں۔",
+   "art": "ball"
+  },
+  {
+   "id": "health_sleep_well_so_your_body_can_grow",
+   "cat": "health",
+   "en": "Sleep well so your body can grow.",
+   "ur": "اچھی نیند لیں تاکہ جسم بڑھ سکے۔",
+   "art": "bed"
+  },
+  {
+   "id": "health_sit_and_stand_up_straight",
+   "cat": "health",
+   "en": "Sit and stand up straight.",
+   "ur": "سیدھے بیٹھیں اور سیدھے کھڑے ہوں۔",
+   "art": "chair"
+  },
+  {
+   "id": "health_tell_your_parents_when_you_feel_unwell",
+   "cat": "health",
+   "en": "Tell your parents when you feel unwell.",
+   "ur": "طبیعت خراب ہو تو امی ابو کو بتائیں۔",
+   "art": null
+  },
+  {
+   "id": "health_take_medicine_only_from_a_grown_up",
+   "cat": "health",
+   "en": "Take medicine only from a grown up.",
+   "ur": "دوا صرف بڑوں کے ہاتھ سے لیں۔",
+   "art": null
+  },
+  {
+   "id": "health_go_out_in_the_fresh_air_and_sunshine",
+   "cat": "health",
+   "en": "Go out in the fresh air and sunshine.",
+   "ur": "تازہ ہوا اور دھوپ میں باہر جائیں۔",
+   "art": "sun"
+  },
+  {
+   "id": "masjid_make_wudu_before_you_pray",
+   "cat": "masjid",
+   "en": "Make wudu before you pray.",
+   "ur": "نماز سے پہلے وضو کریں۔",
+   "art": "water"
+  },
+  {
+   "id": "masjid_enter_the_masjid_with_your_right_foot",
+   "cat": "masjid",
+   "en": "Enter the masjid with your right foot.",
+   "ur": "مسجد میں دایاں پاؤں پہلے رکھیں۔",
+   "art": "mosque"
+  },
+  {
+   "id": "masjid_walk_calmly_to_the_masjid_do_not_run",
+   "cat": "masjid",
+   "en": "Walk calmly to the masjid. Do not run.",
+   "ur": "مسجد کی طرف آرام سے چلیں، دوڑیں نہیں۔",
+   "art": "mosque"
+  },
+  {
+   "id": "masjid_be_quiet_in_the_masjid",
+   "cat": "masjid",
+   "en": "Be quiet in the masjid.",
+   "ur": "مسجد میں خاموش رہیں۔",
+   "art": "mosque"
+  },
+  {
+   "id": "masjid_do_not_walk_in_front_of_someone_who_is_p",
+   "cat": "masjid",
+   "en": "Do not walk in front of someone who is praying.",
+   "ur": "نماز پڑھنے والے کے آگے سے نہ گزریں۔",
+   "art": null
+  },
+  {
+   "id": "masjid_stand_in_a_straight_line_for_prayer",
+   "cat": "masjid",
+   "en": "Stand in a straight line for prayer.",
+   "ur": "نماز کے لیے سیدھی صف میں کھڑے ہوں۔",
+   "art": null
+  },
+  {
+   "id": "masjid_listen_quietly_to_the_adhan",
+   "cat": "masjid",
+   "en": "Listen quietly to the adhan.",
+   "ur": "اذان خاموشی سے سنیں۔",
+   "art": "ear"
+  },
+  {
+   "id": "masjid_pray_on_time",
+   "cat": "masjid",
+   "en": "Pray on time.",
+   "ur": "وقت پر نماز پڑھیں۔",
+   "art": "clock"
+  },
+  {
+   "id": "masjid_keep_the_masjid_clean",
+   "cat": "masjid",
+   "en": "Keep the masjid clean.",
+   "ur": "مسجد کو صاف رکھیں۔",
+   "art": "mosque"
+  },
+  {
+   "id": "masjid_wear_clean_clothes_for_prayer",
+   "cat": "masjid",
+   "en": "Wear clean clothes for prayer.",
+   "ur": "نماز کے لیے صاف کپڑے پہنیں۔",
+   "art": "shirt"
+  },
+  {
+   "id": "masjid_recite_the_quran_gently_and_beautifully",
+   "cat": "masjid",
+   "en": "Recite the Quran gently and beautifully.",
+   "ur": "قرآن آہستہ اور خوبصورت آواز میں پڑھیں۔",
+   "art": "book"
+  },
+  {
+   "id": "masjid_keep_the_quran_in_a_high_and_clean_place",
+   "cat": "masjid",
+   "en": "Keep the Quran in a high and clean place.",
+   "ur": "قرآن کو اونچی اور صاف جگہ پر رکھیں۔",
+   "art": "book"
+  },
+  {
+   "id": "guests_welcome_guests_with_a_smile",
+   "cat": "guests",
+   "en": "Welcome guests with a smile.",
+   "ur": "مہمانوں کا مسکرا کر استقبال کریں۔",
+   "art": "door"
+  },
+  {
+   "id": "guests_offer_water_and_food_to_guests",
+   "cat": "guests",
+   "en": "Offer water and food to guests.",
+   "ur": "مہمانوں کو پانی اور کھانا پیش کریں۔",
+   "art": "cup"
+  },
+  {
+   "id": "guests_let_guests_sit_first",
+   "cat": "guests",
+   "en": "Let guests sit first.",
+   "ur": "مہمانوں کو پہلے بٹھائیں۔",
+   "art": "chair"
+  },
+  {
+   "id": "guests_walk_your_guests_to_the_door_when_they_l",
+   "cat": "guests",
+   "en": "Walk your guests to the door when they leave.",
+   "ur": "مہمان جائیں تو انہیں دروازے تک چھوڑنے جائیں۔",
+   "art": "door"
+  },
+  {
+   "id": "guests_be_a_good_guest_say_thank_you_to_your_ho",
+   "cat": "guests",
+   "en": "Be a good guest. Say thank you to your host.",
+   "ur": "اچھے مہمان بنیں اور میزبان کا شکریہ ادا کریں۔",
+   "art": null
+  },
+  {
+   "id": "guests_ask_before_you_touch_things_in_someone_s",
+   "cat": "guests",
+   "en": "Ask before you touch things in someone's house.",
+   "ur": "کسی کے گھر میں چیزوں کو ہاتھ لگانے سے پہلے پوچھیں۔",
+   "art": "house"
+  },
+  {
+   "id": "guests_knock_three_times_if_no_one_answers_go_b",
+   "cat": "guests",
+   "en": "Knock three times. If no one answers, go back.",
+   "ur": "تین بار دستک دیں، جواب نہ ملے تو واپس آ جائیں۔",
+   "art": "door"
+  },
+  {
+   "id": "guests_be_kind_to_your_neighbours",
+   "cat": "guests",
+   "en": "Be kind to your neighbours.",
+   "ur": "اپنے پڑوسیوں سے اچھا سلوک کریں۔",
+   "art": "house"
+  },
+  {
+   "id": "guests_share_food_with_your_neighbours",
+   "cat": "guests",
+   "en": "Share food with your neighbours.",
+   "ur": "پڑوسیوں کے ساتھ کھانا بانٹیں۔",
+   "art": "plate"
+  },
+  {
+   "id": "guests_do_not_make_loud_noise_that_troubles_nei",
+   "cat": "guests",
+   "en": "Do not make loud noise that troubles neighbours.",
+   "ur": "اتنا شور نہ کریں کہ پڑوسیوں کو تکلیف ہو۔",
+   "art": "drum"
+  },
+  {
+   "id": "guests_help_a_neighbour_who_needs_help",
+   "cat": "guests",
+   "en": "Help a neighbour who needs help.",
+   "ur": "ضرورت مند پڑوسی کی مدد کریں۔",
+   "art": null
+  },
+  {
+   "id": "nature_be_gentle_with_animals",
+   "cat": "nature",
+   "en": "Be gentle with animals.",
+   "ur": "جانوروں کے ساتھ نرمی کریں۔",
+   "art": "cat"
+  },
+  {
+   "id": "nature_give_water_to_thirsty_animals",
+   "cat": "nature",
+   "en": "Give water to thirsty animals.",
+   "ur": "پیاسے جانوروں کو پانی پلائیں۔",
+   "art": "dog"
+  },
+  {
+   "id": "nature_feed_birds_and_do_not_scare_them",
+   "cat": "nature",
+   "en": "Feed birds and do not scare them.",
+   "ur": "پرندوں کو دانہ ڈالیں اور انہیں نہ ڈرائیں۔",
+   "art": "bird"
+  },
+  {
+   "id": "nature_never_hurt_insects_for_fun",
+   "cat": "nature",
+   "en": "Never hurt insects for fun.",
+   "ur": "کھیل میں کیڑوں کو تکلیف نہ دیں۔",
+   "art": "ant"
+  },
+  {
+   "id": "nature_do_not_break_plants_and_flowers",
+   "cat": "nature",
+   "en": "Do not break plants and flowers.",
+   "ur": "پودے اور پھول نہ توڑیں۔",
+   "art": "flower"
+  },
+  {
+   "id": "nature_plant_a_tree_it_is_a_sadqah_jaariyah",
+   "cat": "nature",
+   "en": "Plant a tree. It is a Sadqah Jaariyah.",
+   "ur": "درخت لگائیں، یہ صدقہ جاریہ ہے۔",
+   "art": "tree"
+  },
+  {
+   "id": "nature_water_the_plants",
+   "cat": "nature",
+   "en": "Water the plants.",
+   "ur": "پودوں کو پانی دیں۔",
+   "art": "leaf"
+  },
+  {
+   "id": "nature_do_not_waste_water_even_when_you_make_wu",
+   "cat": "nature",
+   "en": "Do not waste water, even when you make wudu.",
+   "ur": "پانی ضائع نہ کریں، وضو کرتے وقت بھی نہیں۔",
+   "art": "water"
+  },
+  {
+   "id": "nature_turn_off_the_tap_after_use",
+   "cat": "nature",
+   "en": "Turn off the tap after use.",
+   "ur": "استعمال کے بعد نل بند کریں۔",
+   "art": "water"
+  },
+  {
+   "id": "nature_switch_off_lights_and_fans_you_are_not_u",
+   "cat": "nature",
+   "en": "Switch off lights and fans you are not using.",
+   "ur": "جو بتی اور پنکھا استعمال نہ ہو رہا ہو اسے بند کریں۔",
+   "art": "lamp"
+  },
+  {
+   "id": "nature_do_not_throw_litter_in_parks_or_rivers",
+   "cat": "nature",
+   "en": "Do not throw litter in parks or rivers.",
+   "ur": "پارک اور دریا میں کچرا نہ پھینکیں۔",
+   "art": "river"
+  },
+  {
+   "id": "nature_look_at_the_sky_and_the_trees_and_say_su",
+   "cat": "nature",
+   "en": "Look at the sky and the trees, and say SubhanAllah.",
+   "ur": "آسمان اور درختوں کو دیکھیں اور سبحان اللہ کہیں۔",
+   "art": "rainbow"
+  },
+  {
+   "id": "outside_hold_a_grown_up_s_hand_when_you_cross_th",
+   "cat": "outside",
+   "en": "Hold a grown up's hand when you cross the road.",
+   "ur": "سڑک پار کرتے وقت کسی بڑے کا ہاتھ پکڑیں۔",
+   "art": "traffic_light"
+  },
+  {
+   "id": "outside_stop_at_the_red_light_go_at_the_green_li",
+   "cat": "outside",
+   "en": "Stop at the red light, go at the green light.",
+   "ur": "لال بتی پر رکیں، ہری بتی پر چلیں۔",
+   "art": "traffic_light"
+  },
+  {
+   "id": "outside_wear_your_seat_belt_in_the_car",
+   "cat": "outside",
+   "en": "Wear your seat belt in the car.",
+   "ur": "گاڑی میں سیٹ بیلٹ باندھیں۔",
+   "art": "car"
+  },
+  {
+   "id": "outside_stay_close_to_your_family_in_busy_places",
+   "cat": "outside",
+   "en": "Stay close to your family in busy places.",
+   "ur": "رش والی جگہوں پر گھر والوں کے پاس رہیں۔",
+   "art": null
+  },
+  {
+   "id": "outside_never_go_anywhere_with_a_stranger",
+   "cat": "outside",
+   "en": "Never go anywhere with a stranger.",
+   "ur": "کسی اجنبی کے ساتھ کہیں نہ جائیں۔",
+   "art": null
+  },
+  {
+   "id": "outside_wait_for_your_turn_in_a_queue",
+   "cat": "outside",
+   "en": "Wait for your turn in a queue.",
+   "ur": "قطار میں اپنی باری کا انتظار کریں۔",
+   "art": null
+  },
+  {
+   "id": "outside_give_your_seat_to_an_elder_on_the_bus",
+   "cat": "outside",
+   "en": "Give your seat to an elder on the bus.",
+   "ur": "بس میں کسی بڑے کو اپنی سیٹ دیں۔",
+   "art": "bus"
+  },
+  {
+   "id": "outside_say_the_travel_dua_when_you_start_a_jour",
+   "cat": "outside",
+   "en": "Say the travel dua when you start a journey.",
+   "ur": "سفر شروع کرتے وقت سفر کی دعا پڑھیں۔",
+   "art": "plane"
+  },
+  {
+   "id": "outside_move_a_stone_or_thorn_out_of_the_path",
+   "cat": "outside",
+   "en": "Move a stone or thorn out of the path.",
+   "ur": "راستے سے پتھر یا کانٹا ہٹا دیں۔",
+   "art": null
+  },
+  {
+   "id": "outside_do_not_write_or_draw_on_walls",
+   "cat": "outside",
+   "en": "Do not write or draw on walls.",
+   "ur": "دیواروں پر نہ لکھیں اور نہ تصویریں بنائیں۔",
+   "art": "pencil"
+  },
+  {
+   "id": "outside_walk_on_the_footpath_not_on_the_road",
+   "cat": "outside",
+   "en": "Walk on the footpath, not on the road.",
+   "ur": "سڑک کے بجائے فٹ پاتھ پر چلیں۔",
+   "art": null
+  },
+  {
+   "id": "outside_be_gentle_with_the_things_in_the_park_so",
+   "cat": "outside",
+   "en": "Be gentle with the things in the park so others can enjoy them too.",
+   "ur": "پارک کی چیزوں کا خیال رکھیں تاکہ دوسرے بھی ان سے خوش ہوں۔",
+   "art": "tree"
+  },
+  {
+   "id": "safety_learn_your_full_name_and_your_parents_ph",
+   "cat": "safety",
+   "en": "Learn your full name and your parents' phone number.",
+   "ur": "اپنا پورا نام اور امی ابو کا فون نمبر یاد رکھیں۔",
+   "art": null
+  },
+  {
+   "id": "safety_do_not_open_the_door_to_strangers",
+   "cat": "safety",
+   "en": "Do not open the door to strangers.",
+   "ur": "اجنبیوں کے لیے دروازہ نہ کھولیں۔",
+   "art": "door"
+  },
+  {
+   "id": "safety_do_not_take_sweets_or_gifts_from_strange",
+   "cat": "safety",
+   "en": "Do not take sweets or gifts from strangers.",
+   "ur": "اجنبیوں سے ٹافی یا تحفہ نہ لیں۔",
+   "art": "gift"
+  },
+  {
+   "id": "safety_keep_away_from_fire_and_the_stove",
+   "cat": "safety",
+   "en": "Keep away from fire and the stove.",
+   "ur": "آگ اور چولہے سے دور رہیں۔",
+   "art": "fire"
+  },
+  {
+   "id": "safety_do_not_touch_sockets_and_wires",
+   "cat": "safety",
+   "en": "Do not touch sockets and wires.",
+   "ur": "بجلی کے ساکٹ اور تاروں کو ہاتھ نہ لگائیں۔",
+   "art": null
+  },
+  {
+   "id": "safety_do_not_play_with_knives_or_sharp_things",
+   "cat": "safety",
+   "en": "Do not play with knives or sharp things.",
+   "ur": "چھری یا نوکیلی چیزوں سے نہ کھیلیں۔",
+   "art": null
+  },
+  {
+   "id": "safety_never_go_near_water_without_a_grown_up",
+   "cat": "safety",
+   "en": "Never go near water without a grown up.",
+   "ur": "کسی بڑے کے بغیر پانی کے پاس نہ جائیں۔",
+   "art": "river"
+  },
+  {
+   "id": "safety_if_you_get_lost_stay_where_you_are_and_a",
+   "cat": "safety",
+   "en": "If you get lost, stay where you are and ask a police officer or a shopkeeper for help.",
+   "ur": "کھو جائیں تو وہیں رکیں اور پولیس والے یا دکاندار سے مدد مانگیں۔",
+   "art": null
+  },
+  {
+   "id": "safety_tell_your_parents_if_anyone_makes_you_fe",
+   "cat": "safety",
+   "en": "Tell your parents if anyone makes you feel unsafe.",
+   "ur": "کوئی آپ کو ڈرائے یا پریشان کرے تو امی ابو کو بتائیں۔",
+   "art": null
+  },
+  {
+   "id": "safety_do_not_climb_on_high_places",
+   "cat": "safety",
+   "en": "Do not climb on high places.",
+   "ur": "اونچی جگہوں پر نہ چڑھیں۔",
+   "art": null
+  },
+  {
+   "id": "screens_ask_before_you_use_a_phone_or_tablet",
+   "cat": "screens",
+   "en": "Ask before you use a phone or tablet.",
+   "ur": "فون یا ٹیبلٹ استعمال کرنے سے پہلے اجازت لیں۔",
+   "art": null
+  },
+  {
+   "id": "screens_stop_when_your_screen_time_is_over",
+   "cat": "screens",
+   "en": "Stop when your screen time is over.",
+   "ur": "اسکرین کا وقت ختم ہو تو رک جائیں۔",
+   "art": "clock"
+  },
+  {
+   "id": "screens_do_not_watch_screens_while_eating",
+   "cat": "screens",
+   "en": "Do not watch screens while eating.",
+   "ur": "کھانا کھاتے وقت اسکرین نہ دیکھیں۔",
+   "art": "plate"
+  },
+  {
+   "id": "screens_sit_far_from_the_screen_to_keep_your_eye",
+   "cat": "screens",
+   "en": "Sit far from the screen to keep your eyes healthy.",
+   "ur": "آنکھوں کی حفاظت کے لیے اسکرین سے دور بیٹھیں۔",
+   "art": "eye"
+  },
+  {
+   "id": "screens_never_talk_to_strangers_online",
+   "cat": "screens",
+   "en": "Never talk to strangers online.",
+   "ur": "انٹرنیٹ پر اجنبیوں سے بات نہ کریں۔",
+   "art": null
+  },
+  {
+   "id": "screens_tell_your_parents_if_you_see_something_b",
+   "cat": "screens",
+   "en": "Tell your parents if you see something bad online.",
+   "ur": "انٹرنیٹ پر کچھ برا دیکھیں تو امی ابو کو بتائیں۔",
+   "art": null
+  },
+  {
+   "id": "screens_play_outside_more_than_you_play_on_scree",
+   "cat": "screens",
+   "en": "Play outside more than you play on screens.",
+   "ur": "اسکرین سے زیادہ باہر کھیلیں۔",
+   "art": "ball"
+  },
+  {
+   "id": "screens_put_the_phone_away_when_someone_talks_to",
+   "cat": "screens",
+   "en": "Put the phone away when someone talks to you.",
+   "ur": "جب کوئی بات کرے تو فون رکھ دیں۔",
+   "art": "ear"
+  },
+  {
+   "id": "things_take_care_of_your_toys",
+   "cat": "things",
+   "en": "Take care of your toys.",
+   "ur": "اپنے کھلونوں کا خیال رکھیں۔",
+   "art": "yoyo"
+  },
+  {
+   "id": "things_take_care_of_things_that_belong_to_other",
+   "cat": "things",
+   "en": "Take care of things that belong to others.",
+   "ur": "دوسروں کی چیزوں کا بھی خیال رکھیں۔",
+   "art": null
+  },
+  {
+   "id": "things_do_not_break_or_throw_things",
+   "cat": "things",
+   "en": "Do not break or throw things.",
+   "ur": "چیزیں نہ توڑیں اور نہ پھینکیں۔",
+   "art": "vase"
+  },
+  {
+   "id": "things_do_not_waste_paper_use_both_sides",
+   "cat": "things",
+   "en": "Do not waste paper. Use both sides.",
+   "ur": "کاغذ ضائع نہ کریں، دونوں طرف استعمال کریں۔",
+   "art": "book"
+  },
+  {
+   "id": "things_put_the_lids_back_on_pens_and_glue",
+   "cat": "things",
+   "en": "Put the lids back on pens and glue.",
+   "ur": "قلم اور گوند کے ڈھکن واپس لگائیں۔",
+   "art": "pen"
+  },
+  {
+   "id": "things_fix_or_tell_someone_when_something_break",
+   "cat": "things",
+   "en": "Fix or tell someone when something breaks.",
+   "ur": "کوئی چیز ٹوٹ جائے تو ٹھیک کریں یا کسی کو بتائیں۔",
+   "art": null
+  },
+  {
+   "id": "things_be_thankful_for_what_you_have",
+   "cat": "things",
+   "en": "Be thankful for what you have.",
+   "ur": "جو کچھ آپ کے پاس ہے اس پر شکر کریں۔",
+   "art": "gift"
+  },
+  {
+   "id": "things_do_not_ask_for_everything_you_see_in_the",
+   "cat": "things",
+   "en": "Do not ask for everything you see in the shop.",
+   "ur": "دکان میں ہر چیز کی ضد نہ کریں۔",
+   "art": null
+  },
+  {
+   "id": "time_wake_up_for_fajr",
+   "cat": "time",
+   "en": "Wake up for Fajr.",
+   "ur": "فجر کے لیے اٹھیں۔",
+   "art": "sun"
+  },
+  {
+   "id": "time_be_on_time_for_everything",
+   "cat": "time",
+   "en": "Be on time for everything.",
+   "ur": "ہر کام وقت پر کریں۔",
+   "art": "clock"
+  },
+  {
+   "id": "time_finish_your_work_before_you_play",
+   "cat": "time",
+   "en": "Finish your work before you play.",
+   "ur": "کھیلنے سے پہلے اپنا کام ختم کریں۔",
+   "art": "pencil"
+  },
+  {
+   "id": "time_do_not_put_off_today_s_work_until_tomorr",
+   "cat": "time",
+   "en": "Do not put off today's work until tomorrow.",
+   "ur": "آج کا کام کل پر نہ چھوڑیں۔",
+   "art": null
+  },
+  {
+   "id": "time_plan_your_day_with_your_parents",
+   "cat": "time",
+   "en": "Plan your day with your parents.",
+   "ur": "امی ابو کے ساتھ اپنے دن کا منصوبہ بنائیں۔",
+   "art": null
+  },
+  {
+   "id": "time_spend_some_time_each_day_reading_the_qur",
+   "cat": "time",
+   "en": "Spend some time each day reading the Quran.",
+   "ur": "روزانہ کچھ وقت قرآن پڑھیں۔",
+   "art": "book"
+  },
+  {
+   "id": "time_spend_time_with_your_family",
+   "cat": "time",
+   "en": "Spend time with your family.",
+   "ur": "اپنے گھر والوں کے ساتھ وقت گزاریں۔",
+   "art": "house"
+  },
+  {
+   "id": "time_do_not_waste_time_doing_nothing_useful",
+   "cat": "time",
+   "en": "Do not waste time doing nothing useful.",
+   "ur": "فضول کاموں میں وقت ضائع نہ کریں۔",
+   "art": "watch"
+  },
+  {
+   "id": "sleep_make_wudu_before_you_sleep",
+   "cat": "sleep",
+   "en": "Make wudu before you sleep.",
+   "ur": "سونے سے پہلے وضو کریں۔",
+   "art": "water"
+  },
+  {
+   "id": "sleep_say_the_dua_before_you_sleep",
+   "cat": "sleep",
+   "en": "Say the dua before you sleep.",
+   "ur": "سونے سے پہلے سونے کی دعا پڑھیں۔",
+   "art": "moon"
+  },
+  {
+   "id": "sleep_sleep_on_your_right_side",
+   "cat": "sleep",
+   "en": "Sleep on your right side.",
+   "ur": "دائیں کروٹ پر سوئیں۔",
+   "art": "bed"
+  },
+  {
+   "id": "sleep_go_to_bed_early_and_wake_up_early",
+   "cat": "sleep",
+   "en": "Go to bed early and wake up early.",
+   "ur": "جلدی سوئیں اور جلدی اٹھیں۔",
+   "art": "clock"
+  },
+  {
+   "id": "sleep_brush_your_teeth_before_bed",
+   "cat": "sleep",
+   "en": "Brush your teeth before bed.",
+   "ur": "سونے سے پہلے دانت صاف کریں۔",
+   "art": "toothbrush"
+  },
+  {
+   "id": "sleep_say_the_dua_when_you_wake_up",
+   "cat": "sleep",
+   "en": "Say the dua when you wake up.",
+   "ur": "جاگنے پر جاگنے کی دعا پڑھیں۔",
+   "art": "sun"
+  },
+  {
+   "id": "sleep_say_good_morning_and_salaam_to_your_fami",
+   "cat": "sleep",
+   "en": "Say good morning and salaam to your family.",
+   "ur": "صبح گھر والوں کو سلام کریں۔",
+   "art": "sun"
+  },
+  {
+   "id": "sleep_make_your_bed_in_the_morning",
+   "cat": "sleep",
+   "en": "Make your bed in the morning.",
+   "ur": "صبح اپنا بستر ٹھیک کریں۔",
+   "art": "bed"
+  },
+  {
+   "id": "sleep_put_away_screens_before_bedtime",
+   "cat": "sleep",
+   "en": "Put away screens before bedtime.",
+   "ur": "سونے سے پہلے فون اور ٹی وی بند کر دیں۔",
+   "art": "moon"
+  },
+  {
+   "id": "sleep_be_quiet_when_others_are_sleeping",
+   "cat": "sleep",
+   "en": "Be quiet when others are sleeping.",
+   "ur": "جب کوئی سو رہا ہو تو خاموش رہیں۔",
+   "art": "quilt"
+  },
+  {
+   "id": "heart_always_tell_the_truth",
+   "cat": "heart",
+   "en": "Always tell the truth.",
+   "ur": "ہمیشہ سچ بولیں۔",
+   "art": null
+  },
+  {
+   "id": "heart_keep_your_promises",
+   "cat": "heart",
+   "en": "Keep your promises.",
+   "ur": "اپنے وعدے پورے کریں۔",
+   "art": null
+  },
+  {
+   "id": "heart_be_patient_when_things_are_hard",
+   "cat": "heart",
+   "en": "Be patient when things are hard.",
+   "ur": "مشکل وقت میں صبر کریں۔",
+   "art": null
+  },
+  {
+   "id": "heart_control_your_anger_stay_calm",
+   "cat": "heart",
+   "en": "Control your anger. Stay calm.",
+   "ur": "غصے پر قابو رکھیں اور پرسکون رہیں۔",
+   "art": null
+  },
+  {
+   "id": "heart_when_you_feel_angry_sit_down_and_stay_qu",
+   "cat": "heart",
+   "en": "When you feel angry, sit down and stay quiet.",
+   "ur": "غصہ آئے تو بیٹھ جائیں اور خاموش ہو جائیں۔",
+   "art": "chair"
+  },
+  {
+   "id": "heart_be_thankful_to_allah_for_everything",
+   "cat": "heart",
+   "en": "Be thankful to Allah for everything.",
+   "ur": "ہر چیز کے لیے اللہ کا شکر ادا کریں۔",
+   "art": "sun"
+  },
+  {
+   "id": "heart_do_not_show_off",
+   "cat": "heart",
+   "en": "Do not show off.",
+   "ur": "دکھاوا نہ کریں۔",
+   "art": null
+  },
+  {
+   "id": "heart_do_not_be_jealous_be_happy_for_others",
+   "cat": "heart",
+   "en": "Do not be jealous. Be happy for others.",
+   "ur": "حسد نہ کریں، دوسروں کی خوشی میں خوش ہوں۔",
+   "art": null
+  },
+  {
+   "id": "heart_do_not_talk_about_people_behind_their_ba",
+   "cat": "heart",
+   "en": "Do not talk about people behind their backs.",
+   "ur": "کسی کی پیٹھ پیچھے برائی نہ کریں۔",
+   "art": null
+  },
+  {
+   "id": "heart_never_take_what_belongs_to_someone_else",
+   "cat": "heart",
+   "en": "Never take what belongs to someone else.",
+   "ur": "کسی دوسرے کی چیز کبھی نہ لیں۔",
+   "art": null
+  },
+  {
+   "id": "heart_be_brave_and_do_the_right_thing",
+   "cat": "heart",
+   "en": "Be brave and do the right thing.",
+   "ur": "بہادر بنیں اور صحیح کام کریں۔",
+   "art": null
+  },
+  {
+   "id": "heart_smile_a_smile_is_a_good_deed",
+   "cat": "heart",
+   "en": "Smile. A smile is a good deed.",
+   "ur": "مسکرائیں، مسکرانا بھی نیکی ہے۔",
+   "art": null
+  },
+  {
+   "id": "heart_be_humble_do_not_boast",
+   "cat": "heart",
+   "en": "Be humble. Do not boast.",
+   "ur": "عاجزی اختیار کریں، شیخی نہ ماریں۔",
+   "art": null
+  },
+  {
+   "id": "heart_remember_allah_often",
+   "cat": "heart",
+   "en": "Remember Allah often.",
+   "ur": "اللہ کو کثرت سے یاد کریں۔",
+   "art": null
+  },
+  {
+   "id": "share_give_some_of_your_pocket_money_in_charit",
+   "cat": "share",
+   "en": "Give some of your pocket money in charity.",
+   "ur": "اپنے جیب خرچ میں سے کچھ صدقہ کریں۔",
+   "art": "box"
+  },
+  {
+   "id": "share_help_people_who_are_poor",
+   "cat": "share",
+   "en": "Help people who are poor.",
+   "ur": "غریبوں کی مدد کریں۔",
+   "art": null
+  },
+  {
+   "id": "share_give_good_things_not_broken_things_as_gi",
+   "cat": "share",
+   "en": "Give good things, not broken things, as gifts.",
+   "ur": "تحفے میں اچھی چیز دیں، ٹوٹی پھوٹی نہیں۔",
+   "art": "gift"
+  },
+  {
+   "id": "share_give_gifts_gifts_bring_love",
+   "cat": "share",
+   "en": "Give gifts. Gifts bring love.",
+   "ur": "تحفے دیں، تحفے سے محبت بڑھتی ہے۔",
+   "art": "gift"
+  },
+  {
+   "id": "share_share_your_food_with_a_friend",
+   "cat": "share",
+   "en": "Share your food with a friend.",
+   "ur": "دوست کے ساتھ اپنا کھانا بانٹیں۔",
+   "art": "banana"
+  },
+  {
+   "id": "share_give_clothes_and_toys_you_do_not_use_to_",
+   "cat": "share",
+   "en": "Give clothes and toys you do not use to children who need them.",
+   "ur": "جو کپڑے اور کھلونے استعمال نہ ہوں وہ ضرورت مند بچوں کو دے دیں۔",
+   "art": "shirt"
+  },
+  {
+   "id": "share_be_kind_to_orphans",
+   "cat": "share",
+   "en": "Be kind to orphans.",
+   "ur": "یتیموں کے ساتھ پیار سے پیش آئیں۔",
+   "art": null
+  },
+  {
+   "id": "share_help_an_old_person_carry_their_things",
+   "cat": "share",
+   "en": "Help an old person carry their things.",
+   "ur": "کسی بزرگ کا سامان اٹھانے میں مدد کریں۔",
+   "art": "bag"
+  },
+  {
+   "id": "share_teach_others_what_you_have_learned",
+   "cat": "share",
+   "en": "Teach others what you have learned.",
+   "ur": "جو سیکھا ہے وہ دوسروں کو بھی سکھائیں۔",
+   "art": "book"
+  },
+  {
+   "id": "share_help_without_waiting_for_a_reward",
+   "cat": "share",
+   "en": "Help without waiting for a reward.",
+   "ur": "بدلے کی امید کے بغیر مدد کریں۔",
+   "art": null
+  },
+  {
+   "id": "share_make_dua_for_others_not_only_for_yoursel",
+   "cat": "share",
+   "en": "Make dua for others, not only for yourself.",
+   "ur": "صرف اپنے لیے نہیں، دوسروں کے لیے بھی دعا کریں۔",
+   "art": null
+  }
+ ],
+ "manner_cats": [
+  {
+   "id": "greet",
+   "en": "Greeting and Talking",
+   "ur": "سلام اور بات چیت",
+   "art": "mouth",
+   "color": "#FFE7A8"
+  },
+  {
+   "id": "eat",
+   "en": "Eating and Drinking",
+   "ur": "کھانا اور پینا",
+   "art": "plate",
+   "color": "#FFD9C7"
+  },
+  {
+   "id": "family",
+   "en": "Parents and Family",
+   "ur": "والدین اور گھر والے",
+   "art": "house",
+   "color": "#BFE8C8"
+  },
+  {
+   "id": "home",
+   "en": "Home and Chores",
+   "ur": "گھر اور کام کاج",
+   "art": "lamp",
+   "color": "#C9F0E8"
+  },
+  {
+   "id": "elders",
+   "en": "Respecting Elders",
+   "ur": "بڑوں کا ادب",
+   "art": "glasses",
+   "color": "#FFD9C7"
+  },
+  {
+   "id": "school",
+   "en": "School and Learning",
+   "ur": "اسکول اور پڑھائی",
+   "art": "book",
+   "color": "#CFE3FF"
+  },
+  {
+   "id": "study",
+   "en": "Studying Well",
+   "ur": "اچھی پڑھائی",
+   "art": "pencil",
+   "color": "#CFE3FF"
+  },
+  {
+   "id": "friends",
+   "en": "Friends and Play",
+   "ur": "دوست اور کھیل",
+   "art": "ball",
+   "color": "#E3D7FF"
+  },
+  {
+   "id": "feelings",
+   "en": "Feelings",
+   "ur": "جذبات",
+   "art": "balloon",
+   "color": "#FFD9C7"
+  },
+  {
+   "id": "clean",
+   "en": "Staying Clean",
+   "ur": "صفائی",
+   "art": "soap",
+   "color": "#C9F0E8"
+  },
+  {
+   "id": "health",
+   "en": "Healthy Body",
+   "ur": "صحت مند جسم",
+   "art": "apple",
+   "color": "#BFE8C8"
+  },
+  {
+   "id": "masjid",
+   "en": "Masjid and Prayer",
+   "ur": "مسجد اور نماز",
+   "art": "mosque",
+   "color": "#BFE8C8"
+  },
+  {
+   "id": "guests",
+   "en": "Guests and Neighbours",
+   "ur": "مہمان اور پڑوسی",
+   "art": "door",
+   "color": "#FFE7A8"
+  },
+  {
+   "id": "nature",
+   "en": "Animals and Nature",
+   "ur": "جانور اور قدرت",
+   "art": "tree",
+   "color": "#C9F0E8"
+  },
+  {
+   "id": "outside",
+   "en": "Outside and Travel",
+   "ur": "باہر اور سفر",
+   "art": "bus",
+   "color": "#CFE3FF"
+  },
+  {
+   "id": "safety",
+   "en": "Staying Safe",
+   "ur": "حفاظت",
+   "art": "umbrella",
+   "color": "#FFE7A8"
+  },
+  {
+   "id": "screens",
+   "en": "Phones and Screens",
+   "ur": "فون اور اسکرین",
+   "art": "watch",
+   "color": "#E3D7FF"
+  },
+  {
+   "id": "things",
+   "en": "Taking Care of Things",
+   "ur": "چیزوں کا خیال",
+   "art": "box",
+   "color": "#C9F0E8"
+  },
+  {
+   "id": "time",
+   "en": "Using Time Well",
+   "ur": "وقت کی قدر",
+   "art": "clock",
+   "color": "#CFE3FF"
+  },
+  {
+   "id": "sleep",
+   "en": "Sleeping and Waking",
+   "ur": "سونا اور جاگنا",
+   "art": "bed",
+   "color": "#E3D7FF"
+  },
+  {
+   "id": "heart",
+   "en": "A Good Heart",
+   "ur": "اچھا دل",
+   "art": "star",
+   "color": "#FFD9C7"
+  },
+  {
+   "id": "share",
+   "en": "Sharing and Giving",
+   "ur": "بانٹنا اور دینا",
+   "art": "gift",
+   "color": "#FFE7A8"
+  }
+ ]
 }
