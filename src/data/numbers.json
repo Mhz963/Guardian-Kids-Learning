@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "en": "one",
+  "ur": "ایک",
+  "roman": "aik"
+ },
+ {
+  "n": 2,
+  "en": "two",
+  "ur": "دو",
+  "roman": "do"
+ },
+ {
+  "n": 3,
+  "en": "three",
+  "ur": "تین",
+  "roman": "teen"
+ },
+ {
+  "n": 4,
+  "en": "four",
+  "ur": "چار",
+  "roman": "chaar"
+ },
+ {
+  "n": 5,
+  "en": "five",
+  "ur": "پانچ",
+  "roman": "paanch"
+ },
+ {
+  "n": 6,
+  "en": "six",
+  "ur": "چھ",
+  "roman": "chhe"
+ },
+ {
+  "n": 7,
+  "en": "seven",
+  "ur": "سات",
+  "roman": "saat"
+ },
+ {
+  "n": 8,
+  "en": "eight",
+  "ur": "آٹھ",
+  "roman": "aath"
+ },
+ {
+  "n": 9,
+  "en": "nine",
+  "ur": "نو",
+  "roman": "nau"
+ },
+ {
+  "n": 10,
+  "en": "ten",
+  "ur": "دس",
+  "roman": "das"
+ },
+ {
+  "n": 11,
+  "en": "eleven",
+  "ur": "گیارہ",
+  "roman": "gyaarah"
+ },
+ {
+  "n": 12,
+  "en": "twelve",
+  "ur": "بارہ",
+  "roman": "baarah"
+ },
+ {
+  "n": 13,
+  "en": "thirteen",
+  "ur": "تیرہ",
+  "roman": "terah"
+ },
+ {
+  "n": 14,
+  "en": "fourteen",
+  "ur": "چودہ",
+  "roman": "chaudah"
+ },
+ {
+  "n": 15,
+  "en": "fifteen",
+  "ur": "پندرہ",
+  "roman": "pandrah"
+ },
+ {
+  "n": 16,
+  "en": "sixteen",
+  "ur": "سولہ",
+  "roman": "solah"
+ },
+ {
+  "n": 17,
+  "en": "seventeen",
+  "ur": "سترہ",
+  "roman": "satrah"
+ },
+ {
+  "n": 18,
+  "en": "eighteen",
+  "ur": "اٹھارہ",
+  "roman": "athaarah"
+ },
+ {
+  "n": 19,
+  "en": "nineteen",
+  "ur": "انیس",
+  "roman": "unnees"
+ },
+ {
+  "n": 20,
+  "en": "twenty",
+  "ur": "بیس",
+  "roman": "bees"
+ },
+ {
+  "n": 21,
+  "en": "twenty-one",
+  "ur": "اکیس",
+  "roman": "ikkees"
+ },
+ {
+  "n": 22,
+  "en": "twenty-two",
+  "ur": "بائیس",
+  "roman": "baaees"
+ },
+ {
+  "n": 23,
+  "en": "twenty-three",
+  "ur": "تئیس",
+  "roman": "teyees"
+ },
+ {
+  "n": 24,
+  "en": "twenty-four",
+  "ur": "چوبیس",
+  "roman": "chaubees"
+ },
+ {
+  "n": 25,
+  "en": "twenty-five",
+  "ur": "پچیس",
+  "roman": "pachchees"
+ },
+ {
+  "n": 26,
+  "en": "twenty-six",
+  "ur": "چھبیس",
+  "roman": "chhabbees"
+ },
+ {
+  "n": 27,
+  "en": "twenty-seven",
+  "ur": "ستائیس",
+  "roman": "sattaaees"
+ },
+ {
+  "n": 28,
+  "en": "twenty-eight",
+  "ur": "اٹھائیس",
+  "roman": "athaaees"
+ },
+ {
+  "n": 29,
+  "en": "twenty-nine",
+  "ur": "انتیس",
+  "roman": "untees"
+ },
+ {
+  "n": 30,
+  "en": "thirty",
+  "ur": "تیس",
+  "roman": "tees"
+ },
+ {
+  "n": 31,
+  "en": "thirty-one",
+  "ur": "اکتیس",
+  "roman": "iktees"
+ },
+ {
+  "n": 32,
+  "en": "thirty-two",
+  "ur": "بتیس",
+  "roman": "battees"
+ },
+ {
+  "n": 33,
+  "en": "thirty-three",
+  "ur": "تینتیس",
+  "roman": "taintees"
+ },
+ {
+  "n": 34,
+  "en": "thirty-four",
+  "ur": "چونتیس",
+  "roman": "chauntees"
+ },
+ {
+  "n": 35,
+  "en": "thirty-five",
+  "ur": "پینتیس",
+  "roman": "paintees"
+ },
+ {
+  "n": 36,
+  "en": "thirty-six",
+  "ur": "چھتیس",
+  "roman": "chhattees"
+ },
+ {
+  "n": 37,
+  "en": "thirty-seven",
+  "ur": "سینتیس",
+  "roman": "saintees"
+ },
+ {
+  "n": 38,
+  "en": "thirty-eight",
+  "ur": "اڑتیس",
+  "roman": "artees"
+ },
+ {
+  "n": 39,
+  "en": "thirty-nine",
+  "ur": "انتالیس",
+  "roman": "untaalees"
+ },
+ {
+  "n": 40,
+  "en": "forty",
+  "ur": "چالیس",
+  "roman": "chaalees"
+ },
+ {
+  "n": 41,
+  "en": "forty-one",
+  "ur": "اکتالیس",
+  "roman": "iktaalees"
+ },
+ {
+  "n": 42,
+  "en": "forty-two",
+  "ur": "بیالیس",
+  "roman": "bayaalees"
+ },
+ {
+  "n": 43,
+  "en": "forty-three",
+  "ur": "تینتالیس",
+  "roman": "taintaalees"
+ },
+ {
+  "n": 44,
+  "en": "forty-four",
+  "ur": "چوالیس",
+  "roman": "chawaalees"
+ },
+ {
+  "n": 45,
+  "en": "forty-five",
+  "ur": "پینتالیس",
+  "roman": "paintaalees"
+ },
+ {
+  "n": 46,
+  "en": "forty-six",
+  "ur": "چھیالیس",
+  "roman": "chhiyaalees"
+ },
+ {
+  "n": 47,
+  "en": "forty-seven",
+  "ur": "سینتالیس",
+  "roman": "saintaalees"
+ },
+ {
+  "n": 48,
+  "en": "forty-eight",
+  "ur": "اڑتالیس",
+  "roman": "artaalees"
+ },
+ {
+  "n": 49,
+  "en": "forty-nine",
+  "ur": "انچاس",
+  "roman": "unchaas"
+ },
+ {
+  "n": 50,
+  "en": "fifty",
+  "ur": "پچاس",
+  "roman": "pachaas"
+ },
+ {
+  "n": 51,
+  "en": "fifty-one",
+  "ur": "اکیاون",
+  "roman": "ikyaavan"
+ },
+ {
+  "n": 52,
+  "en": "fifty-two",
+  "ur": "باون",
+  "roman": "baavan"
+ },
+ {
+  "n": 53,
+  "en": "fifty-three",
+  "ur": "ترپن",
+  "roman": "tirpan"
+ },
+ {
+  "n": 54,
+  "en": "fifty-four",
+  "ur": "چون",
+  "roman": "chavvan"
+ },
+ {
+  "n": 55,
+  "en": "fifty-five",
+  "ur": "پچپن",
+  "roman": "pachpan"
+ },
+ {
+  "n": 56,
+  "en": "fifty-six",
+  "ur": "چھپن",
+  "roman": "chhappan"
+ },
+ {
+  "n": 57,
+  "en": "fifty-seven",
+  "ur": "ستاون",
+  "roman": "sattaavan"
+ },
+ {
+  "n": 58,
+  "en": "fifty-eight",
+  "ur": "اٹھاون",
+  "roman": "athaavan"
+ },
+ {
+  "n": 59,
+  "en": "fifty-nine",
+  "ur": "انسٹھ",
+  "roman": "unsath"
+ },
+ {
+  "n": 60,
+  "en": "sixty",
+  "ur": "ساٹھ",
+  "roman": "saath"
+ },
+ {
+  "n": 61,
+  "en": "sixty-one",
+  "ur": "اکسٹھ",
+  "roman": "iksath"
+ },
+ {
+  "n": 62,
+  "en": "sixty-two",
+  "ur": "باسٹھ",
+  "roman": "baasath"
+ },
+ {
+  "n": 63,
+  "en": "sixty-three",
+  "ur": "تریسٹھ",
+  "roman": "tirsath"
+ },
+ {
+  "n": 64,
+  "en": "sixty-four",
+  "ur": "چونسٹھ",
+  "roman": "chaunsath"
+ },
+ {
+  "n": 65,
+  "en": "sixty-five",
+  "ur": "پینسٹھ",
+  "roman": "painsath"
+ },
+ {
+  "n": 66,
+  "en": "sixty-six",
+  "ur": "چھیاسٹھ",
+  "roman": "chhiyaasath"
+ },
+ {
+  "n": 67,
+  "en": "sixty-seven",
+  "ur": "سڑسٹھ",
+  "roman": "sarsath"
+ },
+ {
+  "n": 68,
+  "en": "sixty-eight",
+  "ur": "اڑسٹھ",
+  "roman": "arsath"
+ },
+ {
+  "n": 69,
+  "en": "sixty-nine",
+  "ur": "انہتر",
+  "roman": "unhattar"
+ },
+ {
+  "n": 70,
+  "en": "seventy",
+  "ur": "ستر",
+  "roman": "sattar"
+ },
+ {
+  "n": 71,
+  "en": "seventy-one",
+  "ur": "اکہتر",
+  "roman": "ikhattar"
+ },
+ {
+  "n": 72,
+  "en": "seventy-two",
+  "ur": "بہتر",
+  "roman": "bahattar"
+ },
+ {
+  "n": 73,
+  "en": "seventy-three",
+  "ur": "تہتر",
+  "roman": "tihattar"
+ },
+ {
+  "n": 74,
+  "en": "seventy-four",
+  "ur": "چوہتر",
+  "roman": "chauhattar"
+ },
+ {
+  "n": 75,
+  "en": "seventy-five",
+  "ur": "پچھتر",
+  "roman": "pachhattar"
+ },
+ {
+  "n": 76,
+  "en": "seventy-six",
+  "ur": "چھہتر",
+  "roman": "chhihattar"
+ },
+ {
+  "n": 77,
+  "en": "seventy-seven",
+  "ur": "ستتر",
+  "roman": "sattattar"
+ },
+ {
+  "n": 78,
+  "en": "seventy-eight",
+  "ur": "اٹھہتر",
+  "roman": "athhattar"
+ },
+ {
+  "n": 79,
+  "en": "seventy-nine",
+  "ur": "اناسی",
+  "roman": "unaasi"
+ },
+ {
+  "n": 80,
+  "en": "eighty",
+  "ur": "اسی",
+  "roman": "assi"
+ },
+ {
+  "n": 81,
+  "en": "eighty-one",
+  "ur": "اکیاسی",
+  "roman": "ikyaasi"
+ },
+ {
+  "n": 82,
+  "en": "eighty-two",
+  "ur": "بیاسی",
+  "roman": "bayaasi"
+ },
+ {
+  "n": 83,
+  "en": "eighty-three",
+  "ur": "تراسی",
+  "roman": "tiraasi"
+ },
+ {
+  "n": 84,
+  "en": "eighty-four",
+  "ur": "چوراسی",
+  "roman": "chauraasi"
+ },
+ {
+  "n": 85,
+  "en": "eighty-five",
+  "ur": "پچاسی",
+  "roman": "pachaasi"
+ },
+ {
+  "n": 86,
+  "en": "eighty-six",
+  "ur": "چھیاسی",
+  "roman": "chhiyaasi"
+ },
+ {
+  "n": 87,
+  "en": "eighty-seven",
+  "ur": "ستاسی",
+  "roman": "sattaasi"
+ },
+ {
+  "n": 88,
+  "en": "eighty-eight",
+  "ur": "اٹھاسی",
+  "roman": "athaasi"
+ },
+ {
+  "n": 89,
+  "en": "eighty-nine",
+  "ur": "نواسی",
+  "roman": "nawaasi"
+ },
+ {
+  "n": 90,
+  "en": "ninety",
+  "ur": "نوے",
+  "roman": "nawway"
+ },
+ {
+  "n": 91,
+  "en": "ninety-one",
+  "ur": "اکانوے",
+  "roman": "ikaanway"
+ },
+ {
+  "n": 92,
+  "en": "ninety-two",
+  "ur": "بانوے",
+  "roman": "baanway"
+ },
+ {
+  "n": 93,
+  "en": "ninety-three",
+  "ur": "ترانوے",
+  "roman": "tiraanway"
+ },
+ {
+  "n": 94,
+  "en": "ninety-four",
+  "ur": "چورانوے",
+  "roman": "chauraanway"
+ },
+ {
+  "n": 95,
+  "en": "ninety-five",
+  "ur": "پچانوے",
+  "roman": "pachaanway"
+ },
+ {
+  "n": 96,
+  "en": "ninety-six",
+  "ur": "چھیانوے",
+  "roman": "chhiyaanway"
+ },
+ {
+  "n": 97,
+  "en": "ninety-seven",
+  "ur": "ستانوے",
+  "roman": "sattaanway"
+ },
+ {
+  "n": 98,
+  "en": "ninety-eight",
+  "ur": "اٹھانوے",
+  "roman": "athaanway"
+ },
+ {
+  "n": 99,
+  "en": "ninety-nine",
+  "ur": "ننانوے",
+  "roman": "ninnaanway"
+ },
+ {
+  "n": 100,
+  "en": "one hundred",
+  "ur": "سو",
+  "roman": "sau"
+ }
+]

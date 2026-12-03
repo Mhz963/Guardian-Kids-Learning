@@ -1,0 +1,63 @@
+.noor { overflow: visible; display: block; }
+.noor * { transform-box: view-box; }
+
+.noor-all { animation: noor-bob 3.2s ease-in-out infinite; transform-origin: 100px 130px; }
+@keyframes noor-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+.noor-halo { animation: noor-halo 2.8s ease-in-out infinite; transform-origin: 100px 112px; }
+@keyframes noor-halo { 0%,100% { opacity: .75; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.05); } }
+
+.noor-wing-l { transform-origin: 76px 150px; animation: noor-wl 1.4s ease-in-out infinite; }
+.noor-wing-r { transform-origin: 124px 150px; animation: noor-wr 1.4s ease-in-out infinite; }
+@keyframes noor-wl { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-12deg); } }
+@keyframes noor-wr { 0%,100% { transform: rotate(0); } 50% { transform: rotate(12deg); } }
+
+.noor-star { transform-origin: 100px 22px; animation: noor-star 3s ease-in-out infinite; }
+@keyframes noor-star { 0%,100% { transform: rotate(-8deg) scale(1); } 50% { transform: rotate(8deg) scale(1.08); } }
+
+.noor-eyes { transform-origin: 100px 105px; animation: noor-blink 4.5s infinite; }
+@keyframes noor-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.08); } }
+
+/* wave */
+.noor-wave .noor-arm-r { transform-origin: 122px 150px; animation: noor-wave .7s ease-in-out infinite; }
+@keyframes noor-wave { 0%,100% { transform: rotate(-105deg); } 50% { transform: rotate(-140deg); } }
+
+/* cheer: jump with both arms up */
+.noor-cheer .noor-all { animation: noor-jump .8s ease-in-out infinite; }
+@keyframes noor-jump { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-22px); } }
+.noor-cheer .noor-arm-r { transform-origin: 122px 150px; transform: rotate(-100deg); }
+.noor-cheer .noor-arm-l { transform-origin: 78px 150px; transform: rotate(100deg); }
+.noor-cheer .noor-wing-l, .noor-cheer .noor-wing-r { animation-duration: .5s; }
+.noor-sparkles { animation: noor-spark 0.8s ease-in-out infinite; transform-origin: 100px 120px; }
+@keyframes noor-spark { 0%,100% { opacity: .4; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.06); } }
+
+/* talk */
+.noor-mouth-talk { transform-origin: 100px 126px; animation: noor-talk .28s ease-in-out infinite alternate; }
+@keyframes noor-talk { from { transform: scaleY(.35); } to { transform: scaleY(1.05); } }
+
+/* think: head tilt */
+.noor-think .noor-all { animation: noor-tilt 2.4s ease-in-out infinite; }
+@keyframes noor-tilt { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+
+/* sleep: slow breathe, wings still */
+.noor-sleep .noor-all { animation: noor-breathe 4s ease-in-out infinite; }
+@keyframes noor-breathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+.noor-sleep .noor-wing-l, .noor-sleep .noor-wing-r { animation: none; }
+.noor-zz circle { animation: noor-zz 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.noor-zz circle:nth-child(2) { animation-delay: .5s; }
+.noor-zz circle:nth-child(3) { animation-delay: 1s; }
+@keyframes noor-zz { 0% { opacity: 0; transform: translateY(8px) scale(.6); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateY(-14px) scale(1.1); } }
+
+/* fly: big swoop and fast wings */
+.noor-fly .noor-all { animation: noor-fly 2.2s ease-in-out infinite; }
+@keyframes noor-fly { 0%,100% { transform: translate(0, 0) rotate(-4deg); } 50% { transform: translate(0, -16px) rotate(4deg); } }
+.noor-fly .noor-wing-l, .noor-fly .noor-wing-r { animation-duration: .45s; }
+
+.noor[role='img'][class*='clickable'] { cursor: pointer; }
+
+.noor-glints path { animation: twinkle 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.noor-glints path:nth-child(2) { animation-delay: 1.1s; }
+.noor-wing-l { animation-name: noor-wl2; }
+.noor-wing-r { animation-name: noor-wr2; }
+@keyframes noor-wl2 { 0%,100% { transform: rotate(4deg); } 50% { transform: rotate(-14deg); } }
+@keyframes noor-wr2 { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(14deg); } }

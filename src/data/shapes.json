@@ -1,0 +1,10 @@
+[
+  { "id": "circle", "en": "circle", "ur": "دائرہ", "roman": "daaira", "sides": 0, "color": "#FF8A80" },
+  { "id": "square", "en": "square", "ur": "چوکور", "roman": "chaukor", "sides": 4, "color": "#7EC8F2" },
+  { "id": "triangle", "en": "triangle", "ur": "تکون", "roman": "tikon", "sides": 3, "color": "#7ED67A" },
+  { "id": "rectangle", "en": "rectangle", "ur": "مستطیل", "roman": "mustateel", "sides": 4, "color": "#C7B3F5" },
+  { "id": "star", "en": "star", "ur": "ستارہ", "roman": "sitaara", "points": 5, "color": "#FFD966" },
+  { "id": "heart", "en": "heart", "ur": "دل", "roman": "dil", "color": "#FF8A80" },
+  { "id": "oval", "en": "oval", "ur": "بیضوی", "roman": "baizavi", "sides": 0, "color": "#FFC9A8" },
+  { "id": "diamond", "en": "diamond", "ur": "ہیرا", "roman": "heera", "sides": 4, "color": "#8FDCC2" }
+]

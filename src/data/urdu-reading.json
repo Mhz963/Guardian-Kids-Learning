@@ -1,0 +1,752 @@
+{
+ "words": [
+  {
+   "id": "aam",
+   "letters": [
+    "آ",
+    "م"
+   ],
+   "en": "mango",
+   "art": "mango",
+   "ur": "آم"
+  },
+  {
+   "id": "aag",
+   "letters": [
+    "آ",
+    "گ"
+   ],
+   "en": "fire",
+   "art": "fire",
+   "ur": "آگ"
+  },
+  {
+   "id": "bas",
+   "letters": [
+    "ب",
+    "س"
+   ],
+   "en": "bus",
+   "art": "bus",
+   "ur": "بس"
+  },
+  {
+   "id": "dil",
+   "letters": [
+    "د",
+    "ل"
+   ],
+   "en": "heart",
+   "art": "body_heart",
+   "ur": "دل"
+  },
+  {
+   "id": "do",
+   "letters": [
+    "د",
+    "و"
+   ],
+   "en": "two",
+   "art": null,
+   "ur": "دو"
+  },
+  {
+   "id": "par",
+   "letters": [
+    "پ",
+    "ر"
+   ],
+   "en": "feather",
+   "art": null,
+   "ur": "پر"
+  },
+  {
+   "id": "nal",
+   "letters": [
+    "ن",
+    "ل"
+   ],
+   "en": "tap",
+   "art": null,
+   "ur": "نل"
+  },
+  {
+   "id": "naak",
+   "letters": [
+    "ن",
+    "ا",
+    "ک"
+   ],
+   "en": "nose",
+   "art": "nose",
+   "ur": "ناک"
+  },
+  {
+   "id": "kaan",
+   "letters": [
+    "ک",
+    "ا",
+    "ن"
+   ],
+   "en": "ear",
+   "art": "ear",
+   "ur": "کان"
+  },
+  {
+   "id": "seb",
+   "letters": [
+    "س",
+    "ی",
+    "ب"
+   ],
+   "en": "apple",
+   "art": "apple",
+   "ur": "سیب"
+  },
+  {
+   "id": "mor",
+   "letters": [
+    "م",
+    "و",
+    "ر"
+   ],
+   "en": "peacock",
+   "art": "peacock",
+   "ur": "مور"
+  },
+  {
+   "id": "ghar",
+   "letters": [
+    "گ",
+    "ھ",
+    "ر"
+   ],
+   "en": "house",
+   "art": "house",
+   "ur": "گھر"
+  },
+  {
+   "id": "billi",
+   "letters": [
+    "ب",
+    "ل",
+    "ی"
+   ],
+   "en": "cat",
+   "art": "cat",
+   "ur": "بلی"
+  },
+  {
+   "id": "kutta",
+   "letters": [
+    "ک",
+    "ت",
+    "ا"
+   ],
+   "en": "dog",
+   "art": "dog",
+   "ur": "کتا"
+  },
+  {
+   "id": "aaloo",
+   "letters": [
+    "آ",
+    "ل",
+    "و"
+   ],
+   "en": "potato",
+   "art": "potato",
+   "ur": "آلو"
+  },
+  {
+   "id": "sher",
+   "letters": [
+    "ش",
+    "ی",
+    "ر"
+   ],
+   "en": "lion",
+   "art": "lion",
+   "ur": "شیر"
+  },
+  {
+   "id": "batakh",
+   "letters": [
+    "ب",
+    "ط",
+    "خ"
+   ],
+   "en": "duck",
+   "art": "duck",
+   "ur": "بطخ"
+  },
+  {
+   "id": "ullu",
+   "letters": [
+    "ا",
+    "ل",
+    "و"
+   ],
+   "en": "owl",
+   "art": "owl",
+   "ur": "الو"
+  },
+  {
+   "id": "perr",
+   "letters": [
+    "پ",
+    "ی",
+    "ڑ"
+   ],
+   "en": "tree",
+   "art": "tree",
+   "ur": "پیڑ"
+  },
+  {
+   "id": "kaar",
+   "letters": [
+    "ک",
+    "ا",
+    "ر"
+   ],
+   "en": "car",
+   "art": "car",
+   "ur": "کار"
+  },
+  {
+   "id": "rail",
+   "letters": [
+    "ر",
+    "ی",
+    "ل"
+   ],
+   "en": "train",
+   "art": "train",
+   "ur": "ریل"
+  },
+  {
+   "id": "qalam",
+   "letters": [
+    "ق",
+    "ل",
+    "م"
+   ],
+   "en": "pen",
+   "art": "pen",
+   "ur": "قلم"
+  },
+  {
+   "id": "shahad",
+   "letters": [
+    "ش",
+    "ہ",
+    "د"
+   ],
+   "en": "honey",
+   "art": "honey",
+   "ur": "شہد"
+  },
+  {
+   "id": "abbu",
+   "letters": [
+    "ا",
+    "ب",
+    "و"
+   ],
+   "en": "father",
+   "art": null,
+   "ur": "ابو"
+  },
+  {
+   "id": "ammi",
+   "letters": [
+    "ا",
+    "م",
+    "ی"
+   ],
+   "en": "mother",
+   "art": null,
+   "ur": "امی"
+  },
+  {
+   "id": "baal",
+   "letters": [
+    "ب",
+    "ا",
+    "ل"
+   ],
+   "en": "hair",
+   "art": "hair",
+   "ur": "بال"
+  },
+  {
+   "id": "munh",
+   "letters": [
+    "م",
+    "ن",
+    "ہ"
+   ],
+   "en": "mouth",
+   "art": "mouth",
+   "ur": "منہ"
+  },
+  {
+   "id": "aankh",
+   "letters": [
+    "آ",
+    "ن",
+    "ک",
+    "ھ"
+   ],
+   "en": "eye",
+   "art": "eye",
+   "ur": "آنکھ"
+  },
+  {
+   "id": "chaand",
+   "letters": [
+    "چ",
+    "ا",
+    "ن",
+    "د"
+   ],
+   "en": "moon",
+   "art": "moon",
+   "ur": "چاند"
+  },
+  {
+   "id": "doodh",
+   "letters": [
+    "د",
+    "و",
+    "د",
+    "ھ"
+   ],
+   "en": "milk",
+   "art": "milk",
+   "ur": "دودھ"
+  },
+  {
+   "id": "kitaab",
+   "letters": [
+    "ک",
+    "ت",
+    "ا",
+    "ب"
+   ],
+   "en": "book",
+   "art": "book",
+   "ur": "کتاب"
+  },
+  {
+   "id": "haath",
+   "letters": [
+    "ہ",
+    "ا",
+    "ت",
+    "ھ"
+   ],
+   "en": "hand",
+   "art": "hand",
+   "ur": "ہاتھ"
+  },
+  {
+   "id": "anda",
+   "letters": [
+    "ا",
+    "ن",
+    "ڈ",
+    "ا"
+   ],
+   "en": "egg",
+   "art": "egg",
+   "ur": "انڈا"
+  },
+  {
+   "id": "gaaye",
+   "letters": [
+    "گ",
+    "ا",
+    "ئ",
+    "ے"
+   ],
+   "en": "cow",
+   "art": "cow",
+   "ur": "گائے"
+  },
+  {
+   "id": "bakri",
+   "letters": [
+    "ب",
+    "ک",
+    "ر",
+    "ی"
+   ],
+   "en": "goat",
+   "art": "goat",
+   "ur": "بکری"
+  },
+  {
+   "id": "murghi",
+   "letters": [
+    "م",
+    "ر",
+    "غ",
+    "ی"
+   ],
+   "en": "hen",
+   "art": "hen",
+   "ur": "مرغی"
+  },
+  {
+   "id": "oont",
+   "letters": [
+    "ا",
+    "و",
+    "ن",
+    "ٹ"
+   ],
+   "en": "camel",
+   "art": "camel",
+   "ur": "اونٹ"
+  },
+  {
+   "id": "chooha",
+   "letters": [
+    "چ",
+    "و",
+    "ہ",
+    "ا"
+   ],
+   "en": "mouse",
+   "art": "mouse",
+   "ur": "چوہا"
+  },
+  {
+   "id": "phool",
+   "letters": [
+    "پ",
+    "ھ",
+    "و",
+    "ل"
+   ],
+   "en": "flower",
+   "art": "flower",
+   "ur": "پھول"
+  },
+  {
+   "id": "sooraj",
+   "letters": [
+    "س",
+    "و",
+    "ر",
+    "ج"
+   ],
+   "en": "sun",
+   "art": "sun",
+   "ur": "سورج"
+  },
+  {
+   "id": "taara",
+   "letters": [
+    "ت",
+    "ا",
+    "ر",
+    "ا"
+   ],
+   "en": "star",
+   "art": "star",
+   "ur": "تارا"
+  },
+  {
+   "id": "baadal",
+   "letters": [
+    "ب",
+    "ا",
+    "د",
+    "ل"
+   ],
+   "en": "cloud",
+   "art": "cloud",
+   "ur": "بادل"
+  },
+  {
+   "id": "paani",
+   "letters": [
+    "پ",
+    "ا",
+    "ن",
+    "ی"
+   ],
+   "en": "water",
+   "art": "water",
+   "ur": "پانی"
+  },
+  {
+   "id": "kela",
+   "letters": [
+    "ک",
+    "ی",
+    "ل",
+    "ا"
+   ],
+   "en": "banana",
+   "art": "banana",
+   "ur": "کیلا"
+  },
+  {
+   "id": "gend",
+   "letters": [
+    "گ",
+    "ی",
+    "ن",
+    "د"
+   ],
+   "en": "ball",
+   "art": "ball",
+   "ur": "گیند"
+  },
+  {
+   "id": "patang",
+   "letters": [
+    "پ",
+    "ت",
+    "ن",
+    "گ"
+   ],
+   "en": "kite",
+   "art": "kite",
+   "ur": "پتنگ"
+  },
+  {
+   "id": "roti",
+   "letters": [
+    "ر",
+    "و",
+    "ٹ",
+    "ی"
+   ],
+   "en": "bread",
+   "art": "bread",
+   "ur": "روٹی"
+  },
+  {
+   "id": "masjid",
+   "letters": [
+    "م",
+    "س",
+    "ج",
+    "د"
+   ],
+   "en": "mosque",
+   "art": "mosque",
+   "ur": "مسجد"
+  },
+  {
+   "id": "joota",
+   "letters": [
+    "ج",
+    "و",
+    "ت",
+    "ا"
+   ],
+   "en": "shoe",
+   "art": "shoe",
+   "ur": "جوتا"
+  },
+  {
+   "id": "baarish",
+   "letters": [
+    "ب",
+    "ا",
+    "ر",
+    "ش"
+   ],
+   "en": "rain",
+   "art": "rain",
+   "ur": "بارش"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "ur": "یہ آم ہے۔",
+   "en": "This is a mango.",
+   "art": "mango"
+  },
+  {
+   "id": "s2",
+   "ur": "یہ گھر ہے۔",
+   "en": "This is a house.",
+   "art": "house"
+  },
+  {
+   "id": "s3",
+   "ur": "وہ بلی ہے۔",
+   "en": "That is a cat.",
+   "art": "cat"
+  },
+  {
+   "id": "s4",
+   "ur": "یہ کتا ہے۔",
+   "en": "This is a dog.",
+   "art": "dog"
+  },
+  {
+   "id": "s5",
+   "ur": "آگ گرم ہے۔",
+   "en": "The fire is hot.",
+   "art": "fire"
+  },
+  {
+   "id": "s6",
+   "ur": "سیب لال ہے۔",
+   "en": "The apple is red.",
+   "art": "apple"
+  },
+  {
+   "id": "s7",
+   "ur": "پانی پیو۔",
+   "en": "Drink water.",
+   "art": "water"
+  },
+  {
+   "id": "s8",
+   "ur": "بس آ گئی۔",
+   "en": "The bus has come.",
+   "art": "bus"
+  },
+  {
+   "id": "s9",
+   "ur": "کیلا پیلا ہے۔",
+   "en": "The banana is yellow.",
+   "art": "banana"
+  },
+  {
+   "id": "s10",
+   "ur": "سورج نکل آیا۔",
+   "en": "The sun has come out.",
+   "art": "sun"
+  },
+  {
+   "id": "s11",
+   "ur": "امی آ گئیں۔",
+   "en": "Mother has come.",
+   "art": null
+  },
+  {
+   "id": "s12",
+   "ur": "اپنے ہاتھ دھوؤ۔",
+   "en": "Wash your hands.",
+   "art": "hand"
+  },
+  {
+   "id": "s13",
+   "ur": "تارے چمکتے ہیں۔",
+   "en": "The stars twinkle.",
+   "art": "star"
+  },
+  {
+   "id": "s14",
+   "ur": "ریل تیز چلتی ہے۔",
+   "en": "The train goes fast.",
+   "art": "train"
+  },
+  {
+   "id": "s15",
+   "ur": "چاند چمک رہا ہے۔",
+   "en": "The moon is shining.",
+   "art": "moon"
+  },
+  {
+   "id": "s16",
+   "ur": "میرا جوتا نیا ہے۔",
+   "en": "My shoe is new.",
+   "art": "shoe"
+  },
+  {
+   "id": "s17",
+   "ur": "بکری کھیت میں ہے۔",
+   "en": "The goat is in the field.",
+   "art": "goat"
+  },
+  {
+   "id": "s18",
+   "ur": "پھول بہت پیارا ہے۔",
+   "en": "The flower is very pretty.",
+   "art": "flower"
+  },
+  {
+   "id": "s19",
+   "ur": "ہم مسجد جاتے ہیں۔",
+   "en": "We go to the mosque.",
+   "art": "mosque"
+  },
+  {
+   "id": "s20",
+   "ur": "بلی دودھ پیتی ہے۔",
+   "en": "The cat drinks milk.",
+   "art": "cat"
+  },
+  {
+   "id": "s21",
+   "ur": "گائے گھاس کھاتی ہے۔",
+   "en": "The cow eats grass.",
+   "art": "cow"
+  },
+  {
+   "id": "s22",
+   "ur": "مرغی نے انڈا دیا۔",
+   "en": "The hen laid an egg.",
+   "art": "hen"
+  },
+  {
+   "id": "s23",
+   "ur": "بادل آئے، بارش ہوئی۔",
+   "en": "Clouds came and it rained.",
+   "art": "rain"
+  },
+  {
+   "id": "s24",
+   "ur": "مور باغ میں ناچتا ہے۔",
+   "en": "The peacock dances in the garden.",
+   "art": "peacock"
+  },
+  {
+   "id": "s25",
+   "ur": "الو رات کو جاگتا ہے۔",
+   "en": "The owl stays awake at night.",
+   "art": "owl"
+  },
+  {
+   "id": "s26",
+   "ur": "بطخ پانی میں تیرتی ہے۔",
+   "en": "The duck swims in the water.",
+   "art": "duck"
+  },
+  {
+   "id": "s27",
+   "ur": "اونٹ ریت پر چلتا ہے۔",
+   "en": "The camel walks on the sand.",
+   "art": "camel"
+  },
+  {
+   "id": "s28",
+   "ur": "چوہا بل میں چھپ گیا۔",
+   "en": "The mouse hid in its hole.",
+   "art": "mouse"
+  },
+  {
+   "id": "s29",
+   "ur": "سارہ پتنگ اڑا رہی ہے۔",
+   "en": "Sara is flying a kite.",
+   "art": "kite"
+  },
+  {
+   "id": "s30",
+   "ur": "امی روٹی پکا رہی ہیں۔",
+   "en": "Mother is making bread.",
+   "art": "bread"
+  }
+ ]
+}

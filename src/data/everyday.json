@@ -1,0 +1,1194 @@
+{
+ "days": [
+  {
+   "id": "monday",
+   "en": "Monday",
+   "ur": "پیر",
+   "use_en": "On Monday, we go back to school.",
+   "use_ur": "پیر کو ہم واپس اسکول جاتے ہیں۔"
+  },
+  {
+   "id": "tuesday",
+   "en": "Tuesday",
+   "ur": "منگل",
+   "use_en": "On Tuesday, we help Ammi water the plants.",
+   "use_ur": "منگل کو ہم امی کے ساتھ پودوں کو پانی دیتے ہیں۔"
+  },
+  {
+   "id": "wednesday",
+   "en": "Wednesday",
+   "ur": "بدھ",
+   "use_en": "On Wednesday, we read a new book.",
+   "use_ur": "بدھ کو ہم ایک نئی کتاب پڑھتے ہیں۔"
+  },
+  {
+   "id": "thursday",
+   "en": "Thursday",
+   "ur": "جمعرات",
+   "use_en": "On Thursday, we visit Nani and Nana.",
+   "use_ur": "جمعرات کو ہم نانی اور نانا سے ملنے جاتے ہیں۔"
+  },
+  {
+   "id": "friday",
+   "en": "Friday",
+   "ur": "جمعہ",
+   "use_en": "On Friday, Abbu goes to the mosque for Jummah prayer.",
+   "use_ur": "جمعہ کو ابو جمعے کی نماز کے لیے مسجد جاتے ہیں۔"
+  },
+  {
+   "id": "saturday",
+   "en": "Saturday",
+   "ur": "ہفتہ",
+   "use_en": "On Saturday, we play in the park.",
+   "use_ur": "ہفتے کو ہم پارک میں کھیلتے ہیں۔"
+  },
+  {
+   "id": "sunday",
+   "en": "Sunday",
+   "ur": "اتوار",
+   "use_en": "On Sunday, the whole family eats breakfast together.",
+   "use_ur": "اتوار کو سارا گھر مل کر ناشتہ کرتا ہے۔"
+  }
+ ],
+ "months": [
+  {
+   "id": "january",
+   "en": "January",
+   "ur": "جنوری"
+  },
+  {
+   "id": "february",
+   "en": "February",
+   "ur": "فروری"
+  },
+  {
+   "id": "march",
+   "en": "March",
+   "ur": "مارچ"
+  },
+  {
+   "id": "april",
+   "en": "April",
+   "ur": "اپریل"
+  },
+  {
+   "id": "may",
+   "en": "May",
+   "ur": "مئی"
+  },
+  {
+   "id": "june",
+   "en": "June",
+   "ur": "جون"
+  },
+  {
+   "id": "july",
+   "en": "July",
+   "ur": "جولائی"
+  },
+  {
+   "id": "august",
+   "en": "August",
+   "ur": "اگست"
+  },
+  {
+   "id": "september",
+   "en": "September",
+   "ur": "ستمبر"
+  },
+  {
+   "id": "october",
+   "en": "October",
+   "ur": "اکتوبر"
+  },
+  {
+   "id": "november",
+   "en": "November",
+   "ur": "نومبر"
+  },
+  {
+   "id": "december",
+   "en": "December",
+   "ur": "دسمبر"
+  }
+ ],
+ "parts_of_day": [
+  {
+   "id": "morning",
+   "en": "Morning",
+   "ur": "صبح",
+   "art": "sun",
+   "use_en": "In the morning, we wake up, say Bismillah and eat breakfast.",
+   "use_ur": "صبح ہم اٹھتے ہیں اور بسم اللہ پڑھ کر ناشتہ کرتے ہیں۔"
+  },
+  {
+   "id": "afternoon",
+   "en": "Afternoon",
+   "ur": "دوپہر",
+   "art": "plate",
+   "use_en": "In the afternoon, we eat lunch and rest.",
+   "use_ur": "دوپہر کو ہم کھانا کھاتے ہیں اور آرام کرتے ہیں۔"
+  },
+  {
+   "id": "evening",
+   "en": "Evening",
+   "ur": "شام",
+   "art": "bird",
+   "use_en": "In the evening, we play outside and the birds fly home.",
+   "use_ur": "شام کو ہم باہر کھیلتے ہیں اور پرندے گھر لوٹتے ہیں۔"
+  },
+  {
+   "id": "night",
+   "en": "Night",
+   "ur": "رات",
+   "art": "moon",
+   "use_en": "At night, we brush our teeth and go to sleep.",
+   "use_ur": "رات کو ہم دانت صاف کر کے سو جاتے ہیں۔"
+  }
+ ],
+ "clock": [
+  {
+   "h": 1,
+   "m": 0,
+   "en": "It is one o'clock.",
+   "ur": "ایک بجا ہے۔"
+  },
+  {
+   "h": 1,
+   "m": 30,
+   "en": "It is half past one.",
+   "ur": "ڈیڑھ بجے ہیں۔"
+  },
+  {
+   "h": 2,
+   "m": 0,
+   "en": "It is two o'clock.",
+   "ur": "دو بجے ہیں۔"
+  },
+  {
+   "h": 2,
+   "m": 30,
+   "en": "It is half past two.",
+   "ur": "ڈھائی بجے ہیں۔"
+  },
+  {
+   "h": 3,
+   "m": 0,
+   "en": "It is three o'clock.",
+   "ur": "تین بجے ہیں۔"
+  },
+  {
+   "h": 3,
+   "m": 30,
+   "en": "It is half past three.",
+   "ur": "ساڑھے تین بجے ہیں۔"
+  },
+  {
+   "h": 4,
+   "m": 0,
+   "en": "It is four o'clock.",
+   "ur": "چار بجے ہیں۔"
+  },
+  {
+   "h": 4,
+   "m": 30,
+   "en": "It is half past four.",
+   "ur": "ساڑھے چار بجے ہیں۔"
+  },
+  {
+   "h": 5,
+   "m": 0,
+   "en": "It is five o'clock.",
+   "ur": "پانچ بجے ہیں۔"
+  },
+  {
+   "h": 5,
+   "m": 30,
+   "en": "It is half past five.",
+   "ur": "ساڑھے پانچ بجے ہیں۔"
+  },
+  {
+   "h": 6,
+   "m": 0,
+   "en": "It is six o'clock.",
+   "ur": "چھ بجے ہیں۔"
+  },
+  {
+   "h": 6,
+   "m": 30,
+   "en": "It is half past six.",
+   "ur": "ساڑھے چھ بجے ہیں۔"
+  },
+  {
+   "h": 7,
+   "m": 0,
+   "en": "It is seven o'clock.",
+   "ur": "سات بجے ہیں۔"
+  },
+  {
+   "h": 7,
+   "m": 30,
+   "en": "It is half past seven.",
+   "ur": "ساڑھے سات بجے ہیں۔"
+  },
+  {
+   "h": 8,
+   "m": 0,
+   "en": "It is eight o'clock.",
+   "ur": "آٹھ بجے ہیں۔"
+  },
+  {
+   "h": 8,
+   "m": 30,
+   "en": "It is half past eight.",
+   "ur": "ساڑھے آٹھ بجے ہیں۔"
+  },
+  {
+   "h": 9,
+   "m": 0,
+   "en": "It is nine o'clock.",
+   "ur": "نو بجے ہیں۔"
+  },
+  {
+   "h": 9,
+   "m": 30,
+   "en": "It is half past nine.",
+   "ur": "ساڑھے نو بجے ہیں۔"
+  },
+  {
+   "h": 10,
+   "m": 0,
+   "en": "It is ten o'clock.",
+   "ur": "دس بجے ہیں۔"
+  },
+  {
+   "h": 10,
+   "m": 30,
+   "en": "It is half past ten.",
+   "ur": "ساڑھے دس بجے ہیں۔"
+  },
+  {
+   "h": 11,
+   "m": 0,
+   "en": "It is eleven o'clock.",
+   "ur": "گیارہ بجے ہیں۔"
+  },
+  {
+   "h": 11,
+   "m": 30,
+   "en": "It is half past eleven.",
+   "ur": "ساڑھے گیارہ بجے ہیں۔"
+  },
+  {
+   "h": 12,
+   "m": 0,
+   "en": "It is twelve o'clock.",
+   "ur": "بارہ بجے ہیں۔"
+  },
+  {
+   "h": 12,
+   "m": 30,
+   "en": "It is half past twelve.",
+   "ur": "ساڑھے بارہ بجے ہیں۔"
+  }
+ ],
+ "weather": [
+  {
+   "id": "sunny",
+   "en": "Sunny",
+   "ur": "دھوپ",
+   "art": "sun",
+   "use_en": "It is sunny. Wear a hat and drink water.",
+   "use_ur": "دھوپ نکلی ہے۔ ٹوپی پہنو اور پانی پیو۔"
+  },
+  {
+   "id": "cloudy",
+   "en": "Cloudy",
+   "ur": "بادل",
+   "art": "cloud",
+   "use_en": "It is cloudy. The sun is hiding.",
+   "use_ur": "بادل چھائے ہیں۔ سورج چھپ گیا ہے۔"
+  },
+  {
+   "id": "rainy",
+   "en": "Rainy",
+   "ur": "بارش",
+   "art": "rain",
+   "use_en": "It is raining. Take your umbrella.",
+   "use_ur": "بارش ہو رہی ہے۔ اپنی چھتری لے لو۔"
+  },
+  {
+   "id": "windy",
+   "en": "Windy",
+   "ur": "تیز ہوا",
+   "art": "kite",
+   "use_en": "It is windy. A good day to fly a kite!",
+   "use_ur": "تیز ہوا چل رہی ہے۔ آج پتنگ اڑانے کا اچھا دن ہے۔"
+  },
+  {
+   "id": "stormy",
+   "en": "Stormy",
+   "ur": "طوفان",
+   "art": "cloud",
+   "use_en": "It is stormy. Stay inside with your family.",
+   "use_ur": "آندھی اور طوفان ہے۔ گھر والوں کے ساتھ اندر رہو۔"
+  },
+  {
+   "id": "snowy",
+   "en": "Snowy",
+   "ur": "برف باری",
+   "art": "snowflake",
+   "use_en": "It is snowing. Wear a warm coat and gloves.",
+   "use_ur": "برف پڑ رہی ہے۔ گرم کوٹ اور دستانے پہنو۔"
+  },
+  {
+   "id": "foggy",
+   "en": "Foggy",
+   "ur": "دھند",
+   "art": "cloud",
+   "use_en": "It is foggy. Hold a grown-up's hand.",
+   "use_ur": "دھند چھائی ہے۔ کسی بڑے کا ہاتھ پکڑ کر چلو۔"
+  },
+  {
+   "id": "hot",
+   "en": "Hot",
+   "ur": "گرمی",
+   "art": "fan",
+   "use_en": "It is hot. Sit under the fan and drink water.",
+   "use_ur": "گرمی ہے۔ پنکھے کے نیچے بیٹھو اور پانی پیو۔"
+  },
+  {
+   "id": "cold",
+   "en": "Cold",
+   "ur": "سردی",
+   "art": "hat",
+   "use_en": "It is cold. Wear a sweater and a warm hat.",
+   "use_ur": "سردی ہے۔ سویٹر اور گرم ٹوپی پہنو۔"
+  },
+  {
+   "id": "rainbow",
+   "en": "Rainbow",
+   "ur": "قوس قزح",
+   "art": "rainbow",
+   "use_en": "Look, a rainbow! It comes after the rain.",
+   "use_ur": "دیکھو، قوس قزح! یہ بارش کے بعد نکلتی ہے۔"
+  }
+ ],
+ "seasons": [
+  {
+   "id": "spring",
+   "en": "Spring",
+   "ur": "بہار",
+   "art": "flower",
+   "use_en": "In spring, flowers bloom. Birds sing in the trees.",
+   "use_ur": "بہار میں پھول کھلتے ہیں۔ درختوں پر پرندے چہچہاتے ہیں۔"
+  },
+  {
+   "id": "summer",
+   "en": "Summer",
+   "ur": "گرمیاں",
+   "art": "mango",
+   "use_en": "Summer is very hot. We eat sweet mangoes.",
+   "use_ur": "گرمیوں میں بہت گرمی ہوتی ہے۔ ہم میٹھے آم کھاتے ہیں۔"
+  },
+  {
+   "id": "monsoon",
+   "en": "Monsoon",
+   "ur": "برسات",
+   "art": "umbrella",
+   "use_en": "In the monsoon, it rains a lot. We splash in the puddles.",
+   "use_ur": "برسات میں خوب بارش ہوتی ہے۔ ہم پانی میں چھپ چھپ کرتے ہیں۔"
+  },
+  {
+   "id": "autumn",
+   "en": "Autumn",
+   "ur": "خزاں",
+   "art": "leaf",
+   "use_en": "In autumn, leaves turn yellow. They fall from the trees.",
+   "use_ur": "خزاں میں پتے پیلے ہو جاتے ہیں۔ وہ درختوں سے گر جاتے ہیں۔"
+  },
+  {
+   "id": "winter",
+   "en": "Winter",
+   "ur": "سردیاں",
+   "art": "quilt",
+   "use_en": "Winter is cold. We sleep under a warm quilt.",
+   "use_ur": "سردیوں میں ٹھنڈ ہوتی ہے۔ ہم گرم رضائی اوڑھ کر سوتے ہیں۔"
+  }
+ ],
+ "opposites": [
+  {
+   "id": "big_small",
+   "a": {
+    "en": "big",
+    "ur": "بڑا",
+    "art": "elephant",
+    "fx": null
+   },
+   "b": {
+    "en": "small",
+    "ur": "چھوٹا",
+    "art": "mouse",
+    "fx": null
+   }
+  },
+  {
+   "id": "tall_short",
+   "a": {
+    "en": "tall",
+    "ur": "اونچا",
+    "art": "tree",
+    "fx": null
+   },
+   "b": {
+    "en": "short",
+    "ur": "نیچا",
+    "art": "flower",
+    "fx": null
+   }
+  },
+  {
+   "id": "long_short",
+   "a": {
+    "en": "long",
+    "ur": "لمبا",
+    "art": "train",
+    "fx": null
+   },
+   "b": {
+    "en": "short",
+    "ur": "چھوٹا",
+    "art": "car",
+    "fx": null
+   }
+  },
+  {
+   "id": "hot_cold",
+   "a": {
+    "en": "hot",
+    "ur": "گرم",
+    "art": "fire",
+    "fx": null
+   },
+   "b": {
+    "en": "cold",
+    "ur": "ٹھنڈا",
+    "art": "icecream",
+    "fx": null
+   }
+  },
+  {
+   "id": "up_down",
+   "a": {
+    "en": "up",
+    "ur": "اوپر",
+    "art": "balloon",
+    "fx": "high"
+   },
+   "b": {
+    "en": "down",
+    "ur": "نیچے",
+    "art": "balloon",
+    "fx": "low"
+   }
+  },
+  {
+   "id": "in_out",
+   "a": {
+    "en": "in",
+    "ur": "اندر",
+    "art": "house",
+    "fx": null
+   },
+   "b": {
+    "en": "out",
+    "ur": "باہر",
+    "art": "tree",
+    "fx": null
+   }
+  },
+  {
+   "id": "open_closed",
+   "a": {
+    "en": "open",
+    "ur": "کھلا",
+    "art": "box",
+    "fx": null
+   },
+   "b": {
+    "en": "closed",
+    "ur": "بند",
+    "art": "gift",
+    "fx": null
+   }
+  },
+  {
+   "id": "full_empty",
+   "a": {
+    "en": "full",
+    "ur": "بھرا ہوا",
+    "art": "milk",
+    "fx": null
+   },
+   "b": {
+    "en": "empty",
+    "ur": "خالی",
+    "art": "cup",
+    "fx": null
+   }
+  },
+  {
+   "id": "fast_slow",
+   "a": {
+    "en": "fast",
+    "ur": "تیز",
+    "art": "rabbit",
+    "fx": null
+   },
+   "b": {
+    "en": "slow",
+    "ur": "آہستہ",
+    "art": "turtle",
+    "fx": null
+   }
+  },
+  {
+   "id": "day_night",
+   "a": {
+    "en": "day",
+    "ur": "دن",
+    "art": "sun",
+    "fx": null
+   },
+   "b": {
+    "en": "night",
+    "ur": "رات",
+    "art": "moon",
+    "fx": null
+   }
+  },
+  {
+   "id": "wet_dry",
+   "a": {
+    "en": "wet",
+    "ur": "گیلا",
+    "art": "rain",
+    "fx": null
+   },
+   "b": {
+    "en": "dry",
+    "ur": "سوکھا",
+    "art": "towel",
+    "fx": null
+   }
+  },
+  {
+   "id": "heavy_light",
+   "a": {
+    "en": "heavy",
+    "ur": "بھاری",
+    "art": "watermelon",
+    "fx": null
+   },
+   "b": {
+    "en": "light",
+    "ur": "ہلکا",
+    "art": "balloon",
+    "fx": null
+   }
+  },
+  {
+   "id": "many_one",
+   "a": {
+    "en": "many",
+    "ur": "بہت سارے",
+    "art": "star",
+    "fx": "many"
+   },
+   "b": {
+    "en": "one",
+    "ur": "ایک",
+    "art": "star",
+    "fx": "one"
+   }
+  },
+  {
+   "id": "left_right",
+   "a": {
+    "en": "left",
+    "ur": "بایاں",
+    "art": "car",
+    "fx": null
+   },
+   "b": {
+    "en": "right",
+    "ur": "دایاں",
+    "art": "car",
+    "fx": "flip"
+   }
+  },
+  {
+   "id": "bright_dark",
+   "a": {
+    "en": "bright",
+    "ur": "روشن",
+    "art": "lamp",
+    "fx": null
+   },
+   "b": {
+    "en": "dark",
+    "ur": "اندھیرا",
+    "art": "lamp",
+    "fx": "dark"
+   }
+  },
+  {
+   "id": "sweet_sour",
+   "a": {
+    "en": "sweet",
+    "ur": "میٹھا",
+    "art": "honey",
+    "fx": null
+   },
+   "b": {
+    "en": "sour",
+    "ur": "کھٹا",
+    "art": "lemon",
+    "fx": null
+   }
+  },
+  {
+   "id": "soft_hard",
+   "a": {
+    "en": "soft",
+    "ur": "نرم",
+    "art": "quilt",
+    "fx": null
+   },
+   "b": {
+    "en": "hard",
+    "ur": "سخت",
+    "art": "coconut",
+    "fx": null
+   }
+  },
+  {
+   "id": "straight_crooked",
+   "a": {
+    "en": "straight",
+    "ur": "سیدھا",
+    "art": "vase",
+    "fx": null
+   },
+   "b": {
+    "en": "crooked",
+    "ur": "ٹیڑھا",
+    "art": "vase",
+    "fx": "tilt"
+   }
+  },
+  {
+   "id": "near_far",
+   "a": {
+    "en": "near",
+    "ur": "قریب",
+    "art": "tree",
+    "fx": "big"
+   },
+   "b": {
+    "en": "far",
+    "ur": "دور",
+    "art": "tree",
+    "fx": "small"
+   }
+  },
+  {
+   "id": "on_off",
+   "a": {
+    "en": "on",
+    "ur": "چالو",
+    "art": "it_tv",
+    "fx": null
+   },
+   "b": {
+    "en": "off",
+    "ur": "بند",
+    "art": "it_tv",
+    "fx": "dark"
+   }
+  },
+  {
+   "id": "wild_tame",
+   "a": {
+    "en": "wild",
+    "ur": "جنگلی",
+    "art": "lion",
+    "fx": null
+   },
+   "b": {
+    "en": "tame",
+    "ur": "پالتو",
+    "art": "cat",
+    "fx": null
+   }
+  },
+  {
+   "id": "clean_dirty",
+   "a": {
+    "en": "clean",
+    "ur": "صاف",
+    "art": "soap",
+    "fx": null
+   },
+   "b": {
+    "en": "dirty",
+    "ur": "گندا",
+    "art": "bin",
+    "fx": null
+   }
+  },
+  {
+   "id": "happy_sad",
+   "a": {
+    "en": "happy",
+    "ur": "خوش",
+    "art": "flower",
+    "fx": null
+   },
+   "b": {
+    "en": "sad",
+    "ur": "اداس",
+    "art": "flower",
+    "fx": "tilt"
+   }
+  },
+  {
+   "id": "rough_smooth",
+   "a": {
+    "en": "rough",
+    "ur": "کھردرا",
+    "art": "pineapple",
+    "fx": null
+   },
+   "b": {
+    "en": "smooth",
+    "ur": "چکنا",
+    "art": "apple",
+    "fx": null
+   }
+  },
+  {
+   "id": "thick_thin",
+   "a": {
+    "en": "thick",
+    "ur": "موٹا",
+    "art": "book",
+    "fx": null
+   },
+   "b": {
+    "en": "thin",
+    "ur": "پتلا",
+    "art": "envelope",
+    "fx": null
+   }
+  },
+  {
+   "id": "black_white",
+   "a": {
+    "en": "black",
+    "ur": "کالا",
+    "art": "crow",
+    "fx": null
+   },
+   "b": {
+    "en": "white",
+    "ur": "سفید",
+    "art": "dove",
+    "fx": null
+   }
+  },
+  {
+   "id": "loud_quiet",
+   "a": {
+    "en": "loud",
+    "ur": "اونچی آواز",
+    "art": "lion",
+    "fx": null
+   },
+   "b": {
+    "en": "quiet",
+    "ur": "دھیمی آواز",
+    "art": "butterfly",
+    "fx": null
+   }
+  },
+  {
+   "id": "summer_winter",
+   "a": {
+    "en": "summer",
+    "ur": "گرمیاں",
+    "art": "sun",
+    "fx": null
+   },
+   "b": {
+    "en": "winter",
+    "ur": "سردیاں",
+    "art": "snowflake",
+    "fx": null
+   }
+  },
+  {
+   "id": "awake_asleep",
+   "a": {
+    "en": "awake",
+    "ur": "جاگا ہوا",
+    "art": "cat",
+    "fx": null
+   },
+   "b": {
+    "en": "asleep",
+    "ur": "سویا ہوا",
+    "art": "bed",
+    "fx": null
+   }
+  },
+  {
+   "id": "float_sink",
+   "a": {
+    "en": "float",
+    "ur": "تیرنا",
+    "art": "duck",
+    "fx": "high"
+   },
+   "b": {
+    "en": "sink",
+    "ur": "ڈوبنا",
+    "art": "ring",
+    "fx": "low"
+   }
+  }
+ ],
+ "money": {
+  "pkr": [
+   {
+    "id": "pkr_coin_1",
+    "kind": "coin",
+    "value": 1,
+    "label": "Rs 1",
+    "en": "one rupee",
+    "ur": "ایک روپیہ",
+    "color": "#E9D49A"
+   },
+   {
+    "id": "pkr_coin_2",
+    "kind": "coin",
+    "value": 2,
+    "label": "Rs 2",
+    "en": "two rupees",
+    "ur": "دو روپے",
+    "color": "#DCDCDC"
+   },
+   {
+    "id": "pkr_coin_5",
+    "kind": "coin",
+    "value": 5,
+    "label": "Rs 5",
+    "en": "five rupees",
+    "ur": "پانچ روپے",
+    "color": "#EAD7A4"
+   },
+   {
+    "id": "pkr_coin_10",
+    "kind": "coin",
+    "value": 10,
+    "label": "Rs 10",
+    "en": "ten rupees",
+    "ur": "دس روپے",
+    "color": "#E2CFA0"
+   },
+   {
+    "id": "pkr_note_10",
+    "kind": "note",
+    "value": 10,
+    "label": "Rs 10",
+    "en": "ten rupees",
+    "ur": "دس روپے",
+    "color": "#B8E3C2"
+   },
+   {
+    "id": "pkr_note_20",
+    "kind": "note",
+    "value": 20,
+    "label": "Rs 20",
+    "en": "twenty rupees",
+    "ur": "بیس روپے",
+    "color": "#F6CDA6"
+   },
+   {
+    "id": "pkr_note_50",
+    "kind": "note",
+    "value": 50,
+    "label": "Rs 50",
+    "en": "fifty rupees",
+    "ur": "پچاس روپے",
+    "color": "#D6BEF2"
+   },
+   {
+    "id": "pkr_note_100",
+    "kind": "note",
+    "value": 100,
+    "label": "Rs 100",
+    "en": "one hundred rupees",
+    "ur": "سو روپے",
+    "color": "#F6B5B5"
+   },
+   {
+    "id": "pkr_note_500",
+    "kind": "note",
+    "value": 500,
+    "label": "Rs 500",
+    "en": "five hundred rupees",
+    "ur": "پانچ سو روپے",
+    "color": "#C8E4A8"
+   },
+   {
+    "id": "pkr_note_1000",
+    "kind": "note",
+    "value": 1000,
+    "label": "Rs 1000",
+    "en": "one thousand rupees",
+    "ur": "ایک ہزار روپے",
+    "color": "#AFCBF4"
+   },
+   {
+    "id": "pkr_note_5000",
+    "kind": "note",
+    "value": 5000,
+    "label": "Rs 5000",
+    "en": "five thousand rupees",
+    "ur": "پانچ ہزار روپے",
+    "color": "#F4DFA2"
+   }
+  ],
+  "gbp": [
+   {
+    "id": "gbp_coin_1p",
+    "kind": "coin",
+    "value": 1,
+    "label": "1p",
+    "en": "one penny",
+    "ur": "ایک پینس",
+    "color": "#E9BFA2"
+   },
+   {
+    "id": "gbp_coin_2p",
+    "kind": "coin",
+    "value": 2,
+    "label": "2p",
+    "en": "two pence",
+    "ur": "دو پینس",
+    "color": "#E6B99A"
+   },
+   {
+    "id": "gbp_coin_5p",
+    "kind": "coin",
+    "value": 5,
+    "label": "5p",
+    "en": "five pence",
+    "ur": "پانچ پینس",
+    "color": "#DDE0E5"
+   },
+   {
+    "id": "gbp_coin_10p",
+    "kind": "coin",
+    "value": 10,
+    "label": "10p",
+    "en": "ten pence",
+    "ur": "دس پینس",
+    "color": "#D8DCE2"
+   },
+   {
+    "id": "gbp_coin_20p",
+    "kind": "coin",
+    "value": 20,
+    "label": "20p",
+    "en": "twenty pence",
+    "ur": "بیس پینس",
+    "color": "#E0E3E8"
+   },
+   {
+    "id": "gbp_coin_50p",
+    "kind": "coin",
+    "value": 50,
+    "label": "50p",
+    "en": "fifty pence",
+    "ur": "پچاس پینس",
+    "color": "#D5D9DF"
+   },
+   {
+    "id": "gbp_coin_1",
+    "kind": "coin",
+    "value": 100,
+    "label": "£1",
+    "en": "one pound",
+    "ur": "ایک پاؤنڈ",
+    "color": "#EFDCA4"
+   },
+   {
+    "id": "gbp_coin_2",
+    "kind": "coin",
+    "value": 200,
+    "label": "£2",
+    "en": "two pounds",
+    "ur": "دو پاؤنڈ",
+    "color": "#E6D6AC"
+   },
+   {
+    "id": "gbp_note_5",
+    "kind": "note",
+    "value": 500,
+    "label": "£5",
+    "en": "five pounds",
+    "ur": "پانچ پاؤنڈ",
+    "color": "#A9DDD8"
+   },
+   {
+    "id": "gbp_note_10",
+    "kind": "note",
+    "value": 1000,
+    "label": "£10",
+    "en": "ten pounds",
+    "ur": "دس پاؤنڈ",
+    "color": "#F6C9A0"
+   },
+   {
+    "id": "gbp_note_20",
+    "kind": "note",
+    "value": 2000,
+    "label": "£20",
+    "en": "twenty pounds",
+    "ur": "بیس پاؤنڈ",
+    "color": "#CFBBF0"
+   },
+   {
+    "id": "gbp_note_50",
+    "kind": "note",
+    "value": 5000,
+    "label": "£50",
+    "en": "fifty pounds",
+    "ur": "پچاس پاؤنڈ",
+    "color": "#F3ADAD"
+   }
+  ]
+ },
+ "words": {
+  "plus": {
+   "en": "plus",
+   "ur": "جمع"
+  },
+  "minus": {
+   "en": "take away",
+   "ur": "منفی"
+  },
+  "equals": {
+   "en": "makes",
+   "ur": "برابر"
+  },
+  "add_them": {
+   "en": "Put them together.",
+   "ur": "انہیں ملا دو۔"
+  },
+  "take_some_away": {
+   "en": "Take some away.",
+   "ur": "کچھ نکال دو۔"
+  },
+  "how_many_altogether": {
+   "en": "How many are there altogether?",
+   "ur": "کل کتنے ہیں؟"
+  },
+  "how_many_left": {
+   "en": "How many are left?",
+   "ur": "کتنے باقی بچے؟"
+  },
+  "count_them": {
+   "en": "Let us count them!",
+   "ur": "آؤ، انہیں گنیں!"
+  },
+  "count_the_money": {
+   "en": "Count the money.",
+   "ur": "پیسے گنو۔"
+  },
+  "how_much_money": {
+   "en": "How much money is this?",
+   "ur": "یہ کتنے پیسے ہیں؟"
+  },
+  "which_is_more": {
+   "en": "Which is more?",
+   "ur": "کون سا زیادہ ہے؟"
+  },
+  "which_is_less": {
+   "en": "Which is less?",
+   "ur": "کون سا کم ہے؟"
+  },
+  "pay_shopkeeper": {
+   "en": "Pay the shopkeeper.",
+   "ur": "دکان دار کو پیسے دو۔"
+  },
+  "how_much_change": {
+   "en": "How much change do we get back?",
+   "ur": "ہمیں کتنے پیسے واپس ملیں گے؟"
+  },
+  "what_time": {
+   "en": "What time is it?",
+   "ur": "کتنے بجے ہیں؟"
+  },
+  "what_day": {
+   "en": "What day is it today?",
+   "ur": "آج کون سا دن ہے؟"
+  },
+  "tap_answer": {
+   "en": "Tap the right answer.",
+   "ur": "صحیح جواب کو چھوؤ۔"
+  },
+  "well_done": {
+   "en": "Well done!",
+   "ur": "شاباش!"
+  },
+  "try_again": {
+   "en": "Try again.",
+   "ur": "پھر سے کوشش کرو۔"
+  },
+  "more": {
+   "en": "more",
+   "ur": "زیادہ"
+  },
+  "less": {
+   "en": "less",
+   "ur": "کم"
+  },
+  "same": {
+   "en": "the same",
+   "ur": "برابر برابر"
+  },
+  "total": {
+   "en": "total",
+   "ur": "کل"
+  },
+  "left": {
+   "en": "left",
+   "ur": "باقی"
+  },
+  "rupees": {
+   "en": "rupees",
+   "ur": "روپے"
+  },
+  "pence": {
+   "en": "pence",
+   "ur": "پینس"
+  },
+  "pounds": {
+   "en": "pounds",
+   "ur": "پاؤنڈ"
+  }
+ }
+}

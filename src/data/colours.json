@@ -1,0 +1,13 @@
+[
+  { "id": "red", "hex": "#E53935", "en": "red", "ur": "لال", "roman": "laal" },
+  { "id": "blue", "hex": "#1E88E5", "en": "blue", "ur": "نیلا", "roman": "neela" },
+  { "id": "yellow", "hex": "#FDD835", "en": "yellow", "ur": "پیلا", "roman": "peela" },
+  { "id": "green", "hex": "#43A047", "en": "green", "ur": "ہرا", "roman": "hara" },
+  { "id": "orange", "hex": "#FB8C00", "en": "orange", "ur": "نارنجی", "roman": "naaranji" },
+  { "id": "purple", "hex": "#8E24AA", "en": "purple", "ur": "جامنی", "roman": "jaamni" },
+  { "id": "pink", "hex": "#F48FB1", "en": "pink", "ur": "گلابی", "roman": "gulaabi" },
+  { "id": "brown", "hex": "#8D6E63", "en": "brown", "ur": "بھورا", "roman": "bhoora" },
+  { "id": "black", "hex": "#212121", "en": "black", "ur": "کالا", "roman": "kaala" },
+  { "id": "white", "hex": "#FFFFFF", "en": "white", "ur": "سفید", "roman": "safaid" },
+  { "id": "grey", "hex": "#9E9E9E", "en": "grey", "ur": "سرمئی", "roman": "surmai" }
+]

@@ -1,0 +1,1444 @@
+[
+ {
+  "id": "animals",
+  "en": "Animals",
+  "ur": "جانور",
+  "roman": "jaanwar",
+  "color": "#FFC9A8",
+  "items": [
+   {
+    "id": "cat",
+    "en": "cat",
+    "ur": "بلی",
+    "roman": "billi",
+    "art": "cat",
+    "sound_en": "meow"
+   },
+   {
+    "id": "dog",
+    "en": "dog",
+    "ur": "کتا",
+    "roman": "kutta",
+    "art": "dog",
+    "sound_en": "woof woof"
+   },
+   {
+    "id": "cow",
+    "en": "cow",
+    "ur": "گائے",
+    "roman": "gaaye",
+    "art": "cow",
+    "sound_en": "moo"
+   },
+   {
+    "id": "goat",
+    "en": "goat",
+    "ur": "بکری",
+    "roman": "bakri",
+    "art": "goat",
+    "sound_en": "maa"
+   },
+   {
+    "id": "sheep",
+    "en": "sheep",
+    "ur": "بھیڑ",
+    "roman": "bher",
+    "art": "sheep",
+    "sound_en": "baa"
+   },
+   {
+    "id": "horse",
+    "en": "horse",
+    "ur": "گھوڑا",
+    "roman": "ghora",
+    "art": "horse",
+    "sound_en": "neigh"
+   },
+   {
+    "id": "ox",
+    "en": "ox",
+    "ur": "بیل",
+    "roman": "bail",
+    "art": "ox",
+    "sound_en": "moo"
+   },
+   {
+    "id": "camel",
+    "en": "camel",
+    "ur": "اونٹ",
+    "roman": "oont",
+    "art": "camel"
+   },
+   {
+    "id": "yak",
+    "en": "yak",
+    "ur": "یاک",
+    "roman": "yaak",
+    "art": "yak"
+   },
+   {
+    "id": "hen",
+    "en": "hen",
+    "ur": "مرغی",
+    "roman": "murghi",
+    "art": "hen",
+    "sound_en": "cluck cluck"
+   },
+   {
+    "id": "duck",
+    "en": "duck",
+    "ur": "بطخ",
+    "roman": "batakh",
+    "art": "duck",
+    "sound_en": "quack quack"
+   },
+   {
+    "id": "bird",
+    "en": "bird",
+    "ur": "چڑیا",
+    "roman": "chiriya",
+    "art": "bird",
+    "sound_en": "tweet tweet"
+   },
+   {
+    "id": "crow",
+    "en": "crow",
+    "ur": "کوا",
+    "roman": "kawwa",
+    "art": "crow",
+    "sound_en": "caw caw"
+   },
+   {
+    "id": "parrot",
+    "en": "parrot",
+    "ur": "طوطا",
+    "roman": "tota",
+    "art": "parrot",
+    "sound_en": "squawk"
+   },
+   {
+    "id": "owl",
+    "en": "owl",
+    "ur": "الو",
+    "roman": "ullu",
+    "art": "owl",
+    "sound_en": "hoo hoo"
+   },
+   {
+    "id": "dove",
+    "en": "dove",
+    "ur": "فاختہ",
+    "roman": "faakhta",
+    "art": "dove",
+    "sound_en": "coo coo"
+   },
+   {
+    "id": "peacock",
+    "en": "peacock",
+    "ur": "مور",
+    "roman": "mor",
+    "art": "peacock"
+   },
+   {
+    "id": "rabbit",
+    "en": "rabbit",
+    "ur": "خرگوش",
+    "roman": "khargosh",
+    "art": "rabbit"
+   },
+   {
+    "id": "mouse",
+    "en": "mouse",
+    "ur": "چوہا",
+    "roman": "chooha",
+    "art": "mouse",
+    "sound_en": "squeak"
+   },
+   {
+    "id": "lion",
+    "en": "lion",
+    "ur": "شیر",
+    "roman": "sher",
+    "art": "lion",
+    "sound_en": "roar"
+   },
+   {
+    "id": "tiger",
+    "en": "tiger",
+    "ur": "باگھ",
+    "roman": "baagh",
+    "art": "tiger",
+    "sound_en": "grrr"
+   },
+   {
+    "id": "elephant",
+    "en": "elephant",
+    "ur": "ہاتھی",
+    "roman": "haathi",
+    "art": "elephant",
+    "sound_en": "toot toot"
+   },
+   {
+    "id": "monkey",
+    "en": "monkey",
+    "ur": "بندر",
+    "roman": "bandar",
+    "art": "monkey",
+    "sound_en": "ooh ooh aah aah"
+   },
+   {
+    "id": "bear",
+    "en": "bear",
+    "ur": "ریچھ",
+    "roman": "reechh",
+    "art": "bear",
+    "sound_en": "grrr"
+   },
+   {
+    "id": "giraffe",
+    "en": "giraffe",
+    "ur": "زرافہ",
+    "roman": "zaraafa",
+    "art": "giraffe"
+   },
+   {
+    "id": "zebra",
+    "en": "zebra",
+    "ur": "زیبرا",
+    "roman": "zebra",
+    "art": "zebra"
+   },
+   {
+    "id": "deer",
+    "en": "deer",
+    "ur": "ہرن",
+    "roman": "hiran",
+    "art": "deer"
+   },
+   {
+    "id": "fox",
+    "en": "fox",
+    "ur": "لومڑی",
+    "roman": "lomri",
+    "art": "fox"
+   },
+   {
+    "id": "wolf",
+    "en": "wolf",
+    "ur": "بھیڑیا",
+    "roman": "bheriya",
+    "art": "wolf",
+    "sound_en": "awoo"
+   },
+   {
+    "id": "frog",
+    "en": "frog",
+    "ur": "مینڈک",
+    "roman": "meindak",
+    "art": "frog",
+    "sound_en": "ribbit"
+   },
+   {
+    "id": "turtle",
+    "en": "turtle",
+    "ur": "کچھوا",
+    "roman": "kachhwa",
+    "art": "turtle"
+   },
+   {
+    "id": "snake",
+    "en": "snake",
+    "ur": "سانپ",
+    "roman": "saanp",
+    "art": "snake",
+    "sound_en": "hiss"
+   },
+   {
+    "id": "fish",
+    "en": "fish",
+    "ur": "مچھلی",
+    "roman": "machhli",
+    "art": "fish",
+    "sound_en": "blub blub"
+   },
+   {
+    "id": "whale",
+    "en": "whale",
+    "ur": "وہیل مچھلی",
+    "roman": "whale machhli",
+    "art": "whale"
+   },
+   {
+    "id": "butterfly",
+    "en": "butterfly",
+    "ur": "تتلی",
+    "roman": "titli",
+    "art": "butterfly"
+   },
+   {
+    "id": "bee",
+    "en": "bee",
+    "ur": "شہد کی مکھی",
+    "roman": "shehad ki makkhi",
+    "art": "bee",
+    "sound_en": "buzz"
+   },
+   {
+    "id": "ant",
+    "en": "ant",
+    "ur": "چیونٹی",
+    "roman": "chyoonti",
+    "art": "ant"
+   },
+   {
+    "id": "spider",
+    "en": "spider",
+    "ur": "مکڑی",
+    "roman": "makri",
+    "art": "spider"
+   },
+   {
+    "id": "grasshopper",
+    "en": "grasshopper",
+    "ur": "ٹڈا",
+    "roman": "tidda",
+    "art": "grasshopper"
+   }
+  ]
+ },
+ {
+  "id": "fruits",
+  "en": "Fruits",
+  "ur": "پھل",
+  "roman": "phal",
+  "color": "#FFD966",
+  "items": [
+   {
+    "id": "apple",
+    "en": "apple",
+    "ur": "سیب",
+    "roman": "saib",
+    "art": "apple"
+   },
+   {
+    "id": "banana",
+    "en": "banana",
+    "ur": "کیلا",
+    "roman": "kela",
+    "art": "banana"
+   },
+   {
+    "id": "mango",
+    "en": "mango",
+    "ur": "آم",
+    "roman": "aam",
+    "art": "mango"
+   },
+   {
+    "id": "orange",
+    "en": "orange",
+    "ur": "مالٹا",
+    "roman": "maalta",
+    "art": "orange"
+   },
+   {
+    "id": "grapes",
+    "en": "grapes",
+    "ur": "انگور",
+    "roman": "angoor",
+    "art": "grapes"
+   },
+   {
+    "id": "strawberry",
+    "en": "strawberry",
+    "ur": "اسٹرابیری",
+    "roman": "strawberry",
+    "art": "strawberry"
+   },
+   {
+    "id": "watermelon",
+    "en": "watermelon",
+    "ur": "تربوز",
+    "roman": "tarbooz",
+    "art": "watermelon"
+   },
+   {
+    "id": "pineapple",
+    "en": "pineapple",
+    "ur": "انناس",
+    "roman": "ananaas",
+    "art": "pineapple"
+   },
+   {
+    "id": "pear",
+    "en": "pear",
+    "ur": "ناشپاتی",
+    "roman": "naashpaati",
+    "art": "pear"
+   },
+   {
+    "id": "cherry",
+    "en": "cherry",
+    "ur": "چیری",
+    "roman": "cheri",
+    "art": "cherry"
+   },
+   {
+    "id": "lemon",
+    "en": "lemon",
+    "ur": "لیموں",
+    "roman": "leemoon",
+    "art": "lemon"
+   },
+   {
+    "id": "pomegranate",
+    "en": "pomegranate",
+    "ur": "انار",
+    "roman": "anaar",
+    "art": "pomegranate"
+   },
+   {
+    "id": "coconut",
+    "en": "coconut",
+    "ur": "ناریل",
+    "roman": "naariyal",
+    "art": "coconut"
+   }
+  ]
+ },
+ {
+  "id": "vegetables",
+  "en": "Vegetables",
+  "ur": "سبزیاں",
+  "roman": "sabziyaan",
+  "color": "#7ED67A",
+  "items": [
+   {
+    "id": "carrot",
+    "en": "carrot",
+    "ur": "گاجر",
+    "roman": "gaajar",
+    "art": "carrot"
+   },
+   {
+    "id": "potato",
+    "en": "potato",
+    "ur": "آلو",
+    "roman": "aaloo",
+    "art": "potato"
+   },
+   {
+    "id": "tomato",
+    "en": "tomato",
+    "ur": "ٹماٹر",
+    "roman": "tamaatar",
+    "art": "tomato"
+   },
+   {
+    "id": "onion",
+    "en": "onion",
+    "ur": "پیاز",
+    "roman": "pyaaz",
+    "art": "onion"
+   },
+   {
+    "id": "peas",
+    "en": "peas",
+    "ur": "مٹر",
+    "roman": "matar",
+    "art": "peas"
+   },
+   {
+    "id": "corn",
+    "en": "corn",
+    "ur": "مکئی",
+    "roman": "makai",
+    "art": "corn"
+   },
+   {
+    "id": "cucumber",
+    "en": "cucumber",
+    "ur": "کھیرا",
+    "roman": "kheera",
+    "art": "cucumber"
+   },
+   {
+    "id": "pumpkin",
+    "en": "pumpkin",
+    "ur": "کدو",
+    "roman": "kaddu",
+    "art": "pumpkin"
+   }
+  ]
+ },
+ {
+  "id": "food",
+  "en": "Food",
+  "ur": "کھانا",
+  "roman": "khaana",
+  "color": "#FF8A80",
+  "items": [
+   {
+    "id": "egg",
+    "en": "egg",
+    "ur": "انڈا",
+    "roman": "anda",
+    "art": "egg"
+   },
+   {
+    "id": "milk",
+    "en": "milk",
+    "ur": "دودھ",
+    "roman": "doodh",
+    "art": "milk"
+   },
+   {
+    "id": "bread",
+    "en": "bread",
+    "ur": "ڈبل روٹی",
+    "roman": "double roti",
+    "art": "bread"
+   },
+   {
+    "id": "rice",
+    "en": "rice",
+    "ur": "چاول",
+    "roman": "chaawal",
+    "art": "rice"
+   },
+   {
+    "id": "honey",
+    "en": "honey",
+    "ur": "شہد",
+    "roman": "shehad",
+    "art": "honey"
+   },
+   {
+    "id": "jam",
+    "en": "jam",
+    "ur": "جیم",
+    "roman": "jaim",
+    "art": "jam"
+   },
+   {
+    "id": "cake",
+    "en": "cake",
+    "ur": "کیک",
+    "roman": "cake",
+    "art": "cake"
+   },
+   {
+    "id": "icecream",
+    "en": "ice cream",
+    "ur": "آئس کریم",
+    "roman": "ice cream",
+    "art": "icecream"
+   }
+  ]
+ },
+ {
+  "id": "vehicles",
+  "en": "Vehicles",
+  "ur": "سواریاں",
+  "roman": "sawaariyaan",
+  "color": "#7EC8F2",
+  "items": [
+   {
+    "id": "car",
+    "en": "car",
+    "ur": "گاڑی",
+    "roman": "gaari",
+    "art": "car",
+    "sound_en": "beep beep"
+   },
+   {
+    "id": "bus",
+    "en": "bus",
+    "ur": "بس",
+    "roman": "bas",
+    "art": "bus"
+   },
+   {
+    "id": "van",
+    "en": "van",
+    "ur": "وین",
+    "roman": "vain",
+    "art": "van"
+   },
+   {
+    "id": "truck",
+    "en": "truck",
+    "ur": "ٹرک",
+    "roman": "truck",
+    "art": "truck"
+   },
+   {
+    "id": "rickshaw",
+    "en": "rickshaw",
+    "ur": "رکشہ",
+    "roman": "rickshaw",
+    "art": "rickshaw"
+   },
+   {
+    "id": "bicycle",
+    "en": "bicycle",
+    "ur": "سائیکل",
+    "roman": "saaikil",
+    "art": "bicycle",
+    "sound_en": "ring ring"
+   },
+   {
+    "id": "train",
+    "en": "train",
+    "ur": "ریل گاڑی",
+    "roman": "rail gaari",
+    "art": "train",
+    "sound_en": "choo choo"
+   },
+   {
+    "id": "plane",
+    "en": "aeroplane",
+    "ur": "ہوائی جہاز",
+    "roman": "hawaai jahaaz",
+    "art": "plane"
+   },
+   {
+    "id": "helicopter",
+    "en": "helicopter",
+    "ur": "ہیلی کاپٹر",
+    "roman": "helicopter",
+    "art": "helicopter"
+   },
+   {
+    "id": "rocket",
+    "en": "rocket",
+    "ur": "راکٹ",
+    "roman": "raket",
+    "art": "rocket"
+   },
+   {
+    "id": "boat",
+    "en": "boat",
+    "ur": "کشتی",
+    "roman": "kashti",
+    "art": "boat"
+   },
+   {
+    "id": "ship",
+    "en": "ship",
+    "ur": "بحری جہاز",
+    "roman": "behri jahaaz",
+    "art": "ship"
+   }
+  ]
+ },
+ {
+  "id": "body",
+  "en": "My Body",
+  "ur": "میرا جسم",
+  "roman": "mera jism",
+  "color": "#C7B3F5",
+  "items": [
+   {
+    "id": "head",
+    "en": "head",
+    "ur": "سر",
+    "roman": "sar",
+    "art": "body_head",
+    "use_en": "My head holds my brain. My eyes, ears, nose and mouth are on my head.",
+    "use_ur": "میرے سر کے اندر دماغ ہے، اور آنکھیں، کان، ناک اور منہ سر پر ہیں۔"
+   },
+   {
+    "id": "hair",
+    "en": "hair",
+    "ur": "بال",
+    "roman": "baal",
+    "art": "hair",
+    "use_en": "Hair keeps my head warm and safe from the sun.",
+    "use_ur": "بال سر کو گرم رکھتے ہیں اور دھوپ سے بچاتے ہیں۔"
+   },
+   {
+    "id": "forehead",
+    "en": "forehead",
+    "ur": "ماتھا",
+    "roman": "maatha",
+    "art": "body_forehead",
+    "use_en": "My forehead is above my eyes. Ammi touches it to check if I have a fever.",
+    "use_ur": "ماتھا آنکھوں کے اوپر ہوتا ہے۔ بخار ہو تو امی ماتھا چھو کر دیکھتی ہیں۔"
+   },
+   {
+    "id": "face",
+    "en": "face",
+    "ur": "چہرہ",
+    "roman": "chehra",
+    "art": "body_face",
+    "use_en": "My face shows how I feel, happy or sad.",
+    "use_ur": "چہرے سے پتا چلتا ہے کہ ہم خوش ہیں یا اداس۔"
+   },
+   {
+    "id": "eyebrows",
+    "en": "eyebrows",
+    "ur": "بھنویں",
+    "roman": "bhanwein",
+    "art": "body_eyebrow",
+    "use_en": "Eyebrows stop sweat and rain from going into my eyes.",
+    "use_ur": "بھنویں پسینے اور بارش کو آنکھوں میں جانے سے روکتی ہیں۔"
+   },
+   {
+    "id": "eye",
+    "en": "eye",
+    "ur": "آنکھ",
+    "roman": "aankh",
+    "art": "eye",
+    "use_en": "We see with our eyes.",
+    "use_ur": "ہم آنکھوں سے دیکھتے ہیں۔"
+   },
+   {
+    "id": "ear",
+    "en": "ear",
+    "ur": "کان",
+    "roman": "kaan",
+    "art": "ear",
+    "use_en": "We hear with our ears.",
+    "use_ur": "ہم کانوں سے سنتے ہیں۔"
+   },
+   {
+    "id": "nose",
+    "en": "nose",
+    "ur": "ناک",
+    "roman": "naak",
+    "art": "nose",
+    "use_en": "We smell and breathe with our nose.",
+    "use_ur": "ہم ناک سے سونگھتے اور سانس لیتے ہیں۔"
+   },
+   {
+    "id": "cheek",
+    "en": "cheek",
+    "ur": "گال",
+    "roman": "gaal",
+    "art": "body_cheek",
+    "use_en": "Cheeks help me chew my food and smile.",
+    "use_ur": "گال کھانا چبانے اور مسکرانے میں مدد کرتے ہیں۔"
+   },
+   {
+    "id": "mouth",
+    "en": "mouth",
+    "ur": "منہ",
+    "roman": "munh",
+    "art": "mouth",
+    "use_en": "We eat, talk and smile with our mouth.",
+    "use_ur": "ہم منہ سے کھاتے، بولتے اور مسکراتے ہیں۔"
+   },
+   {
+    "id": "lips",
+    "en": "lips",
+    "ur": "ہونٹ",
+    "roman": "hont",
+    "art": "body_lips",
+    "use_en": "Lips help me talk, eat and blow bubbles.",
+    "use_ur": "ہونٹ بولنے، کھانے اور غبارہ پھلانے میں مدد کرتے ہیں۔"
+   },
+   {
+    "id": "tooth",
+    "en": "tooth",
+    "ur": "دانت",
+    "roman": "daant",
+    "art": "tooth",
+    "use_en": "We bite and chew our food with our teeth.",
+    "use_ur": "ہم دانتوں سے کھانا کاٹتے اور چباتے ہیں۔"
+   },
+   {
+    "id": "tongue",
+    "en": "tongue",
+    "ur": "زبان",
+    "roman": "zabaan",
+    "art": "body_tongue",
+    "use_en": "We taste our food and talk with our tongue.",
+    "use_ur": "ہم زبان سے ذائقہ چکھتے اور بات کرتے ہیں۔"
+   },
+   {
+    "id": "chin",
+    "en": "chin",
+    "ur": "ٹھوڑی",
+    "roman": "thori",
+    "art": "body_chin",
+    "use_en": "My chin is at the bottom of my face.",
+    "use_ur": "ٹھوڑی چہرے کے سب سے نیچے ہوتی ہے۔"
+   },
+   {
+    "id": "neck",
+    "en": "neck",
+    "ur": "گردن",
+    "roman": "gardan",
+    "art": "body_neck",
+    "use_en": "My neck holds up my head and helps me turn it.",
+    "use_ur": "گردن سر کو سنبھالتی ہے اور اسے گھمانے میں مدد کرتی ہے۔"
+   },
+   {
+    "id": "shoulder",
+    "en": "shoulder",
+    "ur": "کندھا",
+    "roman": "kandha",
+    "art": "body_shoulder",
+    "use_en": "Shoulders help me move my arms and carry my school bag.",
+    "use_ur": "کندھے بازو ہلانے اور بستہ اٹھانے میں مدد کرتے ہیں۔"
+   },
+   {
+    "id": "arm",
+    "en": "arm",
+    "ur": "بازو",
+    "roman": "baazu",
+    "art": "body_arm",
+    "use_en": "Arms help me lift, carry and hug.",
+    "use_ur": "بازو اٹھانے، پکڑنے اور گلے ملنے میں مدد کرتے ہیں۔"
+   },
+   {
+    "id": "elbow",
+    "en": "elbow",
+    "ur": "کہنی",
+    "roman": "kohni",
+    "art": "body_elbow",
+    "use_en": "My elbow helps my arm bend.",
+    "use_ur": "کہنی بازو کو موڑنے میں مدد کرتی ہے۔"
+   },
+   {
+    "id": "hand",
+    "en": "hand",
+    "ur": "ہاتھ",
+    "roman": "haath",
+    "art": "hand",
+    "use_en": "We hold, write and wave with our hands.",
+    "use_ur": "ہم ہاتھوں سے پکڑتے، لکھتے اور ہاتھ ہلاتے ہیں۔"
+   },
+   {
+    "id": "finger",
+    "en": "finger",
+    "ur": "انگلی",
+    "roman": "ungli",
+    "art": "body_finger",
+    "use_en": "Fingers help me point, count and pick things up.",
+    "use_ur": "انگلیاں اشارہ کرنے، گننے اور چیزیں اٹھانے میں مدد کرتی ہیں۔"
+   },
+   {
+    "id": "thumb",
+    "en": "thumb",
+    "ur": "انگوٹھا",
+    "roman": "angootha",
+    "art": "body_thumb",
+    "use_en": "My thumb helps me hold things tight.",
+    "use_ur": "انگوٹھا چیزوں کو مضبوطی سے پکڑنے میں مدد کرتا ہے۔"
+   },
+   {
+    "id": "nail",
+    "en": "nail",
+    "ur": "ناخن",
+    "roman": "naakhun",
+    "art": "body_nail",
+    "use_en": "Nails protect the tips of my fingers and toes.",
+    "use_ur": "ناخن انگلیوں کے سروں کی حفاظت کرتے ہیں۔"
+   },
+   {
+    "id": "chest",
+    "en": "chest",
+    "ur": "سینہ",
+    "roman": "seena",
+    "art": "body_chest",
+    "use_en": "My heart and lungs are inside my chest.",
+    "use_ur": "سینے کے اندر دل اور پھیپھڑے ہوتے ہیں۔"
+   },
+   {
+    "id": "tummy",
+    "en": "tummy",
+    "ur": "پیٹ",
+    "roman": "pait",
+    "art": "body_tummy",
+    "use_en": "The food I eat goes into my tummy.",
+    "use_ur": "جو کھانا ہم کھاتے ہیں وہ پیٹ میں جاتا ہے۔"
+   },
+   {
+    "id": "back",
+    "en": "back",
+    "ur": "کمر",
+    "roman": "kamar",
+    "art": "body_back",
+    "use_en": "My back helps me stand up straight.",
+    "use_ur": "کمر ہمیں سیدھا کھڑا ہونے میں مدد کرتی ہے۔"
+   },
+   {
+    "id": "leg",
+    "en": "leg",
+    "ur": "ٹانگ",
+    "roman": "taang",
+    "art": "body_leg",
+    "use_en": "Legs help me stand, walk, run and jump.",
+    "use_ur": "ٹانگیں کھڑے ہونے، چلنے، دوڑنے اور کودنے میں مدد کرتی ہیں۔"
+   },
+   {
+    "id": "knee",
+    "en": "knee",
+    "ur": "گھٹنا",
+    "roman": "ghutna",
+    "art": "body_knee",
+    "use_en": "My knee helps my leg bend.",
+    "use_ur": "گھٹنا ٹانگ کو موڑنے میں مدد کرتا ہے۔"
+   },
+   {
+    "id": "foot",
+    "en": "foot",
+    "ur": "پاؤں",
+    "roman": "paaon",
+    "art": "foot",
+    "use_en": "Feet help me stand and walk.",
+    "use_ur": "پاؤں کھڑے ہونے اور چلنے میں مدد کرتے ہیں۔"
+   },
+   {
+    "id": "toe",
+    "en": "toe",
+    "ur": "پاؤں کی انگلی",
+    "roman": "paaon ki ungli",
+    "art": "body_toe",
+    "use_en": "Toes help me keep my balance.",
+    "use_ur": "پاؤں کی انگلیاں توازن رکھنے میں مدد کرتی ہیں۔"
+   },
+   {
+    "id": "skin",
+    "en": "skin",
+    "ur": "جلد",
+    "roman": "jild",
+    "art": "body_skin",
+    "use_en": "Skin covers my whole body and keeps it safe.",
+    "use_ur": "جلد پورے جسم کو ڈھانپتی ہے اور اس کی حفاظت کرتی ہے۔"
+   },
+   {
+    "id": "brain",
+    "en": "brain",
+    "ur": "دماغ",
+    "roman": "dimaagh",
+    "art": "body_brain",
+    "use_en": "My brain helps me think, learn and remember.",
+    "use_ur": "دماغ سوچنے، سیکھنے اور یاد رکھنے میں مدد کرتا ہے۔",
+    "inside": true
+   },
+   {
+    "id": "heart",
+    "en": "heart",
+    "ur": "دل",
+    "roman": "dil",
+    "art": "body_heart",
+    "use_en": "My heart pumps blood all around my body.",
+    "use_ur": "دل پورے جسم میں خون پہنچاتا ہے۔",
+    "inside": true
+   },
+   {
+    "id": "lungs",
+    "en": "lungs",
+    "ur": "پھیپھڑے",
+    "roman": "phephray",
+    "art": "body_lungs",
+    "use_en": "My lungs help me breathe in fresh air.",
+    "use_ur": "پھیپھڑے تازہ ہوا میں سانس لینے میں مدد کرتے ہیں۔",
+    "inside": true
+   },
+   {
+    "id": "stomach",
+    "en": "stomach",
+    "ur": "معدہ",
+    "roman": "maeda",
+    "art": "body_stomach",
+    "use_en": "My stomach breaks down food to give me energy.",
+    "use_ur": "معدہ کھانا ہضم کر کے ہمیں طاقت دیتا ہے۔",
+    "inside": true
+   },
+   {
+    "id": "bones",
+    "en": "bones",
+    "ur": "ہڈیاں",
+    "roman": "haddiyan",
+    "art": "body_bones",
+    "use_en": "Bones make my body strong and give it its shape.",
+    "use_ur": "ہڈیاں جسم کو مضبوط بناتی ہیں اور اسے شکل دیتی ہیں۔",
+    "inside": true
+   }
+  ]
+ },
+ {
+  "id": "nature",
+  "en": "Nature",
+  "ur": "قدرت",
+  "roman": "qudrat",
+  "color": "#8FDCC2",
+  "items": [
+   {
+    "id": "sun",
+    "en": "sun",
+    "ur": "سورج",
+    "roman": "sooraj",
+    "art": "sun"
+   },
+   {
+    "id": "moon",
+    "en": "moon",
+    "ur": "چاند",
+    "roman": "chaand",
+    "art": "moon"
+   },
+   {
+    "id": "star",
+    "en": "star",
+    "ur": "ستارہ",
+    "roman": "sitaara",
+    "art": "star"
+   },
+   {
+    "id": "cloud",
+    "en": "cloud",
+    "ur": "بادل",
+    "roman": "baadal",
+    "art": "cloud"
+   },
+   {
+    "id": "rain",
+    "en": "rain",
+    "ur": "بارش",
+    "roman": "baarish",
+    "art": "rain"
+   },
+   {
+    "id": "rainbow",
+    "en": "rainbow",
+    "ur": "قوس قزح",
+    "roman": "qaus-e-qazah",
+    "art": "rainbow"
+   },
+   {
+    "id": "snowflake",
+    "en": "snowflake",
+    "ur": "برف کا گالا",
+    "roman": "baraf ka gaala",
+    "art": "snowflake"
+   },
+   {
+    "id": "tree",
+    "en": "tree",
+    "ur": "درخت",
+    "roman": "darakht",
+    "art": "tree"
+   },
+   {
+    "id": "flower",
+    "en": "flower",
+    "ur": "پھول",
+    "roman": "phool",
+    "art": "flower"
+   },
+   {
+    "id": "leaf",
+    "en": "leaf",
+    "ur": "پتا",
+    "roman": "patta",
+    "art": "leaf"
+   },
+   {
+    "id": "grass",
+    "en": "grass",
+    "ur": "گھاس",
+    "roman": "ghaas",
+    "art": "grass"
+   },
+   {
+    "id": "mountain",
+    "en": "mountain",
+    "ur": "پہاڑ",
+    "roman": "pahaar",
+    "art": "mountain"
+   },
+   {
+    "id": "river",
+    "en": "river",
+    "ur": "دریا",
+    "roman": "darya",
+    "art": "river"
+   },
+   {
+    "id": "water",
+    "en": "water",
+    "ur": "پانی",
+    "roman": "paani",
+    "art": "water"
+   },
+   {
+    "id": "fire",
+    "en": "fire",
+    "ur": "آگ",
+    "roman": "aag",
+    "art": "fire"
+   },
+   {
+    "id": "nest",
+    "en": "nest",
+    "ur": "گھونسلا",
+    "roman": "ghonsla",
+    "art": "nest"
+   },
+   {
+    "id": "web",
+    "en": "spider web",
+    "ur": "مکڑی کا جالا",
+    "roman": "makri ka jaala",
+    "art": "web"
+   }
+  ]
+ },
+ {
+  "id": "home",
+  "en": "At Home",
+  "ur": "گھر میں",
+  "roman": "ghar mein",
+  "color": "#F2D56B",
+  "items": [
+   {
+    "id": "house",
+    "en": "house",
+    "ur": "گھر",
+    "roman": "ghar",
+    "art": "house"
+   },
+   {
+    "id": "door",
+    "en": "door",
+    "ur": "دروازہ",
+    "roman": "darwaaza",
+    "art": "door"
+   },
+   {
+    "id": "bed",
+    "en": "bed",
+    "ur": "بستر",
+    "roman": "bistar",
+    "art": "bed"
+   },
+   {
+    "id": "quilt",
+    "en": "quilt",
+    "ur": "رضائی",
+    "roman": "razaai",
+    "art": "quilt"
+   },
+   {
+    "id": "chair",
+    "en": "chair",
+    "ur": "کرسی",
+    "roman": "kursi",
+    "art": "chair"
+   },
+   {
+    "id": "fan",
+    "en": "fan",
+    "ur": "پنکھا",
+    "roman": "pankha",
+    "art": "fan"
+   },
+   {
+    "id": "lamp",
+    "en": "lamp",
+    "ur": "لیمپ",
+    "roman": "laimp",
+    "art": "lamp"
+   },
+   {
+    "id": "clock",
+    "en": "clock",
+    "ur": "دیوار گھڑی",
+    "roman": "deewaar ghari",
+    "art": "clock"
+   },
+   {
+    "id": "watch",
+    "en": "watch",
+    "ur": "گھڑی",
+    "roman": "ghari",
+    "art": "watch"
+   },
+   {
+    "id": "bell",
+    "en": "bell",
+    "ur": "گھنٹی",
+    "roman": "ghanti",
+    "art": "bell"
+   },
+   {
+    "id": "key",
+    "en": "key",
+    "ur": "چابی",
+    "roman": "chaabi",
+    "art": "key"
+   },
+   {
+    "id": "vase",
+    "en": "vase",
+    "ur": "گلدان",
+    "roman": "guldaan",
+    "art": "vase"
+   },
+   {
+    "id": "umbrella",
+    "en": "umbrella",
+    "ur": "چھتری",
+    "roman": "chhatri",
+    "art": "umbrella"
+   },
+   {
+    "id": "bin",
+    "en": "bin",
+    "ur": "کوڑے دان",
+    "roman": "koore daan",
+    "art": "bin"
+   },
+   {
+    "id": "box",
+    "en": "box",
+    "ur": "ڈبہ",
+    "roman": "dabba",
+    "art": "box"
+   },
+   {
+    "id": "cup",
+    "en": "cup",
+    "ur": "پیالی",
+    "roman": "pyaali",
+    "art": "cup"
+   },
+   {
+    "id": "mug",
+    "en": "mug",
+    "ur": "مگ",
+    "roman": "mug",
+    "art": "mug"
+   },
+   {
+    "id": "jug",
+    "en": "jug",
+    "ur": "جگ",
+    "roman": "jug",
+    "art": "jug"
+   },
+   {
+    "id": "plate",
+    "en": "plate",
+    "ur": "پلیٹ",
+    "roman": "plate",
+    "art": "plate"
+   },
+   {
+    "id": "spoon",
+    "en": "spoon",
+    "ur": "چمچ",
+    "roman": "chamach",
+    "art": "spoon"
+   },
+   {
+    "id": "fork",
+    "en": "fork",
+    "ur": "کانٹا",
+    "roman": "kaanta",
+    "art": "fork"
+   },
+   {
+    "id": "soap",
+    "en": "soap",
+    "ur": "صابن",
+    "roman": "saabun",
+    "art": "soap"
+   },
+   {
+    "id": "toothbrush",
+    "en": "toothbrush",
+    "ur": "ٹوتھ برش",
+    "roman": "tooth brush",
+    "art": "toothbrush"
+   },
+   {
+    "id": "towel",
+    "en": "towel",
+    "ur": "تولیہ",
+    "roman": "tauliya",
+    "art": "towel"
+   },
+   {
+    "id": "comb",
+    "en": "comb",
+    "ur": "کنگھی",
+    "roman": "kanghi",
+    "art": "comb"
+   },
+   {
+    "id": "glasses",
+    "en": "glasses",
+    "ur": "عینک",
+    "roman": "ainak",
+    "art": "glasses"
+   },
+   {
+    "id": "shirt",
+    "en": "shirt",
+    "ur": "قمیص",
+    "roman": "qameez",
+    "art": "shirt"
+   },
+   {
+    "id": "sock",
+    "en": "sock",
+    "ur": "موزہ",
+    "roman": "moza",
+    "art": "sock"
+   },
+   {
+    "id": "shoe",
+    "en": "shoe",
+    "ur": "جوتا",
+    "roman": "joota",
+    "art": "shoe"
+   },
+   {
+    "id": "hat",
+    "en": "hat",
+    "ur": "ٹوپی",
+    "roman": "topi",
+    "art": "hat"
+   },
+   {
+    "id": "ring",
+    "en": "ring",
+    "ur": "انگوٹھی",
+    "roman": "angoothi",
+    "art": "ring"
+   },
+   {
+    "id": "zip",
+    "en": "zip",
+    "ur": "زپ",
+    "roman": "zip",
+    "art": "zip"
+   },
+   {
+    "id": "book",
+    "en": "book",
+    "ur": "کتاب",
+    "roman": "kitaab",
+    "art": "book"
+   },
+   {
+    "id": "bag",
+    "en": "school bag",
+    "ur": "بستہ",
+    "roman": "basta",
+    "art": "bag"
+   },
+   {
+    "id": "pen",
+    "en": "pen",
+    "ur": "قلم",
+    "roman": "qalam",
+    "art": "pen"
+   },
+   {
+    "id": "pencil",
+    "en": "pencil",
+    "ur": "پنسل",
+    "roman": "pensil",
+    "art": "pencil"
+   },
+   {
+    "id": "ink",
+    "en": "ink",
+    "ur": "سیاہی",
+    "roman": "siyaahi",
+    "art": "ink"
+   },
+   {
+    "id": "envelope",
+    "en": "envelope",
+    "ur": "لفافہ",
+    "roman": "lifaafa",
+    "art": "envelope"
+   },
+   {
+    "id": "gift",
+    "en": "gift",
+    "ur": "تحفہ",
+    "roman": "tohfa",
+    "art": "gift"
+   },
+   {
+    "id": "ball",
+    "en": "ball",
+    "ur": "گیند",
+    "roman": "gend",
+    "art": "ball"
+   },
+   {
+    "id": "bat",
+    "en": "bat",
+    "ur": "بلا",
+    "roman": "balla",
+    "art": "bat"
+   },
+   {
+    "id": "kite",
+    "en": "kite",
+    "ur": "پتنگ",
+    "roman": "patang",
+    "art": "kite"
+   },
+   {
+    "id": "balloon",
+    "en": "balloon",
+    "ur": "غبارہ",
+    "roman": "ghubaara",
+    "art": "balloon"
+   },
+   {
+    "id": "drum",
+    "en": "drum",
+    "ur": "ڈھول",
+    "roman": "dhol",
+    "art": "drum"
+   },
+   {
+    "id": "top",
+    "en": "spinning top",
+    "ur": "لٹو",
+    "roman": "lattu",
+    "art": "top"
+   },
+   {
+    "id": "yoyo",
+    "en": "yo-yo",
+    "ur": "یویو",
+    "roman": "yo-yo",
+    "art": "yoyo"
+   },
+   {
+    "id": "crown",
+    "en": "crown",
+    "ur": "تاج",
+    "roman": "taaj",
+    "art": "crown"
+   },
+   {
+    "id": "net",
+    "en": "net",
+    "ur": "جال",
+    "roman": "jaal",
+    "art": "net"
+   },
+   {
+    "id": "tent",
+    "en": "tent",
+    "ur": "خیمہ",
+    "roman": "khaima",
+    "art": "tent"
+   }
+  ]
+ }
+]

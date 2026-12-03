@@ -1,0 +1,42 @@
+{
+  "praise": [
+    { "en": "Shabash!", "ur": "شاباش!" },
+    { "en": "Well done!", "ur": "بہت خوب!" },
+    { "en": "You did it!", "ur": "آپ نے کر دکھایا!" },
+    { "en": "Great job!", "ur": "زبردست!" },
+    { "en": "Amazing!", "ur": "کمال کر دیا!" },
+    { "en": "That is right!", "ur": "بالکل ٹھیک!" },
+    { "en": "You are a superstar!", "ur": "آپ تو سپر اسٹار ہیں!" },
+    { "en": "MashaAllah, very good!", "ur": "ماشاءاللہ، بہت اچھے!" },
+    { "en": "Keep it up!", "ur": "ایسے ہی کرتے رہیں!" },
+    { "en": "You are so clever!", "ur": "آپ بہت ذہین ہیں!" }
+  ],
+  "try_again": [
+    { "en": "Try again!", "ur": "دوبارہ کوشش کریں!" },
+    { "en": "Almost! Have another go.", "ur": "بس تھوڑا سا رہ گیا! ایک بار پھر کوشش کریں۔" },
+    { "en": "Good try! Let us try once more.", "ur": "اچھی کوشش! چلیں ایک بار اور۔" },
+    { "en": "Oops! Try a different one.", "ur": "اوہو! کوئی اور چن کر دیکھیں۔" },
+    { "en": "You can do it!", "ur": "آپ کر سکتے ہیں!" },
+    { "en": "Take your time.", "ur": "آرام سے، کوئی جلدی نہیں۔" }
+  ],
+  "instructions": {
+    "tap_to_hear": { "en": "Tap a picture to hear it.", "ur": "تصویر کو چھو کر سنیں۔", "append": false },
+    "find": { "en": "Find the", "ur": "تلاش کریں", "append": true, "ur_word_first": true },
+    "match": { "en": "Match the pairs.", "ur": "جوڑے ملائیں۔", "append": false },
+    "trace": { "en": "Trace with your finger.", "ur": "انگلی سے لکیر پر چلیں۔", "append": false },
+    "colour": { "en": "Pick a colour, then tap the picture.", "ur": "رنگ چنیں، پھر تصویر کو چھوئیں۔", "append": false },
+    "count": { "en": "Count the", "ur": "گنیں", "append": true, "ur_word_first": true },
+    "memory": { "en": "Find the matching cards.", "ur": "ایک جیسے کارڈ ڈھونڈیں۔", "append": false },
+    "sort": { "en": "Put each one in the right group.", "ur": "ہر چیز کو صحیح گروپ میں رکھیں۔", "append": false },
+    "odd_one_out": { "en": "Which one is different?", "ur": "ان میں سے کون سا مختلف ہے؟", "append": false },
+    "listen": { "en": "Listen and tap.", "ur": "سنیں اور چھوئیں۔", "append": false }
+  },
+  "noor": {
+    "hello": { "en": "Hello! I am Noor. Let us learn together!", "ur": "السلام علیکم! میں نور ہوں۔ آئیں مل کر سیکھیں!" },
+    "welcome_back": { "en": "Welcome back, friend! I missed you.", "ur": "خوش آمدید، دوست! مجھے آپ کی یاد آ رہی تھی۔" },
+    "rest": { "en": "You played so well! Now it is time to rest your eyes.", "ur": "آپ بہت اچھا کھیلے! اب آنکھوں کو آرام دینے کا وقت ہے۔" },
+    "great_job": { "en": "Great job! I am so proud of you.", "ur": "زبردست! مجھے آپ پر فخر ہے۔" },
+    "lets_play": { "en": "Let us play!", "ur": "آئیں کھیلیں!" },
+    "pick_a_friend": { "en": "Pick a friend to play with.", "ur": "کھیلنے کے لیے ایک دوست چنیں۔" }
+  }
+}

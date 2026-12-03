@@ -1,0 +1,434 @@
+[
+ {
+  "id": "devices",
+  "en": "Devices",
+  "ur": "مشینیں",
+  "art": "it_laptop",
+  "color": "#7EC8F2",
+  "items": [
+   {
+    "id": "computer",
+    "en": "computer",
+    "ur": "کمپیوٹر",
+    "roman": "",
+    "art": "it_computer",
+    "use_en": "A computer helps us learn, write, draw and play.",
+    "use_ur": "کمپیوٹر سیکھنے، لکھنے، تصویر بنانے اور کھیلنے میں مدد کرتا ہے۔"
+   },
+   {
+    "id": "laptop",
+    "en": "laptop",
+    "ur": "لیپ ٹاپ",
+    "roman": "",
+    "art": "it_laptop",
+    "use_en": "A laptop is a computer we can fold and carry.",
+    "use_ur": "لیپ ٹاپ ایسا کمپیوٹر ہے جسے ہم بند کر کے ساتھ لے جا سکتے ہیں۔"
+   },
+   {
+    "id": "tablet",
+    "en": "tablet",
+    "ur": "ٹیبلٹ",
+    "roman": "",
+    "art": "it_tablet",
+    "use_en": "A tablet has a big touch screen. We touch it with our finger.",
+    "use_ur": "ٹیبلٹ کی بڑی ٹچ اسکرین ہوتی ہے۔ ہم اسے انگلی سے چھوتے ہیں۔"
+   },
+   {
+    "id": "phone",
+    "en": "mobile phone",
+    "ur": "موبائل فون",
+    "roman": "",
+    "art": "it_phone",
+    "use_en": "We use a phone to call and talk to people who are far away.",
+    "use_ur": "فون سے ہم دور رہنے والوں کو کال کرتے اور ان سے بات کرتے ہیں۔"
+   },
+   {
+    "id": "printer",
+    "en": "printer",
+    "ur": "پرنٹر",
+    "roman": "",
+    "art": "it_printer",
+    "use_en": "A printer puts pictures and words from the computer onto paper.",
+    "use_ur": "پرنٹر کمپیوٹر کی تصویریں اور الفاظ کاغذ پر چھاپتا ہے۔"
+   },
+   {
+    "id": "tv",
+    "en": "television",
+    "ur": "ٹی وی",
+    "roman": "",
+    "art": "it_tv",
+    "use_en": "A television shows programmes and videos.",
+    "use_ur": "ٹی وی پر پروگرام اور ویڈیوز دکھائی جاتی ہیں۔"
+   },
+   {
+    "id": "camera",
+    "en": "camera",
+    "ur": "کیمرا",
+    "roman": "",
+    "art": "it_camera",
+    "use_en": "A camera takes photos and videos.",
+    "use_ur": "کیمرے سے تصویریں اور ویڈیوز بنتی ہیں۔"
+   },
+   {
+    "id": "smartwatch",
+    "en": "smart watch",
+    "ur": "اسمارٹ واچ",
+    "roman": "",
+    "art": "it_smartwatch",
+    "use_en": "A smart watch tells the time and counts our steps.",
+    "use_ur": "اسمارٹ واچ وقت بتاتی ہے اور ہمارے قدم گنتی ہے۔"
+   },
+   {
+    "id": "robot",
+    "en": "robot",
+    "ur": "روبوٹ",
+    "roman": "",
+    "art": "it_robot",
+    "use_en": "A robot is a machine that does jobs people tell it to do.",
+    "use_ur": "روبوٹ ایک مشین ہے جو لوگوں کے بتائے ہوئے کام کرتی ہے۔"
+   },
+   {
+    "id": "controller",
+    "en": "game controller",
+    "ur": "گیم کنٹرولر",
+    "roman": "",
+    "art": "it_controller",
+    "use_en": "A game controller helps us play video games.",
+    "use_ur": "گیم کنٹرولر سے ہم ویڈیو گیمز کھیلتے ہیں۔"
+   }
+  ]
+ },
+ {
+  "id": "parts",
+  "en": "Computer Parts",
+  "ur": "کمپیوٹر کے حصے",
+  "art": "it_keyboard",
+  "color": "#FFD966",
+  "items": [
+   {
+    "id": "screen",
+    "en": "screen",
+    "ur": "اسکرین",
+    "roman": "",
+    "art": "it_screen",
+    "use_en": "The screen shows us words, pictures and videos.",
+    "use_ur": "اسکرین پر الفاظ، تصویریں اور ویڈیوز نظر آتی ہیں۔"
+   },
+   {
+    "id": "keyboard",
+    "en": "keyboard",
+    "ur": "کی بورڈ",
+    "roman": "",
+    "art": "it_keyboard",
+    "use_en": "We press the keys on the keyboard to type letters and numbers.",
+    "use_ur": "کی بورڈ کے بٹن دبا کر ہم حروف اور گنتی لکھتے ہیں۔"
+   },
+   {
+    "id": "mouse",
+    "en": "mouse",
+    "ur": "ماؤس",
+    "roman": "",
+    "art": "it_mouse",
+    "use_en": "We move the mouse to point and click on the screen.",
+    "use_ur": "ماؤس ہلا کر ہم اسکرین پر اشارہ کرتے اور کلک کرتے ہیں۔"
+   },
+   {
+    "id": "cpu",
+    "en": "CPU",
+    "ur": "سی پی یو",
+    "roman": "",
+    "art": "it_cpu",
+    "use_en": "The CPU is the brain of the computer. It does all the thinking.",
+    "use_ur": "سی پی یو کمپیوٹر کا دماغ ہے۔ سوچنے کا سارا کام یہی کرتا ہے۔"
+   },
+   {
+    "id": "speakers",
+    "en": "speakers",
+    "ur": "اسپیکر",
+    "roman": "",
+    "art": "it_speakers",
+    "use_en": "Speakers let us hear sounds from the computer.",
+    "use_ur": "اسپیکر سے ہم کمپیوٹر کی آوازیں سنتے ہیں۔"
+   },
+   {
+    "id": "headphones",
+    "en": "headphones",
+    "ur": "ہیڈ فون",
+    "roman": "",
+    "art": "it_headphones",
+    "use_en": "Headphones let us listen without disturbing others.",
+    "use_ur": "ہیڈ فون سے ہم دوسروں کو تنگ کیے بغیر سن سکتے ہیں۔"
+   },
+   {
+    "id": "mic",
+    "en": "microphone",
+    "ur": "مائیک",
+    "roman": "",
+    "art": "it_mic",
+    "use_en": "A microphone takes our voice into the computer.",
+    "use_ur": "مائیک ہماری آواز کمپیوٹر تک پہنچاتا ہے۔"
+   },
+   {
+    "id": "webcam",
+    "en": "webcam",
+    "ur": "ویب کیم",
+    "roman": "",
+    "art": "it_webcam",
+    "use_en": "A webcam lets us see our family on a video call.",
+    "use_ur": "ویب کیم سے ہم ویڈیو کال پر گھر والوں کو دیکھ سکتے ہیں۔"
+   },
+   {
+    "id": "usb",
+    "en": "USB drive",
+    "ur": "یو ایس بی",
+    "roman": "",
+    "art": "it_usb",
+    "use_en": "A USB drive keeps our files so we can carry them.",
+    "use_ur": "یو ایس بی میں ہم اپنی فائلیں رکھ کر ساتھ لے جا سکتے ہیں۔"
+   },
+   {
+    "id": "charger",
+    "en": "charger",
+    "ur": "چارجر",
+    "roman": "",
+    "art": "it_charger",
+    "use_en": "A charger fills the battery with power.",
+    "use_ur": "چارجر بیٹری میں بجلی بھرتا ہے۔"
+   },
+   {
+    "id": "battery",
+    "en": "battery",
+    "ur": "بیٹری",
+    "roman": "",
+    "art": "it_battery",
+    "use_en": "A battery keeps power so phones and laptops can work.",
+    "use_ur": "بیٹری میں بجلی جمع رہتی ہے تاکہ فون اور لیپ ٹاپ چل سکیں۔"
+   },
+   {
+    "id": "power",
+    "en": "power button",
+    "ur": "پاور بٹن",
+    "roman": "",
+    "art": "it_power",
+    "use_en": "We press the power button to switch a device on or off.",
+    "use_ur": "پاور بٹن دبا کر ہم مشین کو چلاتے یا بند کرتے ہیں۔"
+   }
+  ]
+ },
+ {
+  "id": "using",
+  "en": "Using a Computer",
+  "ur": "کمپیوٹر چلانا",
+  "art": "it_tap",
+  "color": "#8FDCC2",
+  "items": [
+   {
+    "id": "click",
+    "en": "click",
+    "ur": "کلک",
+    "roman": "",
+    "art": "it_click",
+    "use_en": "Click means press the mouse button once.",
+    "use_ur": "کلک کا مطلب ہے ماؤس کا بٹن ایک بار دبانا۔"
+   },
+   {
+    "id": "double_click",
+    "en": "double click",
+    "ur": "ڈبل کلک",
+    "roman": "",
+    "art": "it_dblclick",
+    "use_en": "Double click means press the mouse button two times quickly.",
+    "use_ur": "ڈبل کلک کا مطلب ہے ماؤس کا بٹن جلدی سے دو بار دبانا۔"
+   },
+   {
+    "id": "tap",
+    "en": "tap",
+    "ur": "ٹیپ",
+    "roman": "",
+    "art": "it_tap",
+    "use_en": "Tap means touch the screen gently with one finger.",
+    "use_ur": "ٹیپ کا مطلب ہے ایک انگلی سے اسکرین کو ہلکا سا چھونا۔"
+   },
+   {
+    "id": "swipe",
+    "en": "swipe",
+    "ur": "سوائپ",
+    "roman": "",
+    "art": "it_swipe",
+    "use_en": "Swipe means slide your finger across the screen.",
+    "use_ur": "سوائپ کا مطلب ہے انگلی کو اسکرین پر پھسلانا۔"
+   },
+   {
+    "id": "drag",
+    "en": "drag",
+    "ur": "ڈریگ",
+    "roman": "",
+    "art": "it_drag",
+    "use_en": "Drag means hold something and move it to a new place.",
+    "use_ur": "ڈریگ کا مطلب ہے کسی چیز کو پکڑ کر دوسری جگہ لے جانا۔"
+   },
+   {
+    "id": "scroll",
+    "en": "scroll",
+    "ur": "اسکرول",
+    "roman": "",
+    "art": "it_scroll",
+    "use_en": "Scroll means move the page up or down to see more.",
+    "use_ur": "اسکرول کا مطلب ہے صفحے کو اوپر نیچے کر کے مزید دیکھنا۔"
+   },
+   {
+    "id": "type",
+    "en": "type",
+    "ur": "ٹائپ",
+    "roman": "",
+    "art": "it_type",
+    "use_en": "Type means press the keys to write words.",
+    "use_ur": "ٹائپ کا مطلب ہے بٹن دبا کر الفاظ لکھنا۔"
+   },
+   {
+    "id": "app",
+    "en": "app",
+    "ur": "ایپ",
+    "roman": "",
+    "art": "it_app",
+    "use_en": "An app is a program on a phone or tablet, just like this one!",
+    "use_ur": "ایپ فون یا ٹیبلٹ پر ایک پروگرام ہوتا ہے، بالکل اس ایپ کی طرح۔"
+   },
+   {
+    "id": "internet",
+    "en": "internet",
+    "ur": "انٹرنیٹ",
+    "roman": "",
+    "art": "it_internet",
+    "use_en": "The internet joins computers all around the world.",
+    "use_ur": "انٹرنیٹ دنیا بھر کے کمپیوٹروں کو آپس میں جوڑتا ہے۔"
+   },
+   {
+    "id": "wifi",
+    "en": "Wi-Fi",
+    "ur": "وائی فائی",
+    "roman": "",
+    "art": "it_wifi",
+    "use_en": "Wi-Fi joins our devices to the internet without wires.",
+    "use_ur": "وائی فائی تار کے بغیر ہماری مشینوں کو انٹرنیٹ سے جوڑتا ہے۔"
+   },
+   {
+    "id": "email",
+    "en": "email",
+    "ur": "ای میل",
+    "roman": "",
+    "art": "it_email",
+    "use_en": "An email is a letter we send on the computer.",
+    "use_ur": "ای میل ایک خط ہے جو ہم کمپیوٹر سے بھیجتے ہیں۔"
+   },
+   {
+    "id": "folder",
+    "en": "folder",
+    "ur": "فولڈر",
+    "roman": "",
+    "art": "it_folder",
+    "use_en": "A folder keeps our files tidy, like a box keeps our toys.",
+    "use_ur": "فولڈر ہماری فائلوں کو ترتیب سے رکھتا ہے، جیسے ڈبے میں کھلونے۔"
+   },
+   {
+    "id": "bin",
+    "en": "recycle bin",
+    "ur": "ری سائیکل بن",
+    "roman": "",
+    "art": "it_bin",
+    "use_en": "Things we delete go into the recycle bin.",
+    "use_ur": "جو چیزیں ہم مٹاتے ہیں وہ ری سائیکل بن میں چلی جاتی ہیں۔"
+   }
+  ]
+ },
+ {
+  "id": "safe",
+  "en": "Staying Safe",
+  "ur": "حفاظت",
+  "art": "it_private",
+  "color": "#FFB3C7",
+  "items": [
+   {
+    "id": "password",
+    "en": "password",
+    "ur": "پاس ورڈ",
+    "roman": "",
+    "art": "it_password",
+    "use_en": "A password is a secret word that keeps our things safe. Share it only with your parents.",
+    "use_ur": "پاس ورڈ ایک خفیہ لفظ ہے جو ہماری چیزوں کی حفاظت کرتا ہے۔ اسے صرف امی ابو کو بتائیں۔"
+   },
+   {
+    "id": "ask",
+    "en": "ask a grown up",
+    "ur": "بڑوں سے پوچھیں",
+    "roman": "",
+    "art": "it_ask",
+    "use_en": "Always ask a grown up before you go online or download anything.",
+    "use_ur": "انٹرنیٹ استعمال کرنے یا کچھ ڈاؤن لوڈ کرنے سے پہلے ہمیشہ بڑوں سے پوچھیں۔"
+   },
+   {
+    "id": "private",
+    "en": "keep it private",
+    "ur": "اپنی باتیں چھپائیں",
+    "roman": "",
+    "art": "it_private",
+    "use_en": "Never share your name, address or school online.",
+    "use_ur": "انٹرنیٹ پر اپنا نام، پتا یا اسکول کبھی نہ بتائیں۔"
+   },
+   {
+    "id": "kind",
+    "en": "be kind online",
+    "ur": "آن لائن مہربانی",
+    "roman": "",
+    "art": "it_kind",
+    "use_en": "Use kind words online, just like in real life.",
+    "use_ur": "انٹرنیٹ پر بھی ویسے ہی اچھے الفاظ بولیں جیسے عام زندگی میں۔"
+   },
+   {
+    "id": "tell",
+    "en": "tell a grown up",
+    "ur": "بڑوں کو بتائیں",
+    "roman": "",
+    "art": "it_tell",
+    "use_en": "If something online makes you sad or scared, tell a grown up.",
+    "use_ur": "اگر انٹرنیٹ پر کوئی چیز آپ کو ڈرائے یا اداس کرے تو بڑوں کو بتائیں۔"
+   },
+   {
+    "id": "strangers",
+    "en": "strangers online",
+    "ur": "آن لائن اجنبی",
+    "roman": "",
+    "art": "it_strangers",
+    "use_en": "People online may not be who they say. Do not talk to strangers.",
+    "use_ur": "انٹرنیٹ پر لوگ ویسے نہیں ہوتے جیسا وہ بتاتے ہیں۔ اجنبیوں سے بات نہ کریں۔"
+   },
+   {
+    "id": "screentime",
+    "en": "screen time",
+    "ur": "اسکرین ٹائم",
+    "roman": "",
+    "art": "it_screentime",
+    "use_en": "Take breaks from screens. Play outside and rest your eyes.",
+    "use_ur": "اسکرین سے وقفہ لیں، باہر کھیلیں اور آنکھوں کو آرام دیں۔"
+   },
+   {
+    "id": "posture",
+    "en": "sit properly",
+    "ur": "صحیح طرح بیٹھیں",
+    "roman": "",
+    "art": "it_posture",
+    "use_en": "Sit up straight and keep the screen an arm's length away.",
+    "use_ur": "سیدھے بیٹھیں اور اسکرین کو ایک بازو کے فاصلے پر رکھیں۔"
+   },
+   {
+    "id": "cleanhands",
+    "en": "clean hands",
+    "ur": "صاف ہاتھ",
+    "roman": "",
+    "art": "it_cleanhands",
+    "use_en": "Use clean, dry hands on computers and keep food and drinks away.",
+    "use_ur": "کمپیوٹر کو صاف اور خشک ہاتھوں سے چلائیں اور کھانا پینا دور رکھیں۔"
+   }
+  ]
+ }
+]

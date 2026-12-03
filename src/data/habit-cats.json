@@ -1,0 +1,72 @@
+[
+  {
+    "id": "health",
+    "en": "Healthy Body",
+    "ur": "صحت مند جسم",
+    "art": "apple",
+    "color": "#7ED67A"
+  },
+  {
+    "id": "clean",
+    "en": "Clean and Tidy",
+    "ur": "صفائی ستھرائی",
+    "art": "soap",
+    "color": "#7EC8F2"
+  },
+  {
+    "id": "home",
+    "en": "Helping at Home",
+    "ur": "گھر میں مدد",
+    "art": "house",
+    "color": "#FFD966"
+  },
+  {
+    "id": "kind",
+    "en": "Being Kind",
+    "ur": "مہربانی",
+    "art": "gift",
+    "color": "#FFC9A8"
+  },
+  {
+    "id": "school",
+    "en": "Learning",
+    "ur": "پڑھائی",
+    "art": "book",
+    "color": "#A9B8F5"
+  },
+  {
+    "id": "safety",
+    "en": "Staying Safe",
+    "ur": "حفاظت",
+    "art": "traffic_light",
+    "color": "#FF8A80"
+  },
+  {
+    "id": "feelings",
+    "en": "Feelings",
+    "ur": "احساسات",
+    "art": "sun",
+    "color": "#F5B3D0"
+  },
+  {
+    "id": "routine",
+    "en": "Good Routines",
+    "ur": "اچھے معمول",
+    "art": "clock",
+    "color": "#C7B3F5"
+  },
+  {
+    "id": "nature",
+    "en": "Caring for Our World",
+    "ur": "اپنی دنیا کا خیال",
+    "art": "tree",
+    "color": "#8FDCC2"
+  },
+  {
+    "id": "deen",
+    "en": "My Deen Habits",
+    "ur": "دین کی عادتیں",
+    "art": "mosque",
+    "color": "#BFE8C8"
+  }
+]

@@ -1,0 +1,7896 @@
+[
+ {
+  "id": "thirsty_crow",
+  "title_en": "The Thirsty Crow",
+  "title_ur": "پیاسا کوا",
+  "age": "3-5",
+  "color": "#FFD966",
+  "cover_art": "crow",
+  "moral_en": "Think hard and never give up.",
+  "moral_ur": "سوچ سمجھ کر کوشش کرو اور ہمت نہ ہارو۔",
+  "pages": [
+   {
+    "en": "It was a very hot day. A crow was very thirsty.",
+    "ur": "ایک بہت گرم دن تھا۔ ایک کوا بہت پیاسا تھا۔",
+    "bg": "desert",
+    "art": [
+     "crow",
+     "sun"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He flew and flew, looking for water.",
+    "ur": "وہ پانی کی تلاش میں اڑتا رہا۔",
+    "bg": "sky",
+    "art": [
+     "crow",
+     "cloud"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At last he found a pot with a little water at the bottom.",
+    "ur": "آخر اسے ایک گھڑا ملا جس کی تہ میں تھوڑا سا پانی تھا۔",
+    "bg": "desert",
+    "art": [
+     "crow",
+     "jug"
+    ],
+    "noor": false
+   },
+   {
+    "en": "But his beak could not reach the water.",
+    "ur": "لیکن اس کی چونچ پانی تک نہیں پہنچ سکی۔",
+    "bg": "desert",
+    "art": [
+     "crow",
+     "jug"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The crow had an idea. He picked up small stones.",
+    "ur": "کوے کو ایک ترکیب سوجھی۔ اس نے چھوٹے چھوٹے کنکر اٹھائے۔",
+    "bg": "desert",
+    "art": [
+     "crow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He dropped them into the pot, one by one.",
+    "ur": "اس نے ایک ایک کر کے کنکر گھڑے میں ڈالے۔",
+    "bg": "desert",
+    "art": [
+     "crow",
+     "jug"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Slowly, the water came up to the top.",
+    "ur": "آہستہ آہستہ پانی اوپر آ گیا۔",
+    "bg": "desert",
+    "art": [
+     "jug",
+     "water"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The crow drank happily and flew away.",
+    "ur": "کوے نے مزے سے پانی پیا اور اڑ گیا۔",
+    "bg": "sky",
+    "art": [
+     "crow",
+     "sun"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "lion_and_mouse",
+  "title_en": "The Lion and the Mouse",
+  "title_ur": "شیر اور چوہا",
+  "age": "3-5",
+  "color": "#FFC9A8",
+  "cover_art": "lion",
+  "moral_en": "Kindness always comes back. Even little friends can help.",
+  "moral_ur": "نیکی کبھی ضائع نہیں جاتی۔ چھوٹے دوست بھی مدد کر سکتے ہیں۔",
+  "pages": [
+   {
+    "en": "A big lion was sleeping in the forest.",
+    "ur": "جنگل میں ایک بڑا شیر سو رہا تھا۔",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A little mouse ran over his nose. The lion woke up!",
+    "ur": "ایک ننھا چوہا اس کی ناک پر سے دوڑ گیا۔ شیر جاگ گیا!",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "mouse"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The lion caught the mouse with his big paw.",
+    "ur": "شیر نے اپنے بڑے پنجے سے چوہے کو پکڑ لیا۔",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "mouse"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Please let me go, said the mouse. One day I will help you.",
+    "ur": "چوہے نے کہا، مجھے چھوڑ دیں۔ ایک دن میں آپ کی مدد کروں گا۔",
+    "bg": "forest",
+    "art": [
+     "mouse"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The lion laughed and let him go.",
+    "ur": "شیر ہنسا اور اسے چھوڑ دیا۔",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "mouse"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, the lion got stuck in a hunter's net.",
+    "ur": "ایک دن شیر ایک شکاری کے جال میں پھنس گیا۔",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "net"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The mouse came and chewed the net with his small teeth.",
+    "ur": "چوہا آیا اور اپنے ننھے دانتوں سے جال کاٹ دیا۔",
+    "bg": "forest",
+    "art": [
+     "mouse",
+     "net"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The lion was free. Now they were best friends.",
+    "ur": "شیر آزاد ہو گیا۔ اب وہ پکے دوست بن گئے۔",
+    "bg": "grass",
+    "art": [
+     "lion",
+     "mouse"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "tortoise_and_hare",
+  "title_en": "The Tortoise and the Hare",
+  "title_ur": "کچھوا اور خرگوش",
+  "age": "3-5",
+  "color": "#7ED67A",
+  "cover_art": "turtle",
+  "moral_en": "Slow and steady wins the race.",
+  "moral_ur": "آہستہ مگر لگاتار چلنے والا ہی جیتتا ہے۔",
+  "pages": [
+   {
+    "en": "Hare was very fast. He liked to show off.",
+    "ur": "خرگوش بہت تیز دوڑتا تھا۔ اسے اپنی تیزی پر بڑا ناز تھا۔",
+    "bg": "grass",
+    "art": [
+     "rabbit"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Tortoise was slow, but he never gave up.",
+    "ur": "کچھوا آہستہ چلتا تھا، لیکن وہ کبھی ہمت نہیں ہارتا تھا۔",
+    "bg": "grass",
+    "art": [
+     "turtle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Let us have a race, said Tortoise.",
+    "ur": "کچھوے نے کہا، آؤ دوڑ لگاتے ہیں۔",
+    "bg": "grass",
+    "art": [
+     "turtle",
+     "rabbit"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hare ran far ahead and laughed.",
+    "ur": "خرگوش بہت آگے نکل گیا اور ہنسنے لگا۔",
+    "bg": "grass",
+    "art": [
+     "rabbit"
+    ],
+    "noor": false
+   },
+   {
+    "en": "I have lots of time, he said. He lay down under a tree and fell asleep.",
+    "ur": "اس نے سوچا، میرے پاس بہت وقت ہے۔ وہ ایک درخت کے نیچے لیٹا اور سو گیا۔",
+    "bg": "grass",
+    "art": [
+     "rabbit",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Tortoise kept walking, step by step.",
+    "ur": "کچھوا قدم قدم چلتا رہا۔",
+    "bg": "grass",
+    "art": [
+     "turtle",
+     "sun"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hare woke up and ran fast. But Tortoise had already won!",
+    "ur": "خرگوش جاگا اور تیزی سے بھاگا۔ مگر کچھوا جیت چکا تھا!",
+    "bg": "grass",
+    "art": [
+     "turtle",
+     "rabbit"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Well done, friend, said Hare. They shook hands and smiled.",
+    "ur": "خرگوش نے کہا، شاباش دوست! دونوں نے ہاتھ ملایا اور مسکرا دیے۔",
+    "bg": "grass",
+    "art": [
+     "turtle",
+     "rabbit"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "ant_and_grasshopper",
+  "title_en": "The Ant and the Grasshopper",
+  "title_ur": "چیونٹی اور ٹڈا",
+  "age": "5-8",
+  "color": "#8FDCC2",
+  "cover_art": "ant",
+  "moral_en": "Work today to be ready for tomorrow.",
+  "moral_ur": "آج محنت کرو تاکہ کل کے لیے تیار رہو۔",
+  "pages": [
+   {
+    "en": "In summer, Ant worked hard all day.",
+    "ur": "گرمیوں میں چیونٹی سارا دن محنت کرتی تھی۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "sun"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She carried grains of corn to her home, one by one.",
+    "ur": "وہ مکئی کا ایک ایک دانہ اٹھا کر اپنے گھر لے جاتی۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "corn"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Grasshopper sang and played all day. Come and play, he said.",
+    "ur": "ٹڈا سارا دن گاتا اور کھیلتا رہتا۔ اس نے کہا، آؤ کھیلیں!",
+    "bg": "grass",
+    "art": [
+     "grasshopper",
+     "flower"
+    ],
+    "noor": false
+   },
+   {
+    "en": "I am saving food for winter, said Ant.",
+    "ur": "چیونٹی نے کہا، میں سردیوں کے لیے کھانا جمع کر رہی ہوں۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "corn"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Soon winter came. It was cold and snowy.",
+    "ur": "جلد ہی سردیاں آ گئیں۔ ہر طرف ٹھنڈ اور برف تھی۔",
+    "bg": "sky",
+    "art": [
+     "snowflake",
+     "cloud"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Grasshopper was cold and hungry.",
+    "ur": "ٹڈے کو سردی لگ رہی تھی اور وہ بھوکا تھا۔",
+    "bg": "sky",
+    "art": [
+     "grasshopper",
+     "snowflake"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ant was kind. She shared her food with him.",
+    "ur": "چیونٹی نرم دل تھی۔ اس نے اپنا کھانا اس کے ساتھ بانٹا۔",
+    "bg": "home",
+    "art": [
+     "ant",
+     "grasshopper",
+     "corn"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Thank you, said Grasshopper. Next summer, I will work hard too.",
+    "ur": "ٹڈے نے کہا، شکریہ۔ اگلی گرمیوں میں میں بھی محنت کروں گا۔",
+    "bg": "home",
+    "art": [
+     "grasshopper",
+     "ant"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "boy_who_cried_wolf",
+  "title_en": "The Boy Who Cried Wolf",
+  "title_ur": "جھوٹا چرواہا",
+  "age": "5-8",
+  "color": "#C7B3F5",
+  "cover_art": "sheep",
+  "moral_en": "Always tell the truth, so people can trust you.",
+  "moral_ur": "ہمیشہ سچ بولو تاکہ لوگ تم پر بھروسہ کریں۔",
+  "pages": [
+   {
+    "en": "A boy looked after sheep near a village.",
+    "ur": "ایک لڑکا گاؤں کے پاس بھیڑیں چراتا تھا۔",
+    "bg": "grass",
+    "art": [
+     "sheep",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day he was bored. He shouted, Wolf! Wolf!",
+    "ur": "ایک دن وہ اکتا گیا۔ اس نے زور سے پکارا، بھیڑیا! بھیڑیا!",
+    "bg": "grass",
+    "art": [
+     "sheep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The villagers ran to help. But there was no wolf.",
+    "ur": "گاؤں والے مدد کو دوڑے۔ لیکن وہاں کوئی بھیڑیا نہیں تھا۔",
+    "bg": "grass",
+    "art": [
+     "sheep",
+     "house"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The boy laughed. The next day, he did it again.",
+    "ur": "لڑکا ہنسنے لگا۔ اگلے دن اس نے پھر ایسا ہی کیا۔",
+    "bg": "grass",
+    "art": [
+     "sheep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then one evening, a real wolf came!",
+    "ur": "پھر ایک شام سچ مچ بھیڑیا آ گیا!",
+    "bg": "night",
+    "art": [
+     "wolf",
+     "moon"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Wolf! Wolf! he cried. But nobody came. They thought he was joking.",
+    "ur": "اس نے پکارا، بھیڑیا! بھیڑیا! مگر کوئی نہ آیا۔ سب نے سمجھا کہ وہ مذاق کر رہا ہے۔",
+    "bg": "night",
+    "art": [
+     "wolf",
+     "sheep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The sheep ran away and hid. The boy felt very sorry.",
+    "ur": "بھیڑیں بھاگ کر چھپ گئیں۔ لڑکے کو بہت افسوس ہوا۔",
+    "bg": "night",
+    "art": [
+     "sheep",
+     "moon"
+    ],
+    "noor": false
+   },
+   {
+    "en": "From that day on, he always told the truth.",
+    "ur": "اس دن کے بعد اس نے ہمیشہ سچ بولا۔",
+    "bg": "grass",
+    "art": [
+     "sheep",
+     "sun"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "greedy_dog",
+  "title_en": "The Greedy Dog",
+  "title_ur": "لالچی کتا",
+  "age": "3-5",
+  "color": "#7EC8F2",
+  "cover_art": "dog",
+  "moral_en": "Be thankful for what you have. Greed makes us lose.",
+  "moral_ur": "جو ملا ہے اس پر شکر کرو۔ لالچ بری بلا ہے۔",
+  "pages": [
+   {
+    "en": "A dog found a big bone.",
+    "ur": "ایک کتے کو ایک بڑی ہڈی ملی۔",
+    "bg": "grass",
+    "art": [
+     "dog"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He held it in his mouth and walked home.",
+    "ur": "اس نے ہڈی منہ میں دبائی اور گھر کی طرف چل پڑا۔",
+    "bg": "grass",
+    "art": [
+     "dog",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "On the way, he crossed a bridge over a river.",
+    "ur": "راستے میں وہ دریا کے پل پر سے گزرا۔",
+    "bg": "sea",
+    "art": [
+     "dog",
+     "river"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He looked down and saw another dog in the water.",
+    "ur": "اس نے نیچے دیکھا تو پانی میں ایک اور کتا نظر آیا۔",
+    "bg": "sea",
+    "art": [
+     "dog",
+     "water"
+    ],
+    "noor": false
+   },
+   {
+    "en": "That dog had a bone too! I want that bone, he thought.",
+    "ur": "اس کے منہ میں بھی ہڈی تھی! اس نے سوچا، مجھے وہ ہڈی بھی چاہیے۔",
+    "bg": "sea",
+    "art": [
+     "dog"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He opened his mouth to bark. Woof! His bone fell into the river.",
+    "ur": "وہ بھونکنے لگا۔ بھوں! اس کی ہڈی دریا میں گر گئی۔",
+    "bg": "sea",
+    "art": [
+     "dog",
+     "river"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The other dog was only his own reflection.",
+    "ur": "وہ دوسرا کتا تو اس کا اپنا عکس تھا۔",
+    "bg": "sea",
+    "art": [
+     "dog",
+     "water"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Now he had no bone at all. He learned his lesson.",
+    "ur": "اب اس کے پاس کوئی ہڈی نہ رہی۔ اس نے سبق سیکھ لیا۔",
+    "bg": "grass",
+    "art": [
+     "dog"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "noor_little_bird",
+  "title_en": "Noor and the Little Bird",
+  "title_ur": "نور اور ننھی چڑیا",
+  "age": "3-5",
+  "color": "#F2D56B",
+  "cover_art": "bird",
+  "moral_en": "Be kind to every living thing.",
+  "moral_ur": "ہر جاندار کے ساتھ مہربانی کرو۔",
+  "pages": [
+   {
+    "en": "Noor is a little guardian of light with shiny gold wings.",
+    "ur": "نور روشنی کی ایک ننھی محافظ ہے، جس کے سنہرے پر چمکتے ہیں۔",
+    "bg": "sky",
+    "art": [
+     "star"
+    ],
+    "noor": true
+   },
+   {
+    "en": "One morning, Ali heard a tiny cheep, cheep.",
+    "ur": "ایک صبح علی نے ہلکی سی چوں چوں سنی۔",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "sun"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A baby bird had fallen out of its nest.",
+    "ur": "ایک ننھی چڑیا اپنے گھونسلے سے گر گئی تھی۔",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Do not worry, little bird, said Ali softly.",
+    "ur": "علی نے پیار سے کہا، ننھی چڑیا، فکر نہ کرو۔",
+    "bg": "grass",
+    "art": [
+     "bird"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor glowed bright. Let us ask Baba for help, she said.",
+    "ur": "نور جگمگائی اور بولی، چلو ابو سے مدد مانگتے ہیں۔",
+    "bg": "grass",
+    "art": [
+     "bird"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Baba gently put the baby bird back in its nest.",
+    "ur": "ابو نے آہستہ سے ننھی چڑیا کو واپس گھونسلے میں رکھ دیا۔",
+    "bg": "grass",
+    "art": [
+     "nest",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ali put a little bowl of water under the tree.",
+    "ur": "علی نے درخت کے نیچے پانی کا ایک چھوٹا سا پیالہ رکھا۔",
+    "bg": "grass",
+    "art": [
+     "water",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Mama bird came back and sang a happy song.",
+    "ur": "چڑیا کی امی واپس آئی اور خوشی کا گیت گانے لگی۔",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "nest"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Kind hearts make the world shine, said Noor.",
+    "ur": "نور نے کہا، مہربان دل دنیا کو روشن کر دیتے ہیں۔",
+    "bg": "sky",
+    "art": [
+     "sun",
+     "bird"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "noor_sharing",
+  "title_en": "Sara Shares Her Mangoes",
+  "title_ur": "سارہ کے آم",
+  "age": "3-5",
+  "color": "#FFD966",
+  "cover_art": "mango",
+  "moral_en": "Sharing turns new faces into friends.",
+  "moral_ur": "مل بانٹ کر رہنے سے نئے لوگ بھی دوست بن جاتے ہیں۔",
+  "pages": [
+   {
+    "en": "Sara had three sweet mangoes in her lunch box.",
+    "ur": "سارہ کے لنچ باکس میں تین میٹھے آم تھے۔",
+    "bg": "school",
+    "art": [
+     "mango",
+     "bag"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Today a new girl came to school. Her name was Mei.",
+    "ur": "آج اسکول میں ایک نئی لڑکی آئی۔ اس کا نام مئی تھا۔",
+    "bg": "school",
+    "art": [
+     "book"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At lunch, Mei sat alone. She had forgotten her lunch at home.",
+    "ur": "کھانے کے وقفے میں مئی اکیلی بیٹھی تھی۔ وہ اپنا کھانا گھر بھول آئی تھی۔",
+    "bg": "school",
+    "art": [
+     "chair"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor whispered, how do you think Mei feels?",
+    "ur": "نور نے آہستہ سے پوچھا، تمہارے خیال میں مئی کیسا محسوس کر رہی ہے؟",
+    "bg": "school",
+    "art": [],
+    "noor": true
+   },
+   {
+    "en": "Sara walked over with a smile. Would you like a mango?",
+    "ur": "سارہ مسکراتی ہوئی اس کے پاس گئی۔ کیا تم آم کھاؤ گی؟",
+    "bg": "school",
+    "art": [
+     "mango"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Tom and Ali came too. Tom shared his bread, and Ali shared his apple.",
+    "ur": "ٹام اور علی بھی آ گئے۔ ٹام نے اپنی ڈبل روٹی اور علی نے اپنا سیب بانٹا۔",
+    "bg": "school",
+    "art": [
+     "bread",
+     "apple"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Now there was enough food for everyone.",
+    "ur": "اب سب کے لیے کافی کھانا تھا۔",
+    "bg": "school",
+    "art": [
+     "plate",
+     "mango",
+     "apple"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Mei smiled. Thank you! I am so happy to have friends.",
+    "ur": "مئی مسکرائی۔ شکریہ! مجھے بہت خوشی ہے کہ میرے دوست ہیں۔",
+    "bg": "school",
+    "art": [],
+    "noor": false
+   },
+   {
+    "en": "When we share, our hearts grow bigger, said Noor.",
+    "ur": "نور نے کہا، جب ہم بانٹتے ہیں تو ہمارے دل بڑے ہو جاتے ہیں۔",
+    "bg": "school",
+    "art": [],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "noor_honesty",
+  "title_en": "Tom and the Broken Vase",
+  "title_ur": "ٹام اور ٹوٹا ہوا گلدان",
+  "age": "5-8",
+  "color": "#C7B3F5",
+  "cover_art": "vase",
+  "moral_en": "Telling the truth is always right, even when it is hard.",
+  "moral_ur": "سچ بولنا ہمیشہ اچھا ہے، چاہے مشکل ہی کیوں نہ ہو۔",
+  "pages": [
+   {
+    "en": "Tom was playing ball inside the house.",
+    "ur": "ٹام گھر کے اندر گیند سے کھیل رہا تھا۔",
+    "bg": "home",
+    "art": [
+     "ball"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Bounce, bounce, crash! The ball hit Mama's vase.",
+    "ur": "ٹپ، ٹپ، چھن! گیند امی کے گلدان سے جا ٹکرائی۔",
+    "bg": "home",
+    "art": [
+     "ball",
+     "vase"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The vase broke into pieces. Tom felt scared.",
+    "ur": "گلدان ٹوٹ گیا۔ ٹام ڈر گیا۔",
+    "bg": "home",
+    "art": [
+     "vase"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Maybe I can hide it, he thought.",
+    "ur": "اس نے سوچا، شاید میں اسے چھپا دوں۔",
+    "bg": "home",
+    "art": [
+     "box"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor sat on his shoulder. Telling the truth takes courage, she said.",
+    "ur": "نور اس کے کندھے پر آ بیٹھی اور بولی، سچ بولنے کے لیے ہمت چاہیے۔",
+    "bg": "home",
+    "art": [],
+    "noor": true
+   },
+   {
+    "en": "Tom took a deep breath and went to Mama.",
+    "ur": "ٹام نے گہری سانس لی اور امی کے پاس گیا۔",
+    "bg": "home",
+    "art": [
+     "door"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Mama, I am sorry. I broke your vase.",
+    "ur": "امی، مجھے معاف کر دیں۔ مجھ سے آپ کا گلدان ٹوٹ گیا۔",
+    "bg": "home",
+    "art": [
+     "vase"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Mama gave him a big hug. Thank you for telling the truth, Tom.",
+    "ur": "امی نے اسے گلے لگا لیا۔ ٹام، سچ بتانے کا شکریہ۔",
+    "bg": "home",
+    "art": [],
+    "noor": false
+   },
+   {
+    "en": "They cleaned up together. After that, Tom played ball outside.",
+    "ur": "دونوں نے مل کر صفائی کی۔ اس کے بعد ٹام باہر جا کر گیند سے کھیلا۔",
+    "bg": "grass",
+    "art": [
+     "ball",
+     "sun"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "noor_try_again",
+  "title_en": "Ali Learns to Ride",
+  "title_ur": "علی نے سائیکل چلانا سیکھا",
+  "age": "5-8",
+  "color": "#FF8A80",
+  "cover_art": "bicycle",
+  "moral_en": "Do not give up. Keep trying and you will get better.",
+  "moral_ur": "ہمت نہ ہارو۔ کوشش کرتے رہو، تم بہتر ہوتے جاؤ گے۔",
+  "pages": [
+   {
+    "en": "Ali got a new bicycle. It was bright red!",
+    "ur": "علی کو نئی سائیکل ملی۔ وہ چمکدار لال رنگ کی تھی!",
+    "bg": "grass",
+    "art": [
+     "bicycle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He pushed the pedals. Wobble, wobble, bump! He fell down.",
+    "ur": "اس نے پیڈل چلائے۔ ڈگمگ، ڈگمگ، دھپ! وہ گر گیا۔",
+    "bg": "grass",
+    "art": [
+     "bicycle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "I can never do it, said Ali sadly.",
+    "ur": "علی نے اداسی سے کہا، مجھ سے کبھی نہیں ہو گا۔",
+    "bg": "grass",
+    "art": [],
+    "noor": false
+   },
+   {
+    "en": "Noor flew down. Everyone falls when they are learning, she said.",
+    "ur": "نور اڑ کر نیچے آئی اور بولی، سیکھتے وقت سب گرتے ہیں۔",
+    "bg": "grass",
+    "art": [],
+    "noor": true
+   },
+   {
+    "en": "Try again, slowly. Look ahead, not down.",
+    "ur": "دوبارہ کوشش کرو، آہستہ آہستہ۔ نیچے نہیں، سامنے دیکھو۔",
+    "bg": "grass",
+    "art": [
+     "bicycle"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Ali tried again. And again. And again.",
+    "ur": "علی نے پھر کوشش کی۔ پھر، اور پھر۔",
+    "bg": "grass",
+    "art": [
+     "bicycle",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Sara and Mei cheered. You can do it, Ali!",
+    "ur": "سارہ اور مئی نے حوصلہ بڑھایا۔ علی، تم کر سکتے ہو!",
+    "bg": "grass",
+    "art": [],
+    "noor": false
+   },
+   {
+    "en": "Whoosh! Ali was riding all by himself!",
+    "ur": "شوں! علی خود سائیکل چلا رہا تھا!",
+    "bg": "grass",
+    "art": [
+     "bicycle",
+     "sun"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Trying again is how we learn, said Noor.",
+    "ur": "نور نے کہا، بار بار کوشش کرنے سے ہی ہم سیکھتے ہیں۔",
+    "bg": "sky",
+    "art": [
+     "star"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "noor_helping_home",
+  "title_en": "Mei Helps at Home",
+  "title_ur": "مئی گھر میں مدد کرتی ہے",
+  "age": "3-5",
+  "color": "#8FDCC2",
+  "cover_art": "plate",
+  "moral_en": "Everyone in the family can help.",
+  "moral_ur": "گھر کا ہر فرد مدد کر سکتا ہے۔",
+  "pages": [
+   {
+    "en": "Mama was busy cooking dinner.",
+    "ur": "امی رات کا کھانا پکانے میں مصروف تھیں۔",
+    "bg": "home",
+    "art": [
+     "rice"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Mei wanted to help. What can I do? she asked.",
+    "ur": "مئی مدد کرنا چاہتی تھی۔ اس نے پوچھا، میں کیا کروں؟",
+    "bg": "home",
+    "art": [],
+    "noor": false
+   },
+   {
+    "en": "Noor smiled. Little hands can do big jobs!",
+    "ur": "نور مسکرائی۔ ننھے ہاتھ بھی بڑے کام کر سکتے ہیں!",
+    "bg": "home",
+    "art": [
+     "hand"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Mei put the plates and spoons on the table.",
+    "ur": "مئی نے میز پر پلیٹیں اور چمچ رکھے۔",
+    "bg": "home",
+    "art": [
+     "plate",
+     "spoon",
+     "fork"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She filled the jug with water.",
+    "ur": "اس نے جگ میں پانی بھرا۔",
+    "bg": "home",
+    "art": [
+     "jug",
+     "water"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She picked up her toys and put them in the box.",
+    "ur": "اس نے اپنے کھلونے اٹھا کر ڈبے میں رکھے۔",
+    "bg": "home",
+    "art": [
+     "ball",
+     "box"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Dinner is ready, said Mama. Thank you, my little helper!",
+    "ur": "امی نے کہا، کھانا تیار ہے۔ شکریہ، میری ننھی مددگار!",
+    "bg": "home",
+    "art": [
+     "plate",
+     "rice"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Helping makes a home happy, said Noor.",
+    "ur": "نور نے کہا، مدد کرنے سے گھر خوشیوں سے بھر جاتا ہے۔",
+    "bg": "home",
+    "art": [
+     "house"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "noor_plant_a_tree",
+  "title_en": "The Friends Plant a Tree",
+  "title_ur": "دوستوں نے پودا لگایا",
+  "age": "5-8",
+  "color": "#7ED67A",
+  "cover_art": "tree",
+  "moral_en": "Keep the earth clean and green.",
+  "moral_ur": "زمین کو صاف ستھرا اور ہرا بھرا رکھو۔",
+  "pages": [
+   {
+    "en": "The park had lots of litter on the grass.",
+    "ur": "پارک میں گھاس پر بہت سا کچرا پڑا تھا۔",
+    "bg": "grass",
+    "art": [
+     "grass"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The birds had no shady tree to sit in.",
+    "ur": "پرندوں کے بیٹھنے کے لیے کوئی سایہ دار درخت نہیں تھا۔",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "sun"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor said, let us make our park happy again!",
+    "ur": "نور نے کہا، آؤ اپنے پارک کو پھر سے خوش کر دیں!",
+    "bg": "grass",
+    "art": [],
+    "noor": true
+   },
+   {
+    "en": "Ali and Tom picked up the litter and put it in the bin.",
+    "ur": "علی اور ٹام نے کچرا اٹھا کر کوڑے دان میں ڈالا۔",
+    "bg": "grass",
+    "art": [
+     "bin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Sara and Mei dug a small hole and planted a little tree.",
+    "ur": "سارہ اور مئی نے ایک چھوٹا سا گڑھا کھودا اور ایک ننھا پودا لگایا۔",
+    "bg": "grass",
+    "art": [
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Every day, they gave it water.",
+    "ur": "وہ ہر روز اسے پانی دیتے۔",
+    "bg": "grass",
+    "art": [
+     "water",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The sun shone and the rain fell. The tree grew and grew.",
+    "ur": "دھوپ نکلی، بارش برسی، اور پودا بڑھتا گیا۔",
+    "bg": "sky",
+    "art": [
+     "sun",
+     "rain",
+     "tree"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Now birds sing in its branches, and flowers grow nearby.",
+    "ur": "اب اس کی شاخوں پر پرندے گاتے ہیں اور آس پاس پھول کھلتے ہیں۔",
+    "bg": "grass",
+    "art": [
+     "tree",
+     "bird",
+     "flower"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When we care for nature, nature cares for us, said Noor.",
+    "ur": "نور نے کہا، جب ہم قدرت کا خیال رکھتے ہیں تو قدرت ہمارا خیال رکھتی ہے۔",
+    "bg": "grass",
+    "art": [
+     "tree",
+     "sun"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "a_fox_and_grapes",
+  "title_en": "The Fox and the Grapes",
+  "title_ur": "لومڑی اور انگور",
+  "age": "3-5",
+  "color": "#FFD966",
+  "cover_art": "fox",
+  "moral_en": "Be honest when something is too hard for you.",
+  "moral_ur": "جب کوئی کام مشکل لگے تو سچ بولو۔",
+  "pages": [
+   {
+    "en": "One hot day, a hungry fox walked in the forest. She was looking for food.",
+    "ur": "ایک گرم دن ایک بھوکی لومڑی جنگل میں چل رہی تھی۔ وہ کھانا ڈھونڈ رہی تھی۔",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She saw sweet purple grapes hanging high up on a vine.",
+    "ur": "اس نے بیل پر اونچے لٹکے ہوئے میٹھے جامنی انگور دیکھے۔",
+    "bg": "forest",
+    "art": [
+     "grapes",
+     "fox"
+    ],
+    "moves": [
+     "sway",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The fox jumped up high. But she could not reach the grapes.",
+    "ur": "لومڑی نے اونچی چھلانگ لگائی۔ مگر وہ انگوروں تک نہ پہنچ سکی۔",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "grapes"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She jumped again and again. The grapes were still too high.",
+    "ur": "اس نے بار بار چھلانگ لگائی۔ انگور پھر بھی بہت اونچے تھے۔",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "grapes"
+    ],
+    "moves": [
+     "bounce",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The fox sat down and said, 'Those grapes are sour anyway!'",
+    "ur": "لومڑی بیٹھ گئی اور بولی: ”یہ انگور تو ویسے بھی کھٹے ہیں۔“",
+    "bg": "forest",
+    "art": [
+     "fox"
+    ],
+    "moves": [
+     "sleep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A little bird sang, 'It is okay to say, I tried and I could not.' The fox smiled and nodded.",
+    "ur": "ایک ننھی چڑیا بولی: ”یہ کہنا ٹھیک ہے کہ میں نے کوشش کی مگر نہ کر سکی۔“ لومڑی مسکرائی اور سر ہلایا۔",
+    "bg": "forest",
+    "art": [
+     "bird",
+     "fox"
+    ],
+    "moves": [
+     "fly",
+     "walk"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_fox_and_crow",
+  "title_en": "The Fox and the Crow",
+  "title_ur": "لومڑی اور کوا",
+  "age": "3-5",
+  "color": "#A9B8F5",
+  "cover_art": "crow",
+  "moral_en": "Do not believe sweet words that are only said to trick you.",
+  "moral_ur": "جھوٹی تعریف سن کر خوش نہ ہو جاؤ۔",
+  "pages": [
+   {
+    "en": "A crow found a piece of bread. He flew up to a tree branch to eat it.",
+    "ur": "ایک کوے کو روٹی کا ٹکڑا ملا۔ وہ اسے کھانے کے لیے درخت کی ٹہنی پر جا بیٹھا۔",
+    "bg": "forest",
+    "art": [
+     "crow",
+     "bread",
+     "tree"
+    ],
+    "moves": [
+     "fly",
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A clever fox saw the bread. 'I want that bread,' she thought.",
+    "ur": "ایک چالاک لومڑی نے روٹی دیکھی۔ اس نے سوچا: ”مجھے یہ روٹی چاہیے۔“",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "crow"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Dear crow, you are so handsome!' said the fox. 'Your voice must be lovely too. Please sing for me!'",
+    "ur": "لومڑی بولی: ”پیارے کوے، تم کتنے خوبصورت ہو۔ تمہاری آواز بھی بہت اچھی ہوگی۔ مجھے گانا سناؤ۔“",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "crow"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The crow felt proud. He opened his beak and cried, 'Caw! Caw!'",
+    "ur": "کوا خوش ہو گیا۔ اس نے چونچ کھولی اور بولا: ”کائیں کائیں۔“",
+    "bg": "forest",
+    "art": [
+     "crow"
+    ],
+    "moves": [
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Down fell the bread! The fox caught it and ran away.",
+    "ur": "روٹی نیچے گر گئی۔ لومڑی نے اسے پکڑا اور بھاگ گئی۔",
+    "bg": "forest",
+    "art": [
+     "bread",
+     "fox"
+    ],
+    "moves": [
+     "bounce",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The crow said, 'Now I know. Sweet words are not always true words.'",
+    "ur": "کوے نے کہا: ”اب میں سمجھ گیا۔ میٹھی باتیں ہمیشہ سچی نہیں ہوتیں۔“",
+    "bg": "forest",
+    "art": [
+     "crow",
+     "tree"
+    ],
+    "moves": [
+     "sway",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_dove_and_ant",
+  "title_en": "The Dove and the Ant",
+  "title_ur": "فاختہ اور چیونٹی",
+  "age": "3-5",
+  "color": "#8FDCC2",
+  "cover_art": "dove",
+  "moral_en": "Be kind to others, and kindness will come back to you.",
+  "moral_ur": "دوسروں پر مہربانی کرو، تم پر بھی مہربانی ہوگی۔",
+  "pages": [
+   {
+    "en": "A little ant went to the river to drink water.",
+    "ur": "ایک ننھی چیونٹی پانی پینے دریا پر گئی۔",
+    "bg": "forest",
+    "art": [
+     "ant",
+     "river"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Splash! A wave pulled the ant into the water. 'Help! Help!' she cried.",
+    "ur": "اچانک ایک لہر چیونٹی کو پانی میں بہا لے گئی۔ وہ چلائی: ”بچاؤ، بچاؤ۔“",
+    "bg": "forest",
+    "art": [
+     "ant",
+     "water"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A kind dove saw her. She dropped a leaf into the water.",
+    "ur": "ایک رحم دل فاختہ نے اسے دیکھا۔ اس نے پانی میں ایک پتا گرا دیا۔",
+    "bg": "forest",
+    "art": [
+     "dove",
+     "leaf"
+    ],
+    "moves": [
+     "fly",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The ant climbed onto the leaf and floated safely to the shore.",
+    "ur": "چیونٹی پتے پر چڑھ گئی اور آرام سے کنارے پر پہنچ گئی۔",
+    "bg": "forest",
+    "art": [
+     "ant",
+     "leaf"
+    ],
+    "moves": [
+     "walk",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, a boy came with a net to catch the dove. The ant saw him and bit his foot!",
+    "ur": "ایک دن ایک لڑکا جال لے کر فاختہ کو پکڑنے آیا۔ چیونٹی نے اسے دیکھا اور اس کے پاؤں پر کاٹ لیا۔",
+    "bg": "forest",
+    "art": [
+     "ant",
+     "net",
+     "foot"
+    ],
+    "moves": [
+     "walk",
+     "sway",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Ouch!' said the boy. The dove heard him and flew away safely. The two friends were happy.",
+    "ur": "لڑکا بولا: ”اوہ۔“ فاختہ نے آواز سنی اور اڑ کر بچ گئی۔ دونوں دوست بہت خوش ہوئے۔",
+    "bg": "sky",
+    "art": [
+     "dove",
+     "ant"
+    ],
+    "moves": [
+     "fly",
+     "hop"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_town_and_country_mouse",
+  "title_en": "The Town Mouse and the Country Mouse",
+  "title_ur": "شہری چوہا اور دیہاتی چوہا",
+  "age": "4-6",
+  "color": "#FFC9A8",
+  "cover_art": "mouse",
+  "moral_en": "A simple, peaceful home is a big blessing.",
+  "moral_ur": "سادہ اور پرسکون گھر اللہ کی بڑی نعمت ہے۔",
+  "pages": [
+   {
+    "en": "A country mouse lived in a quiet field. One day, his cousin from the town came to visit.",
+    "ur": "ایک دیہاتی چوہا ایک خاموش کھیت میں رہتا تھا۔ ایک دن اس کا شہری کزن ملنے آیا۔",
+    "bg": "farm",
+    "art": [
+     "mouse",
+     "corn"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The country mouse gave him corn and peas. 'This is plain food,' said the town mouse.",
+    "ur": "دیہاتی چوہے نے اسے مکئی اور مٹر کھلائے۔ شہری چوہا بولا: ”یہ تو سادہ کھانا ہے۔“",
+    "bg": "farm",
+    "art": [
+     "mouse",
+     "corn",
+     "peas"
+    ],
+    "moves": [
+     "wiggle",
+     "sway",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Come to my town house. We have cake and cheese and jam!'",
+    "ur": "”میرے شہر والے گھر چلو۔ وہاں کیک، جام اور بہت کچھ ہے۔“",
+    "bg": "home",
+    "art": [
+     "mouse",
+     "cake",
+     "jam"
+    ],
+    "moves": [
+     "hop",
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "In the town house, they started to eat cake. Then a big cat came in! Meow!",
+    "ur": "شہر کے گھر میں انہوں نے کیک کھانا شروع کیا۔ پھر ایک بڑی بلی آ گئی۔ میاؤں۔",
+    "bg": "home",
+    "art": [
+     "cat",
+     "mouse",
+     "cake"
+    ],
+    "moves": [
+     "walk",
+     "wiggle",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The two mice ran and hid in a hole. Their hearts went thump, thump, thump.",
+    "ur": "دونوں چوہے بھاگ کر ایک بل میں چھپ گئے۔ ان کے دل دھک دھک کر رہے تھے۔",
+    "bg": "home",
+    "art": [
+     "mouse"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Thank you, cousin,' said the country mouse. 'I like my quiet home and my plain food best. Alhamdulillah!'",
+    "ur": "دیہاتی چوہا بولا: ”شکریہ کزن۔ مجھے اپنا پرسکون گھر اور سادہ کھانا ہی پسند ہے۔ الحمدللہ۔“",
+    "bg": "farm",
+    "art": [
+     "mouse",
+     "grass"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_talkative_turtle",
+  "title_en": "The Talkative Turtle",
+  "title_ur": "باتونی کچھوا",
+  "age": "4-6",
+  "color": "#7ED67A",
+  "cover_art": "turtle",
+  "moral_en": "Sometimes it is wise to stay quiet.",
+  "moral_ur": "کبھی کبھی خاموش رہنا ہی عقل مندی ہے۔",
+  "pages": [
+   {
+    "en": "A turtle lived in a pond with two duck friends. The turtle loved to talk all day long.",
+    "ur": "ایک تالاب میں ایک کچھوا اپنی دو بطخ سہیلیوں کے ساتھ رہتا تھا۔ کچھوے کو سارا دن باتیں کرنا بہت پسند تھا۔",
+    "bg": "grass",
+    "art": [
+     "turtle",
+     "duck",
+     "water"
+    ],
+    "moves": [
+     "walk",
+     "swim",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One summer, the pond began to dry up. 'Let us fly to a big lake,' said the ducks.",
+    "ur": "ایک گرمی میں تالاب سوکھنے لگا۔ بطخوں نے کہا: ”آؤ ایک بڑی جھیل پر چلیں۔“",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'But I cannot fly,' said the turtle. The ducks had an idea. 'Hold this stick with your mouth. We will carry it.'",
+    "ur": "کچھوا بولا: ”مگر میں تو اڑ نہیں سکتا۔“ بطخوں نے ترکیب سوچی: ”یہ لکڑی منہ سے پکڑ لو، ہم اسے اٹھا لیں گی۔“",
+    "bg": "grass",
+    "art": [
+     "turtle",
+     "duck"
+    ],
+    "moves": [
+     "wiggle",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Do not talk, not even one word,' said the ducks. Up, up they flew into the sky.",
+    "ur": "بطخوں نے کہا: ”ایک لفظ بھی مت بولنا۔“ پھر وہ اوپر آسمان میں اڑ گئیں۔",
+    "bg": "sky",
+    "art": [
+     "duck",
+     "turtle",
+     "cloud"
+    ],
+    "moves": [
+     "fly",
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Children below shouted, 'Look, a flying turtle!' The turtle opened his mouth to answer. Oh no! He fell down.",
+    "ur": "نیچے بچے چلائے: ”دیکھو، اڑتا کچھوا۔“ کچھوے نے جواب دینے کو منہ کھولا اور نیچے گر پڑا۔",
+    "bg": "sky",
+    "art": [
+     "turtle",
+     "cloud"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He landed softly in a pile of grass. 'I will talk less and listen more,' said the turtle.",
+    "ur": "وہ نرم گھاس کے ڈھیر پر آ گرا۔ کچھوا بولا: ”اب میں کم بولوں گا اور زیادہ سنوں گا۔“",
+    "bg": "grass",
+    "art": [
+     "turtle",
+     "grass"
+    ],
+    "moves": [
+     "sleep",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_clever_rabbit_and_lion",
+  "title_en": "The Clever Rabbit and the Lion",
+  "title_ur": "چالاک خرگوش اور شیر",
+  "age": "4-6",
+  "color": "#FFB3C7",
+  "cover_art": "rabbit",
+  "moral_en": "Being clever can be stronger than being big.",
+  "moral_ur": "عقل طاقت سے بڑی ہوتی ہے۔",
+  "pages": [
+   {
+    "en": "A big lion lived in the forest. He was very bossy and scared all the animals.",
+    "ur": "جنگل میں ایک بڑا شیر رہتا تھا۔ وہ بہت رعب جماتا تھا اور سب جانوروں کو ڈراتا تھا۔",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A small rabbit said, 'Do not worry, friends. I have a plan.'",
+    "ur": "ایک ننھے خرگوش نے کہا: ”دوستو، فکر نہ کرو۔ میرے پاس ایک ترکیب ہے۔“",
+    "bg": "forest",
+    "art": [
+     "rabbit",
+     "deer",
+     "monkey"
+    ],
+    "moves": [
+     "hop",
+     "walk",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The rabbit went to the lion. 'King Lion, there is another lion in the forest. He says he is the king!'",
+    "ur": "خرگوش شیر کے پاس گیا اور بولا: ”بادشاہ سلامت، جنگل میں ایک اور شیر ہے۔ وہ کہتا ہے کہ وہی بادشاہ ہے۔“",
+    "bg": "forest",
+    "art": [
+     "rabbit",
+     "lion"
+    ],
+    "moves": [
+     "hop",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Show him to me!' roared the lion. The rabbit took him to a deep well full of water.",
+    "ur": "شیر دھاڑا: ”مجھے دکھاؤ۔“ خرگوش اسے پانی سے بھرے ایک گہرے کنویں پر لے گیا۔",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "rabbit",
+     "water"
+    ],
+    "moves": [
+     "walk",
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The lion looked in. He saw his own face in the water and roared. The face roared back!",
+    "ur": "شیر نے اندر جھانکا۔ اسے پانی میں اپنی ہی شکل نظر آئی۔ وہ دھاڑا تو پانی والا شیر بھی دھاڑا۔",
+    "bg": "forest",
+    "art": [
+     "lion",
+     "water"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The lion got scared and ran far away. All the animals lived in peace and thanked the little rabbit.",
+    "ur": "شیر ڈر کر بہت دور بھاگ گیا۔ سب جانور امن سے رہنے لگے اور ننھے خرگوش کا شکریہ ادا کیا۔",
+    "bg": "forest",
+    "art": [
+     "rabbit",
+     "deer",
+     "bird"
+    ],
+    "moves": [
+     "bounce",
+     "hop",
+     "fly"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_doves_and_mouse",
+  "title_en": "The Doves and the Mouse",
+  "title_ur": "کبوتر اور چوہا",
+  "age": "4-6",
+  "color": "#B5E8F7",
+  "cover_art": "dove",
+  "moral_en": "When we work together, we can do hard things.",
+  "moral_ur": "مل کر کام کریں تو مشکل کام بھی آسان ہو جاتا ہے۔",
+  "pages": [
+   {
+    "en": "A flock of doves saw rice on the ground. They flew down to eat it.",
+    "ur": "کبوتروں کے ایک جھنڈ نے زمین پر چاول دیکھے۔ وہ کھانے کے لیے نیچے اتر آئے۔",
+    "bg": "grass",
+    "art": [
+     "dove",
+     "rice"
+    ],
+    "moves": [
+     "fly",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Oh no! A net was hiding under the rice. All the doves were caught.",
+    "ur": "ارے! چاولوں کے نیچے ایک جال چھپا تھا۔ سارے کبوتر اس میں پھنس گئے۔",
+    "bg": "grass",
+    "art": [
+     "net",
+     "dove"
+    ],
+    "moves": [
+     "sway",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The wise old dove said, 'Let us all flap our wings together. One, two, three!'",
+    "ur": "بوڑھے عقل مند کبوتر نے کہا: ”آؤ سب مل کر پر ماریں۔ ایک، دو، تین۔“",
+    "bg": "grass",
+    "art": [
+     "dove",
+     "net"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Together they lifted the net and flew up into the sky.",
+    "ur": "سب نے مل کر جال اٹھا لیا اور آسمان میں اڑ گئے۔",
+    "bg": "sky",
+    "art": [
+     "dove",
+     "net",
+     "cloud"
+    ],
+    "moves": [
+     "fly",
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They flew to their friend, a little mouse. 'Please help us,' they said.",
+    "ur": "وہ اڑ کر اپنے دوست ننھے چوہے کے پاس پہنچے اور بولے: ”مہربانی کر کے ہماری مدد کرو۔“",
+    "bg": "grass",
+    "art": [
+     "dove",
+     "mouse"
+    ],
+    "moves": [
+     "fly",
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The mouse nibbled the net, bit by bit, until every dove was free. 'Thank you, friend!'",
+    "ur": "چوہے نے تھوڑا تھوڑا کر کے جال کتر دیا اور سب کبوتر آزاد ہو گئے۔ ”شکریہ دوست۔“",
+    "bg": "sky",
+    "art": [
+     "mouse",
+     "dove"
+    ],
+    "moves": [
+     "wiggle",
+     "fly"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_elephants_and_mice",
+  "title_en": "The Elephants and the Mice",
+  "title_ur": "ہاتھی اور چوہے",
+  "age": "4-6",
+  "color": "#C7B3F5",
+  "cover_art": "elephant",
+  "moral_en": "No friend is too small to help.",
+  "moral_ur": "کوئی دوست اتنا چھوٹا نہیں کہ مدد نہ کر سکے۔",
+  "pages": [
+   {
+    "en": "Many mice lived near a lake. Big elephants walked by every day to drink water.",
+    "ur": "ایک جھیل کے پاس بہت سے چوہے رہتے تھے۔ بڑے بڑے ہاتھی روز پانی پینے وہاں سے گزرتے تھے۔",
+    "bg": "forest",
+    "art": [
+     "mouse",
+     "elephant",
+     "water"
+    ],
+    "moves": [
+     "hop",
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Please walk carefully,' said the mice. 'Our homes are here.' The elephant king said, 'We will.'",
+    "ur": "چوہوں نے کہا: ”مہربانی کر کے دھیان سے چلیں، یہاں ہمارے گھر ہیں۔“ ہاتھیوں کے بادشاہ نے کہا: ”ٹھیک ہے۔“",
+    "bg": "forest",
+    "art": [
+     "elephant",
+     "mouse"
+    ],
+    "moves": [
+     "walk",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The elephants took a new path. The mouse king said, 'If you ever need us, call us.'",
+    "ur": "ہاتھیوں نے نیا راستہ لے لیا۔ چوہوں کے بادشاہ نے کہا: ”جب کبھی ضرورت ہو، ہمیں بلانا۔“",
+    "bg": "forest",
+    "art": [
+     "elephant",
+     "mouse"
+    ],
+    "moves": [
+     "walk",
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, the elephants got stuck in big ropes and nets. They could not get out.",
+    "ur": "ایک دن ہاتھی بڑی بڑی رسیوں اور جالوں میں پھنس گئے۔ وہ نکل نہ سکے۔",
+    "bg": "forest",
+    "art": [
+     "elephant",
+     "net"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A young elephant ran to the mice. 'Please help us!' All the mice came running.",
+    "ur": "ایک ننھا ہاتھی دوڑ کر چوہوں کے پاس گیا: ”ہماری مدد کرو۔“ سب چوہے دوڑتے ہوئے آ گئے۔",
+    "bg": "forest",
+    "art": [
+     "elephant",
+     "mouse"
+    ],
+    "moves": [
+     "walk",
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The mice chewed and chewed the ropes. Soon the elephants were free. They all became good friends.",
+    "ur": "چوہوں نے رسیاں کتر کتر کر کاٹ دیں۔ جلد ہی ہاتھی آزاد ہو گئے۔ سب پکے دوست بن گئے۔",
+    "bg": "forest",
+    "art": [
+     "mouse",
+     "elephant"
+    ],
+    "moves": [
+     "wiggle",
+     "bounce"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_frog_in_the_well",
+  "title_en": "The Frog in the Well",
+  "title_ur": "کنویں کا مینڈک",
+  "age": "4-6",
+  "color": "#7EC8F2",
+  "cover_art": "frog",
+  "moral_en": "The world is big. Keep learning new things.",
+  "moral_ur": "دنیا بہت بڑی ہے، ہمیشہ نئی باتیں سیکھتے رہو۔",
+  "pages": [
+   {
+    "en": "A little frog lived at the bottom of a well. He thought the well was the whole world.",
+    "ur": "ایک ننھا مینڈک کنویں کی تہہ میں رہتا تھا۔ وہ سمجھتا تھا کہ یہ کنواں ہی ساری دنیا ہے۔",
+    "bg": "home",
+    "art": [
+     "frog",
+     "water"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, a turtle from the sea came to visit. 'Hello, friend!' said the turtle.",
+    "ur": "ایک دن سمندر سے ایک کچھوا ملنے آیا۔ کچھوا بولا: ”السلام علیکم دوست۔“",
+    "bg": "home",
+    "art": [
+     "turtle",
+     "frog"
+    ],
+    "moves": [
+     "walk",
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'My well is so big!' said the frog. 'Is the sea as big as my well?'",
+    "ur": "مینڈک بولا: ”میرا کنواں بہت بڑا ہے۔ کیا سمندر میرے کنویں جتنا بڑا ہے؟“",
+    "bg": "home",
+    "art": [
+     "frog"
+    ],
+    "moves": [
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The turtle smiled. 'The sea is much, much bigger. It has whales, fish and big waves.'",
+    "ur": "کچھوا مسکرایا: ”سمندر اس سے بہت بہت بڑا ہے۔ اس میں وہیل، مچھلیاں اور بڑی لہریں ہیں۔“",
+    "bg": "sea",
+    "art": [
+     "turtle",
+     "whale",
+     "fish"
+    ],
+    "moves": [
+     "swim",
+     "swim",
+     "swim"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor flew down and said, 'Come and see, little frog!' She helped him hop out of the well.",
+    "ur": "نور اڑ کر آئی اور بولی: ”آؤ ننھے مینڈک، خود دیکھو۔“ اس نے مینڈک کو کنویں سے باہر نکلنے میں مدد دی۔",
+    "bg": "sky",
+    "art": [
+     "frog",
+     "sun"
+    ],
+    "moves": [
+     "hop",
+     "spin"
+    ],
+    "noor": true
+   },
+   {
+    "en": "The frog saw the sky, the hills and the big blue sea. 'Wow! The world is so big!' he said.",
+    "ur": "مینڈک نے آسمان، پہاڑ اور بڑا نیلا سمندر دیکھا۔ وہ بولا: ”واہ، دنیا تو بہت بڑی ہے۔“",
+    "bg": "sea",
+    "art": [
+     "frog",
+     "mountain",
+     "cloud"
+    ],
+    "moves": [
+     "hop",
+     "sway",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_hen_golden_egg",
+  "title_en": "The Hen and the Golden Egg",
+  "title_ur": "مرغی اور سونے کا انڈا",
+  "age": "4-6",
+  "color": "#FFD966",
+  "cover_art": "hen",
+  "moral_en": "Be patient and thankful. Greed makes us lose what we have.",
+  "moral_ur": "صبر اور شکر کرو، لالچ سے اپنی چیز بھی چلی جاتی ہے۔",
+  "pages": [
+   {
+    "en": "A farmer had a special hen. Every morning, she laid one shiny golden egg.",
+    "ur": "ایک کسان کے پاس ایک خاص مرغی تھی۔ وہ ہر صبح ایک چمکتا ہوا سونے کا انڈا دیتی تھی۔",
+    "bg": "farm",
+    "art": [
+     "hen",
+     "egg"
+    ],
+    "moves": [
+     "walk",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The farmer was happy. But soon he wanted more. 'One egg is not enough!' he said.",
+    "ur": "کسان خوش تھا۔ مگر جلد ہی وہ اور چاہنے لگا۔ وہ بولا: ”ایک انڈا کافی نہیں۔“",
+    "bg": "farm",
+    "art": [
+     "egg",
+     "house"
+    ],
+    "moves": [
+     "bounce",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He fed the hen too much food. 'Lay two eggs, lay three eggs!' he shouted.",
+    "ur": "اس نے مرغی کو بہت زیادہ کھانا کھلایا اور چلایا: ”دو انڈے دو، تین انڈے دو۔“",
+    "bg": "farm",
+    "art": [
+     "hen",
+     "corn"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He chased the hen around the yard. The poor hen was tired and scared.",
+    "ur": "وہ مرغی کے پیچھے صحن میں بھاگتا رہا۔ بیچاری مرغی تھک گئی اور ڈر گئی۔",
+    "bg": "farm",
+    "art": [
+     "hen"
+    ],
+    "moves": [
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The hen ran away to the next farm. Now the farmer had no eggs at all.",
+    "ur": "مرغی بھاگ کر ساتھ والے کھیت میں چلی گئی۔ اب کسان کے پاس ایک بھی انڈا نہ رہا۔",
+    "bg": "farm",
+    "art": [
+     "hen",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The farmer felt sorry. 'I should have been thankful for one egg each day,' he said.",
+    "ur": "کسان کو افسوس ہوا۔ وہ بولا: ”مجھے روز کے ایک انڈے پر شکر کرنا چاہیے تھا۔“",
+    "bg": "farm",
+    "art": [
+     "egg",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_belling_the_cat",
+  "title_en": "Who Will Bell the Cat?",
+  "title_ur": "بلی کے گلے میں گھنٹی کون باندھے؟",
+  "age": "4-6",
+  "color": "#FF8A80",
+  "cover_art": "mouse",
+  "moral_en": "A good idea needs someone brave to do it.",
+  "moral_ur": "اچھی ترکیب کے ساتھ اس پر عمل کرنے کی ہمت بھی چاہیے۔",
+  "pages": [
+   {
+    "en": "Many mice lived in a big house. A cat lived there too, and she chased them all day.",
+    "ur": "ایک بڑے گھر میں بہت سے چوہے رہتے تھے۔ وہاں ایک بلی بھی رہتی تھی جو سارا دن ان کے پیچھے بھاگتی تھی۔",
+    "bg": "home",
+    "art": [
+     "mouse",
+     "cat"
+    ],
+    "moves": [
+     "hop",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The mice had a meeting. 'What can we do?' they asked.",
+    "ur": "چوہوں نے ایک میٹنگ کی۔ سب نے پوچھا: ”ہم کیا کریں؟“",
+    "bg": "home",
+    "art": [
+     "mouse"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A young mouse said, 'Let us tie a bell on the cat. When she comes, we will hear ding, ding!'",
+    "ur": "ایک ننھے چوہے نے کہا: ”بلی کے گلے میں گھنٹی باندھ دیتے ہیں۔ جب وہ آئے گی تو ٹن ٹن کی آواز آئے گی۔“",
+    "bg": "home",
+    "art": [
+     "mouse",
+     "bell"
+    ],
+    "moves": [
+     "bounce",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "All the mice clapped. 'What a good idea!'",
+    "ur": "سب چوہوں نے تالیاں بجائیں: ”کیا اچھی ترکیب ہے۔“",
+    "bg": "home",
+    "art": [
+     "mouse"
+    ],
+    "moves": [
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then a wise old mouse asked, 'But who will tie the bell on the cat?' Everyone went quiet.",
+    "ur": "پھر ایک بوڑھے عقل مند چوہے نے پوچھا: ”مگر بلی کے گلے میں گھنٹی باندھے گا کون؟“ سب خاموش ہو گئے۔",
+    "bg": "home",
+    "art": [
+     "mouse",
+     "cat"
+    ],
+    "moves": [
+     "sway",
+     "sleep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The mice learned that saying is easy, but doing needs courage. So they made a safe plan: stay in their holes when the cat is near.",
+    "ur": "چوہوں نے سیکھا کہ کہنا آسان ہے مگر کرنے کے لیے ہمت چاہیے۔ پھر انہوں نے محفوظ ترکیب بنائی کہ بلی پاس ہو تو بل میں رہیں۔",
+    "bg": "home",
+    "art": [
+     "mouse",
+     "bell"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_fox_and_bird_dinner",
+  "title_en": "The Fox and the Bird's Dinner",
+  "title_ur": "لومڑی اور چڑیا کی دعوت",
+  "age": "4-6",
+  "color": "#FFC9A8",
+  "cover_art": "fox",
+  "moral_en": "Treat others the way you want to be treated.",
+  "moral_ur": "دوسروں کے ساتھ ویسا سلوک کرو جیسا اپنے لیے چاہتے ہو۔",
+  "pages": [
+   {
+    "en": "A fox invited a long-beaked bird to dinner. 'Come and eat with me,' she said.",
+    "ur": "ایک لومڑی نے لمبی چونچ والی چڑیا کو کھانے پر بلایا اور کہا: ”آؤ میرے ساتھ کھانا کھاؤ۔“",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "bird"
+    ],
+    "moves": [
+     "walk",
+     "fly"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The fox served soup on a flat plate. She licked it up quickly.",
+    "ur": "لومڑی نے سوپ ایک چپٹی پلیٹ میں ڈالا اور جلدی جلدی چاٹ گئی۔",
+    "bg": "home",
+    "art": [
+     "fox",
+     "plate"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The bird tried and tried, but her long beak could not drink from the flat plate.",
+    "ur": "چڑیا نے بہت کوشش کی مگر اس کی لمبی چونچ چپٹی پلیٹ سے سوپ نہ پی سکی۔",
+    "bg": "home",
+    "art": [
+     "bird",
+     "plate"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The next day, the bird invited the fox. She served soup in a tall, thin jug.",
+    "ur": "اگلے دن چڑیا نے لومڑی کو بلایا۔ اس نے سوپ ایک لمبے پتلے جگ میں ڈالا۔",
+    "bg": "home",
+    "art": [
+     "bird",
+     "jug"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The bird drank easily. But the fox could not fit her nose inside the jug.",
+    "ur": "چڑیا نے آرام سے سوپ پی لیا۔ مگر لومڑی کی ناک جگ کے اندر نہ جا سکی۔",
+    "bg": "home",
+    "art": [
+     "fox",
+     "jug"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'I am sorry,' said the fox. 'Now I know how you felt.' Next time, they both ate from bowls they could use.",
+    "ur": "لومڑی بولی: ”مجھے معاف کر دو، اب میں سمجھ گئی کہ تمہیں کیسا لگا تھا۔“ اگلی بار دونوں نے ایسے برتنوں میں کھایا جن سے دونوں کھا سکیں۔",
+    "bg": "home",
+    "art": [
+     "fox",
+     "bird",
+     "cup"
+    ],
+    "moves": [
+     "walk",
+     "hop",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_bear_and_two_friends",
+  "title_en": "The Bear and the Two Friends",
+  "title_ur": "ریچھ اور دو دوست",
+  "age": "5-8",
+  "color": "#A9B8F5",
+  "cover_art": "bear",
+  "moral_en": "A true friend helps you when you are in trouble.",
+  "moral_ur": "سچا دوست وہی ہے جو مشکل میں ساتھ دے۔",
+  "pages": [
+   {
+    "en": "Ali and Tom were walking through the forest. 'We are best friends,' said Tom.",
+    "ur": "علی اور ٹام جنگل میں سے گزر رہے تھے۔ ٹام بولا: ”ہم سب سے اچھے دوست ہیں۔“",
+    "bg": "forest",
+    "art": [
+     "tree",
+     "sun"
+    ],
+    "moves": [
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Suddenly, a big bear came out from behind the trees!",
+    "ur": "اچانک درختوں کے پیچھے سے ایک بڑا ریچھ نکل آیا۔",
+    "bg": "forest",
+    "art": [
+     "bear",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Tom ran fast and climbed up a tree. He did not help Ali.",
+    "ur": "ٹام تیزی سے بھاگا اور درخت پر چڑھ گیا۔ اس نے علی کی مدد نہ کی۔",
+    "bg": "forest",
+    "art": [
+     "tree",
+     "bear"
+    ],
+    "moves": [
+     "sway",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ali lay down very still on the ground. The bear sniffed him, then slowly walked away.",
+    "ur": "علی زمین پر بالکل بے حرکت لیٹ گیا۔ ریچھ نے اسے سونگھا اور پھر آہستہ آہستہ چلا گیا۔",
+    "bg": "forest",
+    "art": [
+     "bear",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Tom climbed down. 'What did the bear say in your ear?' he asked.",
+    "ur": "ٹام نیچے اترا اور پوچھا: ”ریچھ نے تمہارے کان میں کیا کہا؟“",
+    "bg": "forest",
+    "art": [
+     "ear",
+     "tree"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ali smiled. 'He said, a good friend does not run away when you need him.' Tom said sorry, and Ali forgave him.",
+    "ur": "علی مسکرایا: ”اس نے کہا کہ اچھا دوست مشکل میں چھوڑ کر نہیں بھاگتا۔“ ٹام نے معافی مانگی اور علی نے اسے معاف کر دیا۔",
+    "bg": "forest",
+    "art": [
+     "sun",
+     "flower"
+    ],
+    "moves": [
+     "spin",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_cap_seller_and_monkeys",
+  "title_en": "The Cap Seller and the Monkeys",
+  "title_ur": "ٹوپیاں بیچنے والا اور بندر",
+  "age": "3-5",
+  "color": "#7ED67A",
+  "cover_art": "monkey",
+  "moral_en": "Stay calm and think, and you will find a way.",
+  "moral_ur": "گھبراؤ نہیں، سوچو تو راستہ مل جاتا ہے۔",
+  "pages": [
+   {
+    "en": "Hamza sold caps in the village. He carried a big bag full of colourful caps.",
+    "ur": "حمزہ گاؤں میں ٹوپیاں بیچتا تھا۔ وہ رنگ برنگی ٹوپیوں سے بھرا ایک بڑا تھیلا اٹھاتا تھا۔",
+    "bg": "farm",
+    "art": [
+     "hat",
+     "bag"
+    ],
+    "moves": [
+     "bounce",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One hot afternoon, he sat under a tree and fell asleep.",
+    "ur": "ایک گرم دوپہر وہ ایک درخت کے نیچے بیٹھا اور سو گیا۔",
+    "bg": "forest",
+    "art": [
+     "tree",
+     "sun"
+    ],
+    "moves": [
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Many monkeys came down. They took all the caps and put them on their heads!",
+    "ur": "بہت سے بندر نیچے اترے۔ انہوں نے ساری ٹوپیاں اٹھا لیں اور اپنے سروں پر پہن لیں۔",
+    "bg": "forest",
+    "art": [
+     "monkey",
+     "hat"
+    ],
+    "moves": [
+     "bounce",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hamza woke up. 'My caps!' He waved his hand. The monkeys waved their hands too.",
+    "ur": "حمزہ جاگا: ”میری ٹوپیاں۔“ اس نے ہاتھ ہلایا تو بندروں نے بھی ہاتھ ہلائے۔",
+    "bg": "forest",
+    "art": [
+     "monkey",
+     "hand"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hamza thought, 'Monkeys copy what I do!' He took off his own cap and threw it down.",
+    "ur": "حمزہ نے سوچا: ”بندر میری نقل کرتے ہیں۔“ اس نے اپنی ٹوپی اتاری اور زمین پر پھینک دی۔",
+    "bg": "forest",
+    "art": [
+     "hat"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "All the monkeys threw their caps down too! Hamza picked them up and went home smiling.",
+    "ur": "سب بندروں نے بھی اپنی ٹوپیاں نیچے پھینک دیں۔ حمزہ نے ٹوپیاں اٹھائیں اور مسکراتا ہوا گھر چلا گیا۔",
+    "bg": "forest",
+    "art": [
+     "monkey",
+     "hat",
+     "bag"
+    ],
+    "moves": [
+     "bounce",
+     "float",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_two_goats_on_the_bridge",
+  "title_en": "The Two Goats on the Bridge",
+  "title_ur": "پل پر دو بکریاں",
+  "age": "3-5",
+  "color": "#8FDCC2",
+  "cover_art": "goat",
+  "moral_en": "Giving way to others helps everyone.",
+  "moral_ur": "دوسروں کو راستہ دینے سے سب کا بھلا ہوتا ہے۔",
+  "pages": [
+   {
+    "en": "There was a very thin bridge over a river. Only one goat could walk on it at a time.",
+    "ur": "ایک دریا پر بہت پتلا سا پل تھا۔ اس پر ایک وقت میں صرف ایک بکری چل سکتی تھی۔",
+    "bg": "grass",
+    "art": [
+     "river",
+     "goat"
+    ],
+    "moves": [
+     "sway",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, a white goat and a brown goat stepped on the bridge from both ends.",
+    "ur": "ایک دن ایک سفید بکری اور ایک بھوری بکری دونوں طرف سے پل پر چڑھ گئیں۔",
+    "bg": "grass",
+    "art": [
+     "goat",
+     "goat"
+    ],
+    "moves": [
+     "walk",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They met in the middle. 'Move back!' said one. 'No, you move back!' said the other.",
+    "ur": "وہ بیچ میں آمنے سامنے آ گئیں۔ ایک بولی: ”پیچھے ہٹو۔“ دوسری بولی: ”نہیں، تم پیچھے ہٹو۔“",
+    "bg": "grass",
+    "art": [
+     "goat",
+     "goat"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then the white goat had a good idea. 'If we push, we will both fall in the water.'",
+    "ur": "پھر سفید بکری کو ایک اچھا خیال آیا: ”اگر ہم دھکا دیں گی تو دونوں پانی میں گر جائیں گی۔“",
+    "bg": "grass",
+    "art": [
+     "goat",
+     "water"
+    ],
+    "moves": [
+     "sway",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She lay down flat. 'Walk over me, friend,' she said. The brown goat stepped over her gently.",
+    "ur": "وہ لیٹ گئی اور بولی: ”دوست، میرے اوپر سے گزر جاؤ۔“ بھوری بکری آرام سے اس کے اوپر سے گزر گئی۔",
+    "bg": "grass",
+    "art": [
+     "goat",
+     "goat"
+    ],
+    "moves": [
+     "sleep",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Both goats crossed safely. 'Thank you!' said the brown goat. 'Next time, I will let you go first.'",
+    "ur": "دونوں بکریاں حفاظت سے پار ہو گئیں۔ بھوری بکری بولی: ”شکریہ۔ اگلی بار میں تمہیں پہلے جانے دوں گی۔“",
+    "bg": "grass",
+    "art": [
+     "goat",
+     "grass"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_blue_fox",
+  "title_en": "The Blue Fox",
+  "title_ur": "نیلی لومڑی",
+  "age": "5-8",
+  "color": "#7EC8F2",
+  "cover_art": "fox",
+  "moral_en": "Be yourself. Pretending to be someone else does not last.",
+  "moral_ur": "جیسے ہو ویسے ہی رہو، جھوٹا روپ زیادہ دیر نہیں چلتا۔",
+  "pages": [
+   {
+    "en": "A hungry fox went into a village at night, looking for food.",
+    "ur": "ایک بھوکی لومڑی رات کو کھانا ڈھونڈنے گاؤں میں گئی۔",
+    "bg": "night",
+    "art": [
+     "fox",
+     "moon"
+    ],
+    "moves": [
+     "walk",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Some dogs barked, 'Woof! Woof!' The fox ran and jumped into a big tub of blue colour.",
+    "ur": "کتے بھونکے: ”بھوں بھوں۔“ لومڑی بھاگی اور نیلے رنگ کے ایک بڑے ٹب میں کود گئی۔",
+    "bg": "night",
+    "art": [
+     "dog",
+     "fox"
+    ],
+    "moves": [
+     "bounce",
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When she came out, she was all blue! She ran back to the forest.",
+    "ur": "جب وہ باہر نکلی تو پوری نیلی ہو چکی تھی۔ وہ بھاگ کر جنگل واپس آ گئی۔",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The animals had never seen a blue animal. 'Who are you?' they asked.",
+    "ur": "جانوروں نے کبھی نیلا جانور نہیں دیکھا تھا۔ انہوں نے پوچھا: ”تم کون ہو؟“",
+    "bg": "forest",
+    "art": [
+     "deer",
+     "monkey",
+     "rabbit"
+    ],
+    "moves": [
+     "walk",
+     "bounce",
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'I am a special queen from the sky,' she said. 'You must bring me food.' The animals believed her.",
+    "ur": "وہ بولی: ”میں آسمان سے آئی ہوئی خاص ملکہ ہوں۔ تم مجھے کھانا لا کر دو۔“ جانوروں نے اس کی بات مان لی۔",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "crown"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then it rained. The blue colour washed away, and everyone saw she was just a fox!",
+    "ur": "پھر بارش ہوئی۔ نیلا رنگ دھل گیا اور سب نے دیکھ لیا کہ وہ تو بس ایک لومڑی تھی۔",
+    "bg": "forest",
+    "art": [
+     "rain",
+     "fox"
+    ],
+    "moves": [
+     "float",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The fox felt silly. 'I am sorry I lied,' she said. 'I will be just me from now on.'",
+    "ur": "لومڑی شرمندہ ہوئی اور بولی: ”مجھے افسوس ہے کہ میں نے جھوٹ بولا۔ اب سے میں جیسی ہوں ویسی ہی رہوں گی۔“",
+    "bg": "forest",
+    "art": [
+     "fox",
+     "rainbow"
+    ],
+    "moves": [
+     "walk",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_little_hen_and_bread",
+  "title_en": "The Little Hen and the Bread",
+  "title_ur": "ننھی مرغی اور روٹی",
+  "age": "3-5",
+  "color": "#FFB3C7",
+  "cover_art": "hen",
+  "moral_en": "Those who help with the work share the reward.",
+  "moral_ur": "جو محنت میں ساتھ دے، وہی پھل میں حصہ پاتا ہے۔",
+  "pages": [
+   {
+    "en": "A little hen found some wheat seeds. 'Who will help me plant them?' she asked.",
+    "ur": "ایک ننھی مرغی کو گندم کے کچھ دانے ملے۔ اس نے پوچھا: ”انہیں بونے میں کون میری مدد کرے گا؟“",
+    "bg": "farm",
+    "art": [
+     "hen",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Not I,' said the cat. 'Not I,' said the dog. 'Not I,' said the duck.",
+    "ur": "بلی بولی: ”میں نہیں۔“ کتا بولا: ”میں نہیں۔“ بطخ بولی: ”میں نہیں۔“",
+    "bg": "farm",
+    "art": [
+     "cat",
+     "dog",
+     "duck"
+    ],
+    "moves": [
+     "sleep",
+     "sleep",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "So the little hen planted the seeds all by herself. The wheat grew tall and golden.",
+    "ur": "تو ننھی مرغی نے اکیلے ہی دانے بو دیے۔ گندم لمبی اور سنہری ہو گئی۔",
+    "bg": "farm",
+    "art": [
+     "hen",
+     "grass",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "grow",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She cut the wheat, took it to the mill and baked a lovely loaf of bread. All by herself!",
+    "ur": "اس نے گندم کاٹی، چکی پر لے گئی اور مزے کی روٹی پکائی۔ سب کچھ اکیلے۔",
+    "bg": "home",
+    "art": [
+     "hen",
+     "bread"
+    ],
+    "moves": [
+     "walk",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Who will help me eat the bread?' she asked. 'I will! I will! I will!' said everyone.",
+    "ur": "اس نے پوچھا: ”یہ روٹی کھانے میں کون میری مدد کرے گا؟“ سب بولے: ”میں، میں، میں۔“",
+    "bg": "home",
+    "art": [
+     "cat",
+     "dog",
+     "duck"
+    ],
+    "moves": [
+     "hop",
+     "bounce",
+     "hop"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'You did not help me work,' said the hen. The friends felt sorry. 'Next time we will help,' they said.",
+    "ur": "مرغی بولی: ”تم نے کام میں میری مدد نہیں کی۔“ دوست شرمندہ ہوئے اور بولے: ”اگلی بار ہم ضرور مدد کریں گے۔“",
+    "bg": "home",
+    "art": [
+     "hen",
+     "cat",
+     "dog"
+    ],
+    "moves": [
+     "walk",
+     "sway",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "And the next time, everyone helped. Then everyone shared the warm bread together.",
+    "ur": "اگلی بار سب نے مدد کی۔ پھر سب نے مل کر گرم گرم روٹی کھائی۔",
+    "bg": "farm",
+    "art": [
+     "bread",
+     "hen",
+     "duck"
+    ],
+    "moves": [
+     "float",
+     "hop",
+     "walk"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_parrot_who_flew_free",
+  "title_en": "The Parrot Who Wanted to Fly",
+  "title_ur": "اڑنا چاہنے والا طوطا",
+  "age": "5-8",
+  "color": "#FFD966",
+  "cover_art": "parrot",
+  "moral_en": "Birds and animals need care and freedom. Be kind to them.",
+  "moral_ur": "پرندوں اور جانوروں کو پیار اور آزادی چاہیے، ان پر رحم کرو۔",
+  "pages": [
+   {
+    "en": "A trader named Yusuf had a green parrot in a cage. The parrot could talk.",
+    "ur": "یوسف نام کے ایک تاجر کے پاس پنجرے میں ایک ہرا طوطا تھا۔ طوطا باتیں کر سکتا تھا۔",
+    "bg": "home",
+    "art": [
+     "parrot",
+     "house"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Yusuf was going on a long trip. 'What gift shall I bring you?' he asked the parrot.",
+    "ur": "یوسف ایک لمبے سفر پر جا رہا تھا۔ اس نے طوطے سے پوچھا: ”تمہارے لیے کیا تحفہ لاؤں؟“",
+    "bg": "home",
+    "art": [
+     "parrot",
+     "gift"
+    ],
+    "moves": [
+     "bounce",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Please say salaam to the parrots in the forest. Tell them I miss the sky,' said the parrot.",
+    "ur": "طوطا بولا: ”جنگل کے طوطوں کو میرا سلام کہنا۔ انہیں بتانا کہ مجھے آسمان یاد آتا ہے۔“",
+    "bg": "home",
+    "art": [
+     "parrot",
+     "cloud"
+    ],
+    "moves": [
+     "sway",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "In the forest, Yusuf gave the message. One wild parrot listened, then lay very still on a branch.",
+    "ur": "جنگل میں یوسف نے پیغام دیا۔ ایک جنگلی طوطے نے سنا اور پھر ٹہنی پر بالکل بے حرکت لیٹ گیا۔",
+    "bg": "forest",
+    "art": [
+     "parrot",
+     "tree"
+    ],
+    "moves": [
+     "sleep",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At home, Yusuf told the story. His parrot also lay very still in the cage. Yusuf opened the door to check on him.",
+    "ur": "گھر آ کر یوسف نے یہ بات سنائی۔ اس کا طوطا بھی پنجرے میں بالکل بے حرکت لیٹ گیا۔ یوسف نے دیکھنے کے لیے دروازہ کھولا۔",
+    "bg": "home",
+    "art": [
+     "parrot",
+     "door"
+    ],
+    "moves": [
+     "sleep",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Whoosh! The parrot flew out to a tree. 'Thank you! The wild parrot taught me this trick,' he said.",
+    "ur": "طوطا پھُر سے اڑ کر درخت پر جا بیٹھا اور بولا: ”شکریہ۔ یہ ترکیب مجھے جنگلی طوطے نے سکھائی تھی۔“",
+    "bg": "sky",
+    "art": [
+     "parrot",
+     "tree"
+    ],
+    "moves": [
+     "fly",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Yusuf smiled. 'Birds love to fly. Be free, my friend.' The parrot came to visit him every morning.",
+    "ur": "یوسف مسکرایا: ”پرندوں کو اڑنا پسند ہے۔ آزاد رہو میرے دوست۔“ طوطا ہر صبح اس سے ملنے آتا تھا۔",
+    "bg": "sky",
+    "art": [
+     "parrot",
+     "sun"
+    ],
+    "moves": [
+     "fly",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_owl_and_grasshopper",
+  "title_en": "The Owl and the Grasshopper",
+  "title_ur": "الو اور ٹڈا",
+  "age": "3-5",
+  "color": "#C7B3F5",
+  "cover_art": "owl",
+  "moral_en": "Be thoughtful and do not disturb others when they rest.",
+  "moral_ur": "دوسروں کے آرام کا خیال رکھو۔",
+  "pages": [
+   {
+    "en": "An old owl slept in a tree all day. At night, he woke up to look around.",
+    "ur": "ایک بوڑھا الو سارا دن درخت پر سوتا تھا۔ رات کو وہ جاگ کر ادھر ادھر دیکھتا تھا۔",
+    "bg": "forest",
+    "art": [
+     "owl",
+     "tree"
+    ],
+    "moves": [
+     "sleep",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One sunny day, a grasshopper sat under the tree. He chirped loudly, 'Chirp! Chirp! Chirp!'",
+    "ur": "ایک دھوپ والے دن ایک ٹڈا درخت کے نیچے بیٹھ گیا۔ وہ زور زور سے بولنے لگا: ”چر چر چر۔“",
+    "bg": "forest",
+    "art": [
+     "grasshopper",
+     "sun"
+    ],
+    "moves": [
+     "hop",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Please be quiet,' said the owl. 'I am trying to sleep.'",
+    "ur": "الو نے کہا: ”مہربانی کر کے خاموش رہو۔ میں سونے کی کوشش کر رہا ہوں۔“",
+    "bg": "forest",
+    "art": [
+     "owl"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "But the grasshopper chirped even louder. The owl could not sleep at all.",
+    "ur": "مگر ٹڈا اور بھی زور سے بولنے لگا۔ الو بالکل نہ سو سکا۔",
+    "bg": "forest",
+    "art": [
+     "grasshopper",
+     "owl"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then the grasshopper thought, 'How would I feel if someone woke me up?' He felt sorry.",
+    "ur": "پھر ٹڈے نے سوچا: ”اگر کوئی مجھے جگائے تو مجھے کیسا لگے گا؟“ اسے افسوس ہوا۔",
+    "bg": "forest",
+    "art": [
+     "grasshopper"
+    ],
+    "moves": [
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He hopped to the far field to sing. The owl slept well, and at night they said salaam as friends.",
+    "ur": "وہ پھدک کر دور کھیت میں گانے چلا گیا۔ الو آرام سے سویا اور رات کو دونوں نے دوستوں کی طرح سلام کیا۔",
+    "bg": "night",
+    "art": [
+     "owl",
+     "grasshopper",
+     "moon"
+    ],
+    "moves": [
+     "sway",
+     "hop",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_thankful_peacock",
+  "title_en": "The Thankful Peacock",
+  "title_ur": "شکر گزار مور",
+  "age": "3-5",
+  "color": "#8FDCC2",
+  "cover_art": "peacock",
+  "moral_en": "Everyone has their own gifts. Say Alhamdulillah for yours.",
+  "moral_ur": "ہر ایک کے پاس اپنی خوبی ہے، اپنی خوبی پر الحمدللہ کہو۔",
+  "pages": [
+   {
+    "en": "A peacock had beautiful blue and green feathers. When he opened them, they looked like a big fan.",
+    "ur": "ایک مور کے پر بہت خوبصورت نیلے اور ہرے تھے۔ جب وہ انہیں کھولتا تو وہ ایک بڑے پنکھے جیسے لگتے۔",
+    "bg": "grass",
+    "art": [
+     "peacock"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, he heard a little bird singing a sweet song in a tree.",
+    "ur": "ایک دن اس نے ایک ننھی چڑیا کو درخت پر میٹھا گیت گاتے سنا۔",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "tree"
+    ],
+    "moves": [
+     "fly",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The peacock tried to sing too. But his voice was loud and funny. He felt sad.",
+    "ur": "مور نے بھی گانے کی کوشش کی۔ مگر اس کی آواز اونچی اور عجیب سی تھی۔ وہ اداس ہو گیا۔",
+    "bg": "grass",
+    "art": [
+     "peacock"
+    ],
+    "moves": [
+     "sleep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'Why are you sad?' asked the little bird. 'I cannot sing like you,' said the peacock.",
+    "ur": "ننھی چڑیا نے پوچھا: ”تم اداس کیوں ہو؟“ مور بولا: ”میں تمہاری طرح گا نہیں سکتا۔“",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "peacock"
+    ],
+    "moves": [
+     "fly",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'But look at your lovely feathers!' said the bird. 'I cannot do that. We each have our own gift.'",
+    "ur": "چڑیا بولی: ”مگر اپنے پیارے پیارے پر تو دیکھو۔ میں ایسا نہیں کر سکتی۔ ہر ایک کے پاس اپنی خوبی ہے۔“",
+    "bg": "grass",
+    "art": [
+     "peacock",
+     "bird"
+    ],
+    "moves": [
+     "spin",
+     "fly"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The peacock smiled and opened his feathers wide. 'Alhamdulillah for my gift,' he said.",
+    "ur": "مور مسکرایا اور اپنے پر پورے کھول دیے۔ وہ بولا: ”میری خوبی پر الحمدللہ۔“",
+    "bg": "grass",
+    "art": [
+     "peacock",
+     "rainbow"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_deer_and_his_legs",
+  "title_en": "The Deer and His Legs",
+  "title_ur": "ہرن اور اس کی ٹانگیں",
+  "age": "5-8",
+  "color": "#FFC9A8",
+  "cover_art": "deer",
+  "moral_en": "The plain things we have can be our greatest blessings.",
+  "moral_ur": "جو سادہ چیزیں ہمارے پاس ہیں وہ بھی بڑی نعمت ہوتی ہیں۔",
+  "pages": [
+   {
+    "en": "A deer went to a pond to drink. He saw his face in the water.",
+    "ur": "ایک ہرن پانی پینے تالاب پر گیا۔ اسے پانی میں اپنی شکل نظر آئی۔",
+    "bg": "forest",
+    "art": [
+     "deer",
+     "water"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'My horns are so big and pretty!' he said. 'But my legs are so thin. I do not like them.'",
+    "ur": "وہ بولا: ”میرے سینگ کتنے بڑے اور خوبصورت ہیں۔ مگر میری ٹانگیں تو بہت پتلی ہیں۔ مجھے یہ پسند نہیں۔“",
+    "bg": "forest",
+    "art": [
+     "deer"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Just then, a big storm came. The wind blew hard and the rain fell. Whoosh!",
+    "ur": "اسی وقت ایک بڑا طوفان آیا۔ تیز ہوا چلی اور بارش ہونے لگی۔",
+    "bg": "forest",
+    "art": [
+     "rain",
+     "cloud",
+     "tree"
+    ],
+    "moves": [
+     "float",
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The deer ran fast on his thin legs to find a safe place.",
+    "ur": "ہرن محفوظ جگہ ڈھونڈنے کے لیے اپنی پتلی ٹانگوں پر تیزی سے بھاگا۔",
+    "bg": "forest",
+    "art": [
+     "deer",
+     "rain"
+    ],
+    "moves": [
+     "hop",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "But his big horns got stuck in the bushes. A little monkey came and helped him get free.",
+    "ur": "مگر اس کے بڑے سینگ جھاڑیوں میں پھنس گئے۔ ایک ننھے بندر نے آ کر اسے چھڑانے میں مدد کی۔",
+    "bg": "forest",
+    "art": [
+     "deer",
+     "monkey",
+     "tree"
+    ],
+    "moves": [
+     "wiggle",
+     "bounce",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Safe in a cave, the deer said, 'My thin legs helped me run. Every part of me is a gift. Alhamdulillah!'",
+    "ur": "ایک غار میں محفوظ ہو کر ہرن بولا: ”میری پتلی ٹانگوں نے مجھے بھگایا۔ میرا ہر حصہ نعمت ہے۔ الحمدللہ۔“",
+    "bg": "forest",
+    "art": [
+     "deer",
+     "mountain"
+    ],
+    "moves": [
+     "sleep",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_elephant_and_dog",
+  "title_en": "The Elephant and the Little Dog",
+  "title_ur": "ہاتھی اور ننھا کتا",
+  "age": "4-6",
+  "color": "#B5E8F7",
+  "cover_art": "elephant",
+  "moral_en": "Good friends make each other happy.",
+  "moral_ur": "اچھے دوست ایک دوسرے کو خوش رکھتے ہیں۔",
+  "pages": [
+   {
+    "en": "A big elephant lived in a king's garden. Every day, a little dog came to eat the rice that fell from his plate.",
+    "ur": "ایک بادشاہ کے باغ میں ایک بڑا ہاتھی رہتا تھا۔ روز ایک ننھا کتا آتا اور اس کی تھالی سے گرے چاول کھاتا۔",
+    "bg": "farm",
+    "art": [
+     "elephant",
+     "dog",
+     "rice"
+    ],
+    "moves": [
+     "walk",
+     "walk",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The elephant and the dog became best friends. They played and ate together every day.",
+    "ur": "ہاتھی اور کتا پکے دوست بن گئے۔ وہ روز مل کر کھیلتے اور کھاتے۔",
+    "bg": "farm",
+    "art": [
+     "elephant",
+     "dog",
+     "ball"
+    ],
+    "moves": [
+     "walk",
+     "hop",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, a man took the little dog far away to his village.",
+    "ur": "ایک دن ایک آدمی ننھے کتے کو دور اپنے گاؤں لے گیا۔",
+    "bg": "farm",
+    "art": [
+     "dog",
+     "house"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The elephant was very sad. He did not eat. He did not play. He did not even take a bath.",
+    "ur": "ہاتھی بہت اداس ہو گیا۔ نہ وہ کھاتا، نہ کھیلتا، نہ ہی نہاتا۔",
+    "bg": "farm",
+    "art": [
+     "elephant"
+    ],
+    "moves": [
+     "sleep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The kind king asked, 'Why is my elephant sad?' A wise man said, 'He misses his friend, the little dog.'",
+    "ur": "رحم دل بادشاہ نے پوچھا: ”میرا ہاتھی اداس کیوں ہے؟“ ایک عقل مند آدمی نے کہا: ”اسے اپنا دوست ننھا کتا یاد آتا ہے۔“",
+    "bg": "farm",
+    "art": [
+     "crown",
+     "elephant"
+    ],
+    "moves": [
+     "spin",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The king brought the little dog back. The elephant waved his trunk with joy, and the friends played all day!",
+    "ur": "بادشاہ ننھے کتے کو واپس لے آیا۔ ہاتھی نے خوشی سے سونڈ ہلائی اور دونوں دوست سارا دن کھیلتے رہے۔",
+    "bg": "farm",
+    "art": [
+     "elephant",
+     "dog"
+    ],
+    "moves": [
+     "bounce",
+     "hop"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_ants_and_the_mango",
+  "title_en": "The Ants and the Big Mango",
+  "title_ur": "چیونٹیاں اور بڑا آم",
+  "age": "3-5",
+  "color": "#FFD966",
+  "cover_art": "ant",
+  "moral_en": "Together, small friends can do big things.",
+  "moral_ur": "مل جل کر ننھے دوست بھی بڑے کام کر سکتے ہیں۔",
+  "pages": [
+   {
+    "en": "A little ant found a big, sweet mango under a tree. 'Yum! Food for winter!' she said.",
+    "ur": "ایک ننھی چیونٹی کو درخت کے نیچے ایک بڑا میٹھا آم ملا۔ وہ بولی: ”مزے دار۔ سردیوں کے لیے کھانا۔“",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "mango",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "bounce",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She pushed and pulled. But the mango did not move at all.",
+    "ur": "اس نے دھکا دیا اور کھینچا۔ مگر آم ذرا بھی نہ ہلا۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "mango"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A grasshopper laughed. 'You are too small!' The ant did not give up.",
+    "ur": "ایک ٹڈا ہنسا: ”تم بہت چھوٹی ہو۔“ مگر چیونٹی نے ہمت نہ ہاری۔",
+    "bg": "grass",
+    "art": [
+     "grasshopper",
+     "ant"
+    ],
+    "moves": [
+     "hop",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She called her friends. 'Please come and help!' Ten ants came, then twenty, then fifty!",
+    "ur": "اس نے اپنی سہیلیوں کو بلایا: ”آؤ میری مدد کرو۔“ دس چیونٹیاں آئیں، پھر بیس، پھر پچاس۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "ant",
+     "ant"
+    ],
+    "moves": [
+     "walk",
+     "walk",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They all said Bismillah and lifted the mango together. Step by step, they carried it home.",
+    "ur": "سب نے بسم اللہ پڑھی اور مل کر آم اٹھا لیا۔ قدم قدم چل کر وہ اسے گھر لے گئیں۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "mango"
+    ],
+    "moves": [
+     "walk",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The grasshopper said, 'Wow! You are small, but together you are strong.' The ants shared a piece with him too.",
+    "ur": "ٹڈا بولا: ”واہ۔ تم چھوٹی ہو مگر مل کر بہت طاقتور ہو۔“ چیونٹیوں نے اسے بھی آم کا ایک ٹکڑا دیا۔",
+    "bg": "grass",
+    "art": [
+     "grasshopper",
+     "ant",
+     "mango"
+    ],
+    "moves": [
+     "hop",
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "a_duck_who_shared",
+  "title_en": "The Little Duck Who Shared",
+  "title_ur": "بانٹنے والی ننھی بطخ",
+  "age": "3-5",
+  "color": "#7EC8F2",
+  "cover_art": "duck",
+  "moral_en": "Sharing makes everyone happy, including you.",
+  "moral_ur": "بانٹنے سے سب خوش ہوتے ہیں، تم بھی۔",
+  "pages": [
+   {
+    "en": "A little duck lived by a pond. She found a big piece of bread on the grass.",
+    "ur": "ایک ننھی بطخ تالاب کے پاس رہتی تھی۔ اسے گھاس پر روٹی کا ایک بڑا ٹکڑا ملا۔",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "bread"
+    ],
+    "moves": [
+     "walk",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "'This is all mine!' she said, and hid the bread behind a rock.",
+    "ur": "وہ بولی: ”یہ سب میرا ہے۔“ اور اس نے روٹی ایک پتھر کے پیچھے چھپا دی۔",
+    "bg": "grass",
+    "art": [
+     "duck"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A fish, a frog and a little bird were hungry. They looked at the duck with big eyes.",
+    "ur": "ایک مچھلی، ایک مینڈک اور ایک ننھی چڑیا بھوکے تھے۔ وہ بڑی بڑی آنکھوں سے بطخ کو دیکھ رہے تھے۔",
+    "bg": "grass",
+    "art": [
+     "fish",
+     "frog",
+     "bird"
+    ],
+    "moves": [
+     "swim",
+     "hop",
+     "fly"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor flew down softly. 'Little duck, how do you feel when someone shares with you?' she asked.",
+    "ur": "نور آہستہ سے اڑ کر آئی اور پوچھا: ”ننھی بطخ، جب کوئی تمہارے ساتھ کچھ بانٹتا ہے تو تمہیں کیسا لگتا ہے؟“",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "star"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": true
+   },
+   {
+    "en": "'I feel happy,' said the duck. She broke the bread into small pieces. 'One for you, and you, and you!'",
+    "ur": "بطخ بولی: ”مجھے خوشی ہوتی ہے۔“ اس نے روٹی کے چھوٹے چھوٹے ٹکڑے کیے: ”ایک تمہارا، ایک تمہارا اور ایک تمہارا۔“",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "bread"
+    ],
+    "moves": [
+     "hop",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Everyone ate and laughed together. The little duck felt the happiest of all.",
+    "ur": "سب نے مل کر کھایا اور خوب ہنسے۔ ننھی بطخ سب سے زیادہ خوش تھی۔",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "fish",
+     "frog"
+    ],
+    "moves": [
+     "swim",
+     "swim",
+     "hop"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "a_saras_lost_kitten",
+  "title_en": "Sara and the Lost Kitten",
+  "title_ur": "سارہ اور کھویا ہوا بلی کا بچہ",
+  "age": "3-5",
+  "color": "#FFB3C7",
+  "cover_art": "cat",
+  "moral_en": "Stay calm, ask for help, and look carefully.",
+  "moral_ur": "گھبراؤ نہیں، مدد مانگو اور دھیان سے ڈھونڈو۔",
+  "pages": [
+   {
+    "en": "Sara had a fluffy white kitten called Moti. One morning, Moti was not in her basket.",
+    "ur": "سارہ کے پاس موتی نام کا ایک سفید روئی جیسا بلی کا بچہ تھا۔ ایک صبح موتی اپنی ٹوکری میں نہیں تھی۔",
+    "bg": "home",
+    "art": [
+     "cat",
+     "box"
+    ],
+    "moves": [
+     "sleep",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Sara looked under the bed. She looked behind the door. No Moti!",
+    "ur": "سارہ نے بستر کے نیچے دیکھا۔ دروازے کے پیچھے دیکھا۔ موتی کہیں نہیں تھی۔",
+    "bg": "home",
+    "art": [
+     "bed",
+     "door"
+    ],
+    "moves": [
+     "sway",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Sara began to cry. Then Noor came. 'Do not worry, Sara. Let us look together, slowly and carefully.'",
+    "ur": "سارہ رونے لگی۔ پھر نور آئی اور بولی: ”فکر نہ کرو سارہ۔ آؤ مل کر آرام سے اور دھیان سے ڈھونڈتے ہیں۔“",
+    "bg": "home",
+    "art": [
+     "star"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": true
+   },
+   {
+    "en": "They asked the hen in the yard. 'Cluck! I saw a kitten go to the garden,' said the hen.",
+    "ur": "انہوں نے صحن میں مرغی سے پوچھا۔ مرغی بولی: ”کٹ کٹ۔ میں نے ایک بلی کا بچہ باغ کی طرف جاتے دیکھا تھا۔“",
+    "bg": "farm",
+    "art": [
+     "hen"
+    ],
+    "moves": [
+     "walk"
+    ],
+    "noor": true
+   },
+   {
+    "en": "In the garden, they heard a soft 'Meow.' Moti was sitting in a flower pot, playing with a butterfly!",
+    "ur": "باغ میں انہیں ہلکی سی میاؤں سنائی دی۔ موتی ایک گملے میں بیٹھی تتلی سے کھیل رہی تھی۔",
+    "bg": "grass",
+    "art": [
+     "cat",
+     "butterfly",
+     "flower"
+    ],
+    "moves": [
+     "wiggle",
+     "fly",
+     "sway"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Sara hugged Moti tight. 'Alhamdulillah! Thank you, Noor,' she said. Moti purred happily.",
+    "ur": "سارہ نے موتی کو زور سے گلے لگا لیا۔ ”الحمدللہ۔ شکریہ نور۔“ موتی خوشی سے غرغرانے لگی۔",
+    "bg": "home",
+    "art": [
+     "cat"
+    ],
+    "moves": [
+     "sleep"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "b_hamza_first_day_school",
+  "title_en": "Hamza's First Day at School",
+  "title_ur": "حمزہ کا اسکول میں پہلا دن",
+  "age": "3-5",
+  "color": "#7EC8F2",
+  "cover_art": "bag",
+  "moral_en": "Be brave in new places, and be a friend to others.",
+  "moral_ur": "نئی جگہ پر ہمت رکھو اور دوسروں کے دوست بنو۔",
+  "pages": [
+   {
+    "en": "Hamza woke up early. Today was his first day at school.",
+    "ur": "حمزہ صبح سویرے جاگ گیا۔ آج اسکول میں اس کا پہلا دن تھا۔",
+    "bg": "home",
+    "art": [
+     "sun",
+     "bag"
+    ],
+    "moves": [
+     "spin",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ammi gave him a new bag and a pencil. But Hamza felt a little scared.",
+    "ur": "امی نے اسے نیا بستہ اور پنسل دی۔ مگر حمزہ کو تھوڑا ڈر لگ رہا تھا۔",
+    "bg": "home",
+    "art": [
+     "bag",
+     "pencil"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor flew down softly. \"Be brave, Hamza. New places can become happy places,\" she said.",
+    "ur": "نور آہستہ سے اڑ کر نیچے آئی۔ \"ہمت کرو حمزہ۔ نئی جگہیں بھی خوشی کی جگہیں بن جاتی ہیں،\" اس نے کہا۔",
+    "bg": "home",
+    "art": [
+     "star",
+     "bag"
+    ],
+    "moves": [
+     "spin",
+     "bounce"
+    ],
+    "noor": true
+   },
+   {
+    "en": "At school, the teacher smiled and said, \"Assalamu Alaikum, Hamza!\"",
+    "ur": "اسکول میں استانی نے مسکرا کر کہا، \"السلام علیکم، حمزہ!\"",
+    "bg": "school",
+    "art": [
+     "book",
+     "clock"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A boy named Bilal sat all alone. Hamza shared his colour pencils with him.",
+    "ur": "بلال نام کا ایک لڑکا اکیلا بیٹھا تھا۔ حمزہ نے اپنی رنگین پنسلیں اس کے ساتھ بانٹیں۔",
+    "bg": "school",
+    "art": [
+     "pencil",
+     "book"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They drew a big sun and a kite together.",
+    "ur": "دونوں نے مل کر ایک بڑا سورج اور ایک پتنگ بنائی۔",
+    "bg": "school",
+    "art": [
+     "sun",
+     "kite"
+    ],
+    "moves": [
+     "spin",
+     "fly"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At home time, Hamza ran to Ammi. \"School is fun! I made a friend!\" Noor smiled.",
+    "ur": "چھٹی کے وقت حمزہ دوڑ کر امی کے پاس گیا۔ \"اسکول بہت مزے کا ہے! میں نے ایک دوست بنایا!\" نور مسکرا دی۔",
+    "bg": "home",
+    "art": [
+     "bag",
+     "star"
+    ],
+    "moves": [
+     "bounce",
+     "spin"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "b_ayesha_eid_balloons",
+  "title_en": "Ayesha's Eid Balloons",
+  "title_ur": "عائشہ کے عید کے غبارے",
+  "age": "3-5",
+  "color": "#FFB3C7",
+  "cover_art": "balloon",
+  "moral_en": "Eid joy grows when we share it.",
+  "moral_ur": "عید کی خوشی بانٹنے سے بڑھتی ہے۔",
+  "pages": [
+   {
+    "en": "It was Eid morning! Ayesha wore her new shirt and new shoes.",
+    "ur": "عید کی صبح تھی! عائشہ نے نئی قمیص اور نئے جوتے پہنے۔",
+    "bg": "home",
+    "art": [
+     "shirt",
+     "shoe"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Abbu and Ayesha's brother went to the mosque for the Eid prayer.",
+    "ur": "ابو اور عائشہ کا بھائی عید کی نماز کے لیے مسجد گئے۔",
+    "bg": "sky",
+    "art": [
+     "mosque",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Everyone hugged and said, \"Eid Mubarak!\" Dadi gave Ayesha her Eidi.",
+    "ur": "سب نے گلے مل کر کہا، \"عید مبارک!\" دادی نے عائشہ کو عیدی دی۔",
+    "bg": "home",
+    "art": [
+     "gift",
+     "cake"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At the Eid fair, Ayesha bought two red balloons.",
+    "ur": "عید کے میلے میں عائشہ نے دو لال غبارے خریدے۔",
+    "bg": "grass",
+    "art": [
+     "balloon",
+     "icecream"
+    ],
+    "moves": [
+     "fly",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She saw little Rida sitting sadly under a tree. Rida had no balloon.",
+    "ur": "اس نے ننھی ردا کو ایک درخت کے نیچے اداس بیٹھے دیکھا۔ ردا کے پاس کوئی غبارہ نہیں تھا۔",
+    "bg": "grass",
+    "art": [
+     "balloon",
+     "tree"
+    ],
+    "moves": [
+     "fly",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ayesha gave one balloon to Rida. Rida smiled a big smile.",
+    "ur": "عائشہ نے ایک غبارہ ردا کو دے دیا۔ ردا کھل کر مسکرائی۔",
+    "bg": "grass",
+    "art": [
+     "balloon",
+     "flower"
+    ],
+    "moves": [
+     "fly",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Sharing makes Eid even happier,\" said Dadi.",
+    "ur": "\"بانٹنے سے عید کی خوشی اور بڑھ جاتی ہے،\" دادی نے کہا۔",
+    "bg": "home",
+    "art": [
+     "cake",
+     "gift"
+    ],
+    "moves": [
+     "wiggle",
+     "bounce"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_zainab_iftar_helper",
+  "title_en": "Zainab's Iftar Table",
+  "title_ur": "زینب کا افطار دسترخوان",
+  "age": "4-6",
+  "color": "#C7B3F5",
+  "cover_art": "plate",
+  "moral_en": "Helping and waiting patiently make iftar sweeter.",
+  "moral_ur": "مدد اور صبر سے افطار اور بھی میٹھا لگتا ہے۔",
+  "pages": [
+   {
+    "en": "It was Ramadan. The grown-ups in the family were fasting from morning till sunset.",
+    "ur": "رمضان کا مہینہ تھا۔ گھر کے بڑے صبح سے شام تک روزہ رکھتے تھے۔",
+    "bg": "home",
+    "art": [
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Zainab wanted to help Ammi get the iftar ready.",
+    "ur": "زینب افطاری تیار کرنے میں امی کی مدد کرنا چاہتی تھی۔",
+    "bg": "home",
+    "art": [
+     "plate",
+     "spoon"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She washed the fruit and put it on a big plate.",
+    "ur": "اس نے پھل دھوئے اور ایک بڑی پلیٹ میں سجائے۔",
+    "bg": "home",
+    "art": [
+     "watermelon",
+     "banana",
+     "plate"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She filled the jug with cool water and set out the cups.",
+    "ur": "اس نے جگ میں ٹھنڈا پانی بھرا اور کپ رکھے۔",
+    "bg": "home",
+    "art": [
+     "jug",
+     "cup"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Zainab felt hungry too, but she waited patiently with everyone.",
+    "ur": "زینب کو بھی بھوک لگی تھی، مگر اس نے سب کے ساتھ صبر سے انتظار کیا۔",
+    "bg": "home",
+    "art": [
+     "clock",
+     "sun"
+    ],
+    "moves": [
+     "spin",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The sun went down, and the adhan came from the mosque.",
+    "ur": "سورج ڈوب گیا اور مسجد سے اذان کی آواز آئی۔",
+    "bg": "night",
+    "art": [
+     "mosque",
+     "moon"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Everyone said Bismillah and ate together. \"Thank you for helping, Zainab,\" said Abbu.",
+    "ur": "سب نے بسم اللہ پڑھ کر مل کر کھایا۔ \"مدد کرنے کا شکریہ، زینب،\" ابو نے کہا۔",
+    "bg": "home",
+    "art": [
+     "plate",
+     "watermelon",
+     "cup"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_omar_village_visit",
+  "title_en": "Omar Visits the Village",
+  "title_ur": "عمر گاؤں گیا",
+  "age": "4-6",
+  "color": "#7ED67A",
+  "cover_art": "hen",
+  "moral_en": "Love our grandparents and help them.",
+  "moral_ur": "اپنے نانا نانی سے پیار کرو اور ان کی مدد کرو۔",
+  "pages": [
+   {
+    "en": "Omar went to Nana's village by train.",
+    "ur": "عمر ریل گاڑی میں بیٹھ کر نانا کے گاؤں گیا۔",
+    "bg": "sky",
+    "art": [
+     "train",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The village had green fields, a big tree and a little river.",
+    "ur": "گاؤں میں ہرے بھرے کھیت، ایک بڑا درخت اور ایک چھوٹی سی ندی تھی۔",
+    "bg": "farm",
+    "art": [
+     "tree",
+     "river"
+    ],
+    "moves": [
+     "sway",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "In the morning, Omar helped Nana feed the hens.",
+    "ur": "صبح عمر نے نانا کے ساتھ مرغیوں کو دانہ ڈالا۔",
+    "bg": "farm",
+    "art": [
+     "hen",
+     "corn"
+    ],
+    "moves": [
+     "walk",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Nani gave him fresh milk from the cow. \"Say Alhamdulillah,\" she said.",
+    "ur": "نانی نے اسے گائے کا تازہ دودھ دیا۔ \"الحمدللہ کہو،\" انہوں نے کہا۔",
+    "bg": "farm",
+    "art": [
+     "cow",
+     "milk"
+    ],
+    "moves": [
+     "walk",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Omar helped pick red tomatoes and orange carrots.",
+    "ur": "عمر نے لال ٹماٹر اور نارنجی گاجریں توڑنے میں مدد کی۔",
+    "bg": "farm",
+    "art": [
+     "tomato",
+     "carrot"
+    ],
+    "moves": [
+     "grow",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At night, the village sky was full of shining stars.",
+    "ur": "رات کو گاؤں کا آسمان چمکتے تاروں سے بھرا ہوا تھا۔",
+    "bg": "night",
+    "art": [
+     "star",
+     "moon"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When it was time to go, Omar hugged Nana and Nani. \"I will come again soon!\"",
+    "ur": "جاتے وقت عمر نانا نانی سے گلے ملا۔ \"میں جلد پھر آؤں گا!\"",
+    "bg": "farm",
+    "art": [
+     "train",
+     "hen"
+    ],
+    "moves": [
+     "walk",
+     "walk"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_maryam_rainy_day",
+  "title_en": "Maryam's Rainy Day",
+  "title_ur": "مریم کا بارش والا دن",
+  "age": "3-5",
+  "color": "#B5E8F7",
+  "cover_art": "rain",
+  "moral_en": "Every day can be a good day when we are thankful.",
+  "moral_ur": "شکر کرنے والوں کے لیے ہر دن اچھا دن ہوتا ہے۔",
+  "pages": [
+   {
+    "en": "Pitter patter! The rain fell all day long.",
+    "ur": "ٹپ ٹپ! سارا دن بارش ہوتی رہی۔",
+    "bg": "sky",
+    "art": [
+     "rain",
+     "cloud"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Maryam could not play outside. She felt bored and grumpy.",
+    "ur": "مریم باہر نہیں کھیل سکتی تھی۔ وہ اکتا گئی اور منہ بنا کر بیٹھ گئی۔",
+    "bg": "home",
+    "art": [
+     "umbrella",
+     "ball"
+    ],
+    "moves": [
+     "wiggle",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor flew in. \"Rain is a gift from Allah. It helps the plants grow,\" she said.",
+    "ur": "نور اڑتی ہوئی آئی۔ \"بارش اللہ کی نعمت ہے۔ اس سے پودے بڑھتے ہیں،\" اس نے کہا۔",
+    "bg": "home",
+    "art": [
+     "star",
+     "flower"
+    ],
+    "moves": [
+     "spin",
+     "sway"
+    ],
+    "noor": true
+   },
+   {
+    "en": "\"Let us make the day fun indoors!\" said Noor. Maryam made a tent with a quilt.",
+    "ur": "\"آؤ گھر کے اندر ہی دن کو مزے دار بنائیں!\" نور نے کہا۔ مریم نے لحاف سے ایک خیمہ بنایا۔",
+    "bg": "home",
+    "art": [
+     "tent",
+     "quilt"
+    ],
+    "moves": [
+     "wiggle",
+     "sleep"
+    ],
+    "noor": true
+   },
+   {
+    "en": "She read a picture book with her little brother inside the tent.",
+    "ur": "اس نے خیمے کے اندر اپنے چھوٹے بھائی کے ساتھ تصویروں والی کتاب پڑھی۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "lamp"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ammi brought them warm milk and a slice of cake.",
+    "ur": "امی ان کے لیے گرم دودھ اور کیک کا ٹکڑا لائیں۔",
+    "bg": "home",
+    "art": [
+     "milk",
+     "cake"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When the rain stopped, a rainbow came out. \"This was the best rainy day!\" said Maryam.",
+    "ur": "جب بارش رکی تو آسمان پر قوس قزح نکل آئی۔ \"یہ بارش کا سب سے اچھا دن تھا!\" مریم نے کہا۔",
+    "bg": "sky",
+    "art": [
+     "rainbow",
+     "sun",
+     "flower"
+    ],
+    "moves": [
+     "float",
+     "spin",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_musa_little_red_car",
+  "title_en": "Musa's Little Red Car",
+  "title_ur": "موسیٰ کی ننھی لال گاڑی",
+  "age": "3-5",
+  "color": "#FF8A80",
+  "cover_art": "car",
+  "moral_en": "Return what you find, and take care of your things.",
+  "moral_ur": "جو چیز ملے وہ مالک کو لوٹاؤ اور اپنی چیزوں کا خیال رکھو۔",
+  "pages": [
+   {
+    "en": "Musa had a little red toy car. He loved it very much.",
+    "ur": "موسیٰ کے پاس ایک ننھی لال کھلونا گاڑی تھی۔ اسے وہ بہت پیاری تھی۔",
+    "bg": "home",
+    "art": [
+     "car"
+    ],
+    "moves": [
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day he played with it in the park. Then he went home for lunch.",
+    "ur": "ایک دن وہ پارک میں اس سے کھیلا۔ پھر دوپہر کے کھانے کے لیے گھر چلا گیا۔",
+    "bg": "grass",
+    "art": [
+     "car",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At night, Musa looked in his toy box. \"My car is lost!\" he cried.",
+    "ur": "رات کو موسیٰ نے اپنا کھلونوں کا ڈبا دیکھا۔ \"میری گاڑی کھو گئی!\" وہ رونے لگا۔",
+    "bg": "night",
+    "art": [
+     "moon",
+     "box"
+    ],
+    "moves": [
+     "float",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Abbu said softly, \"Let us think. Where did you play last?\"",
+    "ur": "ابو نے نرمی سے کہا، \"آؤ سوچیں۔ تم آخری بار کہاں کھیلے تھے؟\"",
+    "bg": "night",
+    "art": [
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "In the morning, a girl named Amina knocked on the door.",
+    "ur": "صبح امینہ نام کی ایک لڑکی نے دروازہ کھٹکھٹایا۔",
+    "bg": "home",
+    "art": [
+     "door",
+     "sun"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"I found this car in the park. Is it yours?\" she asked.",
+    "ur": "\"مجھے یہ گاڑی پارک میں ملی ہے۔ کیا یہ تمہاری ہے؟\" اس نے پوچھا۔",
+    "bg": "home",
+    "art": [
+     "car",
+     "hand"
+    ],
+    "moves": [
+     "walk",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Thank you, Amina!\" said Musa. From that day, he always put his toys away.",
+    "ur": "\"شکریہ، امینہ!\" موسیٰ نے کہا۔ اس دن کے بعد وہ ہمیشہ اپنے کھلونے سنبھال کر رکھتا تھا۔",
+    "bg": "home",
+    "art": [
+     "car",
+     "box"
+    ],
+    "moves": [
+     "walk",
+     "bounce"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_bilal_brave_at_doctor",
+  "title_en": "Bilal Is Brave at the Doctor",
+  "title_ur": "بلال ڈاکٹر کے پاس بہادر بنا",
+  "age": "3-5",
+  "color": "#8FDCC2",
+  "cover_art": "hand",
+  "moral_en": "Be brave; doctors are our helpers.",
+  "moral_ur": "بہادر بنو، ڈاکٹر ہمارے مددگار ہیں۔",
+  "pages": [
+   {
+    "en": "Bilal had a cough and a sore throat.",
+    "ur": "بلال کو کھانسی تھی اور اس کے گلے میں درد تھا۔",
+    "bg": "home",
+    "art": [
+     "bed",
+     "quilt"
+    ],
+    "moves": [
+     "sleep",
+     "sleep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ammi said, \"We will go to the doctor today.\" Bilal felt scared.",
+    "ur": "امی نے کہا، \"آج ہم ڈاکٹر کے پاس جائیں گے۔\" بلال ڈر گیا۔",
+    "bg": "home",
+    "art": [
+     "door",
+     "clock"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor sat on his shoulder. \"Doctors are our helpers. Take a deep breath,\" she whispered.",
+    "ur": "نور اس کے کندھے پر بیٹھ گئی۔ \"ڈاکٹر ہمارے مددگار ہوتے ہیں۔ گہری سانس لو،\" اس نے آہستہ سے کہا۔",
+    "bg": "home",
+    "art": [
+     "star"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": true
+   },
+   {
+    "en": "The kind doctor looked in his mouth and checked his ears.",
+    "ur": "مہربان ڈاکٹر نے اس کا منہ دیکھا اور کان بھی دیکھے۔",
+    "bg": "home",
+    "art": [
+     "mouth",
+     "ear"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"You need a small injection to get well fast,\" said the doctor.",
+    "ur": "\"جلدی ٹھیک ہونے کے لیے ایک چھوٹا سا ٹیکہ لگے گا،\" ڈاکٹر نے کہا۔",
+    "bg": "home",
+    "art": [
+     "hand"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Bilal held Ammi's hand and counted, \"One, two, three!\" It was over quickly.",
+    "ur": "بلال نے امی کا ہاتھ پکڑا اور گنا، \"ایک، دو، تین!\" ٹیکہ جلدی لگ گیا۔",
+    "bg": "home",
+    "art": [
+     "hand",
+     "star"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": true
+   },
+   {
+    "en": "\"You are very brave, Bilal!\" said the doctor. Soon Bilal was well and playing again.",
+    "ur": "\"تم بہت بہادر ہو، بلال!\" ڈاکٹر نے کہا۔ جلد ہی بلال ٹھیک ہو کر پھر سے کھیلنے لگا۔",
+    "bg": "grass",
+    "art": [
+     "ball",
+     "sun"
+    ],
+    "moves": [
+     "bounce",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_hira_says_sorry",
+  "title_en": "Hira Says Sorry",
+  "title_ur": "حرا نے معافی مانگی",
+  "age": "4-6",
+  "color": "#FFC9A8",
+  "cover_art": "kite",
+  "moral_en": "When we make a mistake, we say sorry and make it right.",
+  "moral_ur": "غلطی ہو جائے تو معافی مانگو اور اسے ٹھیک کرو۔",
+  "pages": [
+   {
+    "en": "Fatima had a pretty blue kite.",
+    "ur": "فاطمہ کے پاس ایک خوبصورت نیلی پتنگ تھی۔",
+    "bg": "sky",
+    "art": [
+     "kite",
+     "cloud"
+    ],
+    "moves": [
+     "fly",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hira wanted it. She grabbed the string and pulled hard.",
+    "ur": "حرا کو وہ چاہیے تھی۔ اس نے ڈور پکڑ کر زور سے کھینچی۔",
+    "bg": "grass",
+    "art": [
+     "kite",
+     "hand"
+    ],
+    "moves": [
+     "fly",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Rip! The kite tore and fell down. Fatima began to cry.",
+    "ur": "چرر! پتنگ پھٹ کر نیچے گر گئی۔ فاطمہ رونے لگی۔",
+    "bg": "grass",
+    "art": [
+     "kite",
+     "tree"
+    ],
+    "moves": [
+     "fly",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hira's heart felt heavy. She knew she had done wrong.",
+    "ur": "حرا کا دل بوجھل ہو گیا۔ اسے پتا تھا کہ اس نے غلطی کی ہے۔",
+    "bg": "grass",
+    "art": [
+     "flower"
+    ],
+    "moves": [
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She went to Fatima and said, \"I am sorry. I should have asked.\"",
+    "ur": "وہ فاطمہ کے پاس گئی اور بولی، \"مجھے معاف کر دو۔ مجھے پوچھنا چاہیے تھا۔\"",
+    "bg": "grass",
+    "art": [
+     "hand",
+     "flower"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Together they fixed the kite with paper and glue.",
+    "ur": "دونوں نے مل کر کاغذ اور گوند سے پتنگ ٹھیک کی۔",
+    "bg": "home",
+    "art": [
+     "kite",
+     "box"
+    ],
+    "moves": [
+     "fly",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then they flew it high in the sky together. Friends again!",
+    "ur": "پھر دونوں نے مل کر اسے اونچا آسمان میں اڑایا۔ پھر سے پکی سہیلیاں!",
+    "bg": "sky",
+    "art": [
+     "kite",
+     "sun",
+     "bird"
+    ],
+    "moves": [
+     "fly",
+     "spin",
+     "fly"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_ahmed_saves_water",
+  "title_en": "Ahmed Saves Water",
+  "title_ur": "احمد پانی بچاتا ہے",
+  "age": "4-6",
+  "color": "#7EC8F2",
+  "cover_art": "water",
+  "moral_en": "Do not waste water; every drop counts.",
+  "moral_ur": "پانی ضائع نہ کرو، ہر قطرہ قیمتی ہے۔",
+  "pages": [
+   {
+    "en": "Ahmed brushed his teeth and left the tap running.",
+    "ur": "احمد نل کھلا چھوڑ کر دانت صاف کر رہا تھا۔",
+    "bg": "home",
+    "art": [
+     "toothbrush",
+     "water"
+    ],
+    "moves": [
+     "wiggle",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor appeared. \"Ahmed, water is precious. Many people do not have enough,\" she said.",
+    "ur": "نور آ گئی۔ \"احمد، پانی بہت قیمتی ہے۔ بہت سے لوگوں کو پورا پانی نہیں ملتا،\" اس نے کہا۔",
+    "bg": "home",
+    "art": [
+     "star",
+     "water"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Ahmed closed the tap and used a cup of water instead.",
+    "ur": "احمد نے نل بند کیا اور پانی کا ایک کپ استعمال کیا۔",
+    "bg": "home",
+    "art": [
+     "cup",
+     "toothbrush"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "In the garden he saw a leaking pipe. He told Abbu, and Abbu fixed it.",
+    "ur": "باغ میں اس نے ایک ٹپکتا ہوا پائپ دیکھا۔ اس نے ابو کو بتایا اور ابو نے اسے ٹھیک کر دیا۔",
+    "bg": "grass",
+    "art": [
+     "water",
+     "flower"
+    ],
+    "moves": [
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He gave the water left from washing fruit to the plants.",
+    "ur": "اس نے پھل دھونے کے بعد بچا ہوا پانی پودوں کو دے دیا۔",
+    "bg": "grass",
+    "art": [
+     "flower",
+     "jug"
+    ],
+    "moves": [
+     "sway",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He filled a small dish for the birds, and they drank happily.",
+    "ur": "اس نے چڑیوں کے لیے ایک چھوٹا برتن بھرا، اور انہوں نے خوشی سے پانی پیا۔",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "water"
+    ],
+    "moves": [
+     "fly",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor smiled. \"Every drop counts. Well done, Ahmed!\"",
+    "ur": "نور مسکرائی۔ \"ہر قطرہ قیمتی ہے۔ شاباش، احمد!\"",
+    "bg": "grass",
+    "art": [
+     "star",
+     "flower"
+    ],
+    "moves": [
+     "spin",
+     "sway"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "b_yusuf_new_baby_sister",
+  "title_en": "Yusuf's New Baby Sister",
+  "title_ur": "یوسف کی ننھی بہن",
+  "age": "4-6",
+  "color": "#FFD966",
+  "cover_art": "bed",
+  "moral_en": "A big brother or sister has a lot of love to give.",
+  "moral_ur": "بڑے بھائی بہن کے پاس دینے کو بہت پیار ہوتا ہے۔",
+  "pages": [
+   {
+    "en": "Yusuf had a new baby sister. Her name was Hania.",
+    "ur": "یوسف کی ایک ننھی بہن آئی۔ اس کا نام ہانیہ تھا۔",
+    "bg": "home",
+    "art": [
+     "bed",
+     "moon"
+    ],
+    "moves": [
+     "sleep",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Everyone came to see the baby. Nobody looked at Yusuf's drawing.",
+    "ur": "سب لوگ ننھی بہن کو دیکھنے آئے۔ کسی نے یوسف کی بنائی ہوئی تصویر نہیں دیکھی۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "pencil"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Yusuf felt sad and sat all alone.",
+    "ur": "یوسف اداس ہو کر اکیلا بیٹھ گیا۔",
+    "bg": "home",
+    "art": [
+     "chair"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ammi called him. \"Yusuf, you are her big brother. Will you help me?\"",
+    "ur": "امی نے اسے بلایا۔ \"یوسف، تم اس کے بڑے بھائی ہو۔ کیا تم میری مدد کرو گے؟\"",
+    "bg": "home",
+    "art": [
+     "hand"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Yusuf brought a soft towel and two tiny socks.",
+    "ur": "یوسف ایک نرم تولیہ اور دو ننھے موزے لے آیا۔",
+    "bg": "home",
+    "art": [
+     "towel",
+     "sock"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When Hania cried, Yusuf made funny faces. She stopped crying and smiled!",
+    "ur": "جب ہانیہ روئی تو یوسف نے مزے مزے کے منہ بنائے۔ وہ چپ ہو کر مسکرانے لگی!",
+    "bg": "home",
+    "art": [
+     "mouth",
+     "bed"
+    ],
+    "moves": [
+     "wiggle",
+     "sleep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ammi hugged him. \"Yusuf, you have so much love in your heart.\"",
+    "ur": "امی نے اسے گلے لگایا۔ \"یوسف، تمہارے دل میں بہت سارا پیار ہے۔\"",
+    "bg": "home",
+    "art": [
+     "star",
+     "moon"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_khala_jan_neighbour",
+  "title_en": "Our Kind Neighbour Khala Jan",
+  "title_ur": "ہماری مہربان پڑوسن خالہ جان",
+  "age": "4-6",
+  "color": "#A9B8F5",
+  "cover_art": "house",
+  "moral_en": "Be kind to our neighbours, especially the old.",
+  "moral_ur": "پڑوسیوں سے، خاص طور پر بزرگوں سے، مہربانی کرو۔",
+  "pages": [
+   {
+    "en": "Khala Jan lived next door. She was old and walked slowly.",
+    "ur": "خالہ جان ساتھ والے گھر میں رہتی تھیں۔ وہ بوڑھی تھیں اور آہستہ آہستہ چلتی تھیں۔",
+    "bg": "home",
+    "art": [
+     "house",
+     "flower"
+    ],
+    "moves": [
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, she came back from the market with heavy bags.",
+    "ur": "ایک دن وہ بازار سے بھاری تھیلے لے کر آئیں۔",
+    "bg": "home",
+    "art": [
+     "bag",
+     "apple"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ali and Sara ran to help. \"Salaam, Khala Jan! We will carry them.\"",
+    "ur": "علی اور سارہ مدد کے لیے دوڑے۔ \"سلام، خالہ جان! یہ ہم اٹھا لیتے ہیں۔\"",
+    "bg": "home",
+    "art": [
+     "bag",
+     "hand"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They also watered her plants and fed her cat.",
+    "ur": "انہوں نے ان کے پودوں کو پانی بھی دیا اور ان کی بلی کو کھانا کھلایا۔",
+    "bg": "grass",
+    "art": [
+     "flower",
+     "cat"
+    ],
+    "moves": [
+     "sway",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Khala Jan smiled. \"JazakAllah, children. May Allah keep you happy.\"",
+    "ur": "خالہ جان مسکرائیں۔ \"جزاک اللہ، بچو۔ اللہ تمہیں خوش رکھے۔\"",
+    "bg": "home",
+    "art": [
+     "house",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She gave them sweet pomegranates from her tree.",
+    "ur": "انہوں نے بچوں کو اپنے درخت کے میٹھے انار دیے۔",
+    "bg": "grass",
+    "art": [
+     "pomegranate",
+     "tree"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Now Ali and Sara visit Khala Jan every Friday.",
+    "ur": "اب علی اور سارہ ہر جمعے کو خالہ جان سے ملنے جاتے ہیں۔",
+    "bg": "home",
+    "art": [
+     "house",
+     "cat"
+    ],
+    "moves": [
+     "float",
+     "walk"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_ibrahim_day_at_sea",
+  "title_en": "Ibrahim's Day at the Sea",
+  "title_ur": "ابراہیم کی سمندر کی سیر",
+  "age": "5-8",
+  "color": "#B5E8F7",
+  "cover_art": "turtle",
+  "moral_en": "Keep the sea clean and care for sea animals.",
+  "moral_ur": "سمندر کو صاف رکھو اور سمندری جانوروں کا خیال رکھو۔",
+  "pages": [
+   {
+    "en": "Ibrahim's family went to the sea for a picnic.",
+    "ur": "ابراہیم کے گھر والے پکنک منانے سمندر پر گئے۔",
+    "bg": "sea",
+    "art": [
+     "car",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The waves went splash, splash! Ibrahim built a sandcastle.",
+    "ur": "لہریں چھپاک چھپاک کر رہی تھیں! ابراہیم نے ریت کا قلعہ بنایا۔",
+    "bg": "sea",
+    "art": [
+     "water",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then he saw a little turtle stuck in a plastic bag.",
+    "ur": "پھر اس نے دیکھا کہ ایک ننھا کچھوا پلاسٹک کے تھیلے میں پھنسا ہوا ہے۔",
+    "bg": "sea",
+    "art": [
+     "turtle",
+     "bag"
+    ],
+    "moves": [
+     "swim",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Abbu said, \"Let us help it, gently and slowly.\"",
+    "ur": "ابو نے کہا، \"آؤ، آرام سے اور آہستہ سے اس کی مدد کریں۔\"",
+    "bg": "sea",
+    "art": [
+     "turtle",
+     "hand"
+    ],
+    "moves": [
+     "swim",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ibrahim pulled the bag away. The turtle swam happily into the sea.",
+    "ur": "ابراہیم نے تھیلا ہٹا دیا۔ کچھوا خوشی خوشی سمندر میں تیر گیا۔",
+    "bg": "sea",
+    "art": [
+     "turtle",
+     "fish"
+    ],
+    "moves": [
+     "swim",
+     "swim"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then the whole family picked up the rubbish and put it in the bin.",
+    "ur": "پھر سب گھر والوں نے سارا کچرا اٹھا کر کوڑے دان میں ڈالا۔",
+    "bg": "sea",
+    "art": [
+     "bin",
+     "bag"
+    ],
+    "moves": [
+     "wiggle",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"A clean sea is a happy home for fish,\" said Abbu.",
+    "ur": "\"صاف سمندر مچھلیوں کا خوشیوں بھرا گھر ہے،\" ابو نے کہا۔",
+    "bg": "sea",
+    "art": [
+     "fish",
+     "whale",
+     "boat"
+    ],
+    "moves": [
+     "swim",
+     "swim",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_fatima_pumpkin_seed",
+  "title_en": "Fatima's Little Seed",
+  "title_ur": "فاطمہ کا ننھا بیج",
+  "age": "3-5",
+  "color": "#FFC9A8",
+  "cover_art": "pumpkin",
+  "moral_en": "Good things take time, so be patient.",
+  "moral_ur": "اچھی چیزوں میں وقت لگتا ہے، اس لیے صبر کرو۔",
+  "pages": [
+   {
+    "en": "Nana gave Fatima a tiny pumpkin seed.",
+    "ur": "نانا نے فاطمہ کو کدو کا ایک ننھا سا بیج دیا۔",
+    "bg": "farm",
+    "art": [
+     "hand",
+     "pumpkin"
+    ],
+    "moves": [
+     "wiggle",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She dug a small hole and planted it. \"Bismillah!\"",
+    "ur": "اس نے ایک چھوٹا سا گڑھا کھودا اور بیج بو دیا۔ \"بسم اللہ!\"",
+    "bg": "farm",
+    "art": [
+     "grass",
+     "sun"
+    ],
+    "moves": [
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Every day, Fatima gave it water. But nothing grew.",
+    "ur": "فاطمہ روز اسے پانی دیتی تھی۔ مگر کچھ بھی نہیں اگا۔",
+    "bg": "farm",
+    "art": [
+     "jug",
+     "water"
+    ],
+    "moves": [
+     "wiggle",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Why is it so slow?\" she asked. Nana said, \"Good things need patience.\"",
+    "ur": "\"یہ اتنی دیر کیوں لگا رہا ہے؟\" اس نے پوچھا۔ نانا نے کہا، \"اچھی چیزوں کے لیے صبر چاہیے۔\"",
+    "bg": "farm",
+    "art": [
+     "clock",
+     "sun"
+    ],
+    "moves": [
+     "spin",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One morning, a tiny green leaf popped up!",
+    "ur": "ایک صبح ایک ننھا سا ہرا پتا نکل آیا!",
+    "bg": "farm",
+    "art": [
+     "leaf",
+     "sun"
+    ],
+    "moves": [
+     "grow",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The leaf grew into a long vine with yellow flowers.",
+    "ur": "وہ پتا بڑھ کر ایک لمبی بیل بن گیا جس پر پیلے پیلے پھول تھے۔",
+    "bg": "farm",
+    "art": [
+     "flower",
+     "leaf",
+     "bee"
+    ],
+    "moves": [
+     "sway",
+     "grow",
+     "fly"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At last, a big orange pumpkin grew. Fatima shared it with everyone!",
+    "ur": "آخرکار ایک بڑا نارنجی کدو اگ آیا۔ فاطمہ نے اسے سب کے ساتھ بانٹا!",
+    "bg": "farm",
+    "art": [
+     "pumpkin",
+     "plate"
+    ],
+    "moves": [
+     "grow",
+     "wiggle"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_usman_clean_hands",
+  "title_en": "Usman's Clean Hands",
+  "title_ur": "عثمان کے صاف ہاتھ",
+  "age": "3-5",
+  "color": "#8FDCC2",
+  "cover_art": "soap",
+  "moral_en": "Wash your hands and stay clean.",
+  "moral_ur": "ہاتھ دھوؤ اور صاف ستھرے رہو۔",
+  "pages": [
+   {
+    "en": "Usman played in the mud all afternoon.",
+    "ur": "عثمان ساری دوپہر مٹی میں کھیلتا رہا۔",
+    "bg": "grass",
+    "art": [
+     "ball",
+     "foot"
+    ],
+    "moves": [
+     "bounce",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He ran inside and picked up some bread with dirty hands.",
+    "ur": "وہ دوڑ کر اندر آیا اور گندے ہاتھوں سے روٹی اٹھا لی۔",
+    "bg": "home",
+    "art": [
+     "bread",
+     "hand"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor fluttered her wings. \"Stop, Usman! There are tiny germs on your hands.\"",
+    "ur": "نور نے اپنے پر پھڑپھڑائے۔ \"رکو عثمان! تمہارے ہاتھوں پر ننھے ننھے جراثیم ہیں۔\"",
+    "bg": "home",
+    "art": [
+     "star",
+     "hand"
+    ],
+    "moves": [
+     "spin",
+     "wiggle"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Usman washed his hands with soap and water. Bubbles everywhere!",
+    "ur": "عثمان نے صابن اور پانی سے ہاتھ دھوئے۔ ہر طرف بلبلے ہی بلبلے!",
+    "bg": "home",
+    "art": [
+     "soap",
+     "water"
+    ],
+    "moves": [
+     "wiggle",
+     "float"
+    ],
+    "noor": true
+   },
+   {
+    "en": "He dried his hands on a clean towel and combed his hair.",
+    "ur": "اس نے صاف تولیے سے ہاتھ پونچھے اور بالوں میں کنگھی کی۔",
+    "bg": "home",
+    "art": [
+     "towel",
+     "comb"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then he said Bismillah and ate his bread.",
+    "ur": "پھر اس نے بسم اللہ پڑھ کر روٹی کھائی۔",
+    "bg": "home",
+    "art": [
+     "bread",
+     "plate"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor clapped. \"Being clean keeps us healthy and happy!\"",
+    "ur": "نور نے تالی بجائی۔ \"صفائی ہمیں صحت مند اور خوش رکھتی ہے!\"",
+    "bg": "home",
+    "art": [
+     "star",
+     "soap"
+    ],
+    "moves": [
+     "spin",
+     "wiggle"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "b_zaid_thirsty_puppy",
+  "title_en": "Zaid and the Thirsty Puppy",
+  "title_ur": "زید اور پیاسا پلا",
+  "age": "4-6",
+  "color": "#FFD966",
+  "cover_art": "dog",
+  "moral_en": "Be kind to animals; they feel hunger and thirst too.",
+  "moral_ur": "جانوروں پر رحم کرو، انہیں بھی بھوک اور پیاس لگتی ہے۔",
+  "pages": [
+   {
+    "en": "On a hot summer day, Zaid saw a little puppy under a tree.",
+    "ur": "گرمی کے ایک دن زید نے ایک درخت کے نیچے ایک ننھا سا پلا دیکھا۔",
+    "bg": "grass",
+    "art": [
+     "dog",
+     "tree",
+     "sun"
+    ],
+    "moves": [
+     "hop",
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The puppy's tongue was out. It was very thirsty.",
+    "ur": "پلے کی زبان باہر نکلی ہوئی تھی۔ وہ بہت پیاسا تھا۔",
+    "bg": "grass",
+    "art": [
+     "dog",
+     "sun"
+    ],
+    "moves": [
+     "hop",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Some boys laughed at the puppy, but Zaid did not.",
+    "ur": "کچھ لڑکے پلے پر ہنسے، مگر زید نہیں ہنسا۔",
+    "bg": "grass",
+    "art": [
+     "dog",
+     "ball"
+    ],
+    "moves": [
+     "hop",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He ran home and filled a pot with cool water.",
+    "ur": "وہ دوڑ کر گھر گیا اور ایک برتن میں ٹھنڈا پانی بھر لایا۔",
+    "bg": "home",
+    "art": [
+     "jug",
+     "water"
+    ],
+    "moves": [
+     "wiggle",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The puppy drank and drank. Then it wagged its tail!",
+    "ur": "پلے نے خوب پانی پیا۔ پھر اس نے خوشی سے دم ہلائی!",
+    "bg": "grass",
+    "art": [
+     "dog",
+     "water"
+    ],
+    "moves": [
+     "hop",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Now the puppy waits for Zaid at the gate every day.",
+    "ur": "اب وہ پلا روز دروازے پر زید کا انتظار کرتا ہے۔",
+    "bg": "home",
+    "art": [
+     "dog",
+     "door"
+    ],
+    "moves": [
+     "hop",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Being kind to animals is a beautiful thing,\" said Abbu.",
+    "ur": "\"جانوروں پر رحم کرنا بہت اچھی بات ہے،\" ابو نے کہا۔",
+    "bg": "grass",
+    "art": [
+     "dog",
+     "flower"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_ayan_extra_money",
+  "title_en": "Ayan and the Extra Money",
+  "title_ur": "ایان اور زیادہ پیسے",
+  "age": "5-8",
+  "color": "#7ED67A",
+  "cover_art": "bread",
+  "moral_en": "Honesty is better than any treat.",
+  "moral_ur": "ایمان داری ہر مزے دار چیز سے بہتر ہے۔",
+  "pages": [
+   {
+    "en": "Ammi sent Ayan to the shop to buy bread and eggs.",
+    "ur": "امی نے ایان کو دکان سے ڈبل روٹی اور انڈے لانے بھیجا۔",
+    "bg": "home",
+    "art": [
+     "bread",
+     "egg"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Chacha Karim, the shopkeeper, was very busy.",
+    "ur": "دکاندار کریم چچا بہت مصروف تھے۔",
+    "bg": "home",
+    "art": [
+     "box",
+     "clock"
+    ],
+    "moves": [
+     "bounce",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "By mistake, he gave Ayan too much money back.",
+    "ur": "انہوں نے غلطی سے ایان کو زیادہ پیسے واپس دے دیے۔",
+    "bg": "home",
+    "art": [
+     "hand"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ayan thought, \"I could buy an ice cream!\" But he knew that was not right.",
+    "ur": "ایان نے سوچا، \"میں آئس کریم خرید سکتا ہوں!\" مگر وہ جانتا تھا کہ یہ ٹھیک نہیں۔",
+    "bg": "home",
+    "art": [
+     "icecream"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He went back. \"Chacha, you gave me extra money,\" he said.",
+    "ur": "وہ واپس گیا۔ \"چچا، آپ نے مجھے زیادہ پیسے دے دیے ہیں،\" اس نے کہا۔",
+    "bg": "home",
+    "art": [
+     "hand",
+     "bread"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Chacha Karim was very happy. \"You are an honest boy, Ayan!\"",
+    "ur": "کریم چچا بہت خوش ہوئے۔ \"ایان، تم بہت ایمان دار بچے ہو!\"",
+    "bg": "home",
+    "art": [
+     "star"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At home, Ammi hugged him. Being honest felt better than any ice cream.",
+    "ur": "گھر پر امی نے اسے گلے لگایا۔ سچا ہونا کسی بھی آئس کریم سے زیادہ اچھا لگا۔",
+    "bg": "home",
+    "art": [
+     "house",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_hira_finds_dadi_glasses",
+  "title_en": "Hira Helps Dadi Jan",
+  "title_ur": "حرا نے دادی جان کی مدد کی",
+  "age": "3-5",
+  "color": "#C7B3F5",
+  "cover_art": "glasses",
+  "moral_en": "Helping our grandparents makes them happy.",
+  "moral_ur": "دادا دادی کی مدد کرنے سے وہ خوش ہوتے ہیں۔",
+  "pages": [
+   {
+    "en": "Dadi Jan could not find her glasses.",
+    "ur": "دادی جان کو اپنی عینک نہیں مل رہی تھی۔",
+    "bg": "home",
+    "art": [
+     "glasses"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"How will I read my book now?\" said Dadi sadly.",
+    "ur": "\"اب میں اپنی کتاب کیسے پڑھوں گی؟\" دادی نے اداسی سے کہا۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "lamp"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hira stopped playing. \"Don't worry, Dadi Jan. I will help!\"",
+    "ur": "حرا نے کھیلنا چھوڑ دیا۔ \"فکر نہ کریں، دادی جان۔ میں مدد کروں گی!\"",
+    "bg": "home",
+    "art": [
+     "ball",
+     "hand"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor whispered, \"Look in the places Dadi went today.\"",
+    "ur": "نور نے آہستہ سے کہا، \"ان جگہوں پر دیکھو جہاں آج دادی گئی تھیں۔\"",
+    "bg": "home",
+    "art": [
+     "star"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Hira looked under the chair and next to the bed.",
+    "ur": "حرا نے کرسی کے نیچے اور بستر کے پاس دیکھا۔",
+    "bg": "home",
+    "art": [
+     "chair",
+     "bed"
+    ],
+    "moves": [
+     "wiggle",
+     "sleep"
+    ],
+    "noor": true
+   },
+   {
+    "en": "There they were, next to the jug in the kitchen!",
+    "ur": "وہ رہی عینک، باورچی خانے میں جگ کے پاس!",
+    "bg": "home",
+    "art": [
+     "glasses",
+     "jug"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Dadi put on her glasses and read Hira a story. \"My little helper!\" she said.",
+    "ur": "دادی نے عینک لگائی اور حرا کو کہانی سنائی۔ \"میری ننھی مددگار!\" انہوں نے کہا۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "glasses",
+     "star"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_daniyal_shared_lunch",
+  "title_en": "Daniyal Shares His Lunch",
+  "title_ur": "دانیال نے اپنا کھانا بانٹا",
+  "age": "4-6",
+  "color": "#FFB3C7",
+  "cover_art": "apple",
+  "moral_en": "Sharing with friends brings joy to everyone.",
+  "moral_ur": "دوستوں کے ساتھ بانٹنے سے سب خوش ہوتے ہیں۔",
+  "pages": [
+   {
+    "en": "At school, Daniyal opened his lunch box. Rice and an apple!",
+    "ur": "اسکول میں دانیال نے اپنا کھانے کا ڈبا کھولا۔ چاول اور ایک سیب!",
+    "bg": "school",
+    "art": [
+     "box",
+     "rice",
+     "apple"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "His friend Tom sat quietly. He had forgotten his lunch at home.",
+    "ur": "اس کا دوست ٹام چپ چاپ بیٹھا تھا۔ وہ اپنا کھانا گھر بھول آیا تھا۔",
+    "bg": "school",
+    "art": [
+     "bag",
+     "clock"
+    ],
+    "moves": [
+     "bounce",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Tom's tummy went grumble, grumble.",
+    "ur": "ٹام کے پیٹ میں گڑ گڑ ہو رہی تھی۔",
+    "bg": "school",
+    "art": [
+     "plate"
+    ],
+    "moves": [
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Daniyal thought for a moment. Then he cut his apple in two.",
+    "ur": "دانیال نے ایک لمحہ سوچا۔ پھر اس نے سیب کے دو ٹکڑے کیے۔",
+    "bg": "school",
+    "art": [
+     "apple",
+     "hand"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Here, Tom. Let us share!\" They shared the rice too.",
+    "ur": "\"یہ لو ٹام۔ آؤ مل کر کھائیں!\" انہوں نے چاول بھی آپس میں بانٹ لیے۔",
+    "bg": "school",
+    "art": [
+     "rice",
+     "apple",
+     "spoon"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The next day, Tom brought two bananas, one for Daniyal!",
+    "ur": "اگلے دن ٹام دو کیلے لایا، ایک دانیال کے لیے!",
+    "bg": "school",
+    "art": [
+     "banana",
+     "bag"
+    ],
+    "moves": [
+     "wiggle",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Sharing makes food taste better!\" the two friends laughed.",
+    "ur": "\"بانٹ کر کھانے سے کھانا اور مزے دار لگتا ہے!\" دونوں دوست ہنس پڑے۔",
+    "bg": "school",
+    "art": [
+     "banana",
+     "apple"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_ali_messy_room",
+  "title_en": "Ali's Messy Room",
+  "title_ur": "علی کا بکھرا ہوا کمرہ",
+  "age": "3-5",
+  "color": "#A9B8F5",
+  "cover_art": "yoyo",
+  "moral_en": "Keep your things in their places.",
+  "moral_ur": "اپنی چیزیں ان کی جگہ پر رکھو۔",
+  "pages": [
+   {
+    "en": "Ali's room was very messy. Toys and books were everywhere!",
+    "ur": "علی کا کمرہ بہت بکھرا ہوا تھا۔ ہر طرف کھلونے اور کتابیں پڑی تھیں!",
+    "bg": "home",
+    "art": [
+     "ball",
+     "book",
+     "yoyo"
+    ],
+    "moves": [
+     "bounce",
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He wanted his yo-yo, but he could not find it.",
+    "ur": "اسے اپنا یویو چاہیے تھا، مگر وہ مل ہی نہیں رہا تھا۔",
+    "bg": "home",
+    "art": [
+     "box"
+    ],
+    "moves": [
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ali tripped over a ball. \"Ouch!\"",
+    "ur": "علی ایک گیند سے ٹھوکر کھا کر گر پڑا۔ \"اوہ!\"",
+    "bg": "home",
+    "art": [
+     "ball",
+     "foot"
+    ],
+    "moves": [
+     "bounce",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Ammi peeped in. \"Shall we make tidying up a game?\" she asked.",
+    "ur": "امی نے جھانک کر پوچھا، \"کیا ہم صفائی کو ایک کھیل بنا لیں؟\"",
+    "bg": "home",
+    "art": [
+     "clock",
+     "hand"
+    ],
+    "moves": [
+     "spin",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Books on the shelf, toys in the box, shoes by the door!",
+    "ur": "کتابیں الماری میں، کھلونے ڈبے میں، جوتے دروازے کے پاس!",
+    "bg": "home",
+    "art": [
+     "book",
+     "box",
+     "shoe"
+    ],
+    "moves": [
+     "wiggle",
+     "bounce",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Under the bed, Ali found his yo-yo!",
+    "ur": "بستر کے نیچے علی کو اپنا یویو مل گیا!",
+    "bg": "home",
+    "art": [
+     "yoyo",
+     "bed"
+    ],
+    "moves": [
+     "spin",
+     "sleep"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"A tidy room is a happy room!\" said Ali.",
+    "ur": "\"صاف کمرہ، خوش کمرہ!\" علی نے کہا۔",
+    "bg": "home",
+    "art": [
+     "yoyo",
+     "lamp"
+    ],
+    "moves": [
+     "spin",
+     "wiggle"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_taking_turns_bicycle",
+  "title_en": "Taking Turns on the Bicycle",
+  "title_ur": "سائیکل کی باری",
+  "age": "4-6",
+  "color": "#FFD966",
+  "cover_art": "bicycle",
+  "moral_en": "Take turns and be patient.",
+  "moral_ur": "اپنی باری کا انتظار کرو اور صبر سے کام لو۔",
+  "pages": [
+   {
+    "en": "Dada Jan gave the cousins a shiny new bicycle.",
+    "ur": "دادا جان نے بچوں کو ایک چمکتی ہوئی نئی سائیکل تحفے میں دی۔",
+    "bg": "grass",
+    "art": [
+     "bicycle",
+     "gift"
+    ],
+    "moves": [
+     "walk",
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Sana, Raza and Iman all wanted to ride first!",
+    "ur": "ثنا، رضا اور ایمان سب سے پہلے چلانا چاہتے تھے!",
+    "bg": "grass",
+    "art": [
+     "bicycle"
+    ],
+    "moves": [
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They pulled and shouted. Nobody could ride at all.",
+    "ur": "وہ کھینچا تانی کرنے لگے اور شور مچانے لگے۔ کوئی بھی سائیکل نہ چلا سکا۔",
+    "bg": "grass",
+    "art": [
+     "bicycle",
+     "clock"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Dada Jan said, \"Let us take turns. Each one rides around the tree three times.\"",
+    "ur": "دادا جان نے کہا، \"باری باری چلاؤ۔ ہر کوئی درخت کے گرد تین چکر لگائے گا۔\"",
+    "bg": "grass",
+    "art": [
+     "tree",
+     "bicycle"
+    ],
+    "moves": [
+     "sway",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Iman was the smallest, so she went first. Sana and Raza waited and clapped.",
+    "ur": "ایمان سب سے چھوٹی تھی، اس لیے پہلے اس کی باری آئی۔ ثنا اور رضا نے انتظار کیا اور تالیاں بجائیں۔",
+    "bg": "grass",
+    "art": [
+     "bicycle",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then Raza rode, and then Sana. Everyone had fun!",
+    "ur": "پھر رضا نے چلائی، اور پھر ثنا نے۔ سب کو بہت مزہ آیا!",
+    "bg": "grass",
+    "art": [
+     "bicycle",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Taking turns is fair, and fair is fun!\" laughed Dada Jan.",
+    "ur": "\"باری باری کھیلنا انصاف ہے، اور انصاف میں ہی مزہ ہے!\" دادا جان ہنس کر بولے۔",
+    "bg": "grass",
+    "art": [
+     "bicycle",
+     "tree",
+     "bird"
+    ],
+    "moves": [
+     "walk",
+     "sway",
+     "fly"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_laiba_tired_abbu",
+  "title_en": "When Abbu Was Tired",
+  "title_ur": "جب ابو تھکے ہوئے تھے",
+  "age": "4-6",
+  "color": "#FFC9A8",
+  "cover_art": "cup",
+  "moral_en": "Take care of our parents when they are tired.",
+  "moral_ur": "جب والدین تھکے ہوں تو ان کا خیال رکھو۔",
+  "pages": [
+   {
+    "en": "Abbu came home late from work. He looked very tired.",
+    "ur": "ابو کام سے دیر سے گھر آئے۔ وہ بہت تھکے ہوئے لگ رہے تھے۔",
+    "bg": "night",
+    "art": [
+     "house",
+     "moon"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Laiba wanted to play ball, but she saw Abbu's tired face.",
+    "ur": "لائبہ گیند سے کھیلنا چاہتی تھی، مگر اس نے ابو کا تھکا ہوا چہرہ دیکھا۔",
+    "bg": "home",
+    "art": [
+     "ball"
+    ],
+    "moves": [
+     "bounce"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She brought him a cup of cool water.",
+    "ur": "وہ ان کے لیے ٹھنڈے پانی کا ایک کپ لائی۔",
+    "bg": "home",
+    "art": [
+     "cup",
+     "water"
+    ],
+    "moves": [
+     "wiggle",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She put his shoes neatly by the door.",
+    "ur": "اس نے ان کے جوتے سلیقے سے دروازے کے پاس رکھ دیے۔",
+    "bg": "home",
+    "art": [
+     "shoe",
+     "door"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She turned on the fan and kept her little brother quiet.",
+    "ur": "اس نے پنکھا چلایا اور اپنے چھوٹے بھائی کو بھی خاموش رکھا۔",
+    "bg": "home",
+    "art": [
+     "fan"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Abbu rested for a while and felt fresh again.",
+    "ur": "ابو نے تھوڑی دیر آرام کیا اور پھر سے تازہ دم ہو گئے۔",
+    "bg": "home",
+    "art": [
+     "bed",
+     "lamp"
+    ],
+    "moves": [
+     "sleep",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Now, let us play ball!\" said Abbu with a smile. Laiba jumped with joy.",
+    "ur": "\"اب آؤ گیند سے کھیلیں!\" ابو نے مسکرا کر کہا۔ لائبہ خوشی سے اچھل پڑی۔",
+    "bg": "grass",
+    "art": [
+     "ball",
+     "sun"
+    ],
+    "moves": [
+     "bounce",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_noor_lost_duckling",
+  "title_en": "Noor and the Lost Duckling",
+  "title_ur": "نور اور بھٹکا ہوا بطخ کا بچہ",
+  "age": "3-5",
+  "color": "#B5E8F7",
+  "cover_art": "duck",
+  "moral_en": "Help animals in need, gently and kindly.",
+  "moral_ur": "ضرورت مند جانوروں کی نرمی اور پیار سے مدد کرو۔",
+  "pages": [
+   {
+    "en": "Sami was walking by the pond with Ammi.",
+    "ur": "سمیع امی کے ساتھ تالاب کے کنارے چل رہا تھا۔",
+    "bg": "grass",
+    "art": [
+     "water",
+     "tree"
+    ],
+    "moves": [
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He heard a tiny \"quack, quack.\" A little duckling was all alone.",
+    "ur": "اسے ایک ننھی سی \"قیں قیں\" سنائی دی۔ بطخ کا ایک ننھا بچہ بالکل اکیلا تھا۔",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor flew down. \"The duckling has lost its mother. Can we help?\"",
+    "ur": "نور اڑ کر نیچے آئی۔ \"یہ بچہ اپنی ماں سے بچھڑ گیا ہے۔ کیا ہم مدد کر سکتے ہیں؟\"",
+    "bg": "grass",
+    "art": [
+     "star",
+     "duck"
+    ],
+    "moves": [
+     "spin",
+     "walk"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Sami walked slowly and quietly, so the duckling would not be afraid.",
+    "ur": "سمیع آہستہ آہستہ اور خاموشی سے چلا تاکہ بطخ کا بچہ ڈر نہ جائے۔",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "foot"
+    ],
+    "moves": [
+     "walk",
+     "walk"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Behind the tall grass, they found Mother Duck looking everywhere.",
+    "ur": "اونچی گھاس کے پیچھے انہیں ماں بطخ ملی جو ہر طرف اسے ڈھونڈ رہی تھی۔",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The duckling ran to its mother. Quack, quack, hooray!",
+    "ur": "بچہ دوڑ کر اپنی ماں کے پاس چلا گیا۔ قیں قیں، واہ واہ!",
+    "bg": "grass",
+    "art": [
+     "duck",
+     "duck",
+     "water"
+    ],
+    "moves": [
+     "walk",
+     "walk",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor smiled. \"A small kindness brings a big happiness.\"",
+    "ur": "نور مسکرائی۔ \"چھوٹی سی نیکی بڑی خوشی لاتی ہے۔\"",
+    "bg": "grass",
+    "art": [
+     "star",
+     "flower"
+    ],
+    "moves": [
+     "spin",
+     "sway"
+    ],
+    "noor": true
+   }
+  ]
+ },
+ {
+  "id": "b_hassan_ink_spill",
+  "title_en": "Hassan and the Ink Spill",
+  "title_ur": "حسن اور سیاہی کا دھبہ",
+  "age": "5-8",
+  "color": "#A9B8F5",
+  "cover_art": "ink",
+  "moral_en": "Always tell the truth, even when it is hard.",
+  "moral_ur": "ہمیشہ سچ بولو، چاہے مشکل ہی کیوں نہ ہو۔",
+  "pages": [
+   {
+    "en": "Hassan was playing with Abbu's pen and ink.",
+    "ur": "حسن ابو کے قلم اور سیاہی سے کھیل رہا تھا۔",
+    "bg": "home",
+    "art": [
+     "pen",
+     "ink"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Oops! The ink spilled on Abbu's new book.",
+    "ur": "اوہو! سیاہی ابو کی نئی کتاب پر گر گئی۔",
+    "bg": "home",
+    "art": [
+     "ink",
+     "book"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Hassan was scared. He hid the book under the chair.",
+    "ur": "حسن ڈر گیا۔ اس نے کتاب کرسی کے نیچے چھپا دی۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "chair"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Noor sat beside him. \"Hiding makes the heart heavy. The truth makes it light,\" she said.",
+    "ur": "نور اس کے پاس بیٹھ گئی۔ \"چھپانے سے دل بوجھل ہوتا ہے۔ سچ بولنے سے دل ہلکا ہو جاتا ہے،\" اس نے کہا۔",
+    "bg": "home",
+    "art": [
+     "star"
+    ],
+    "moves": [
+     "spin"
+    ],
+    "noor": true
+   },
+   {
+    "en": "Hassan took the book to Abbu. \"I spilled the ink. I am sorry,\" he said.",
+    "ur": "حسن کتاب ابو کے پاس لے گیا۔ \"مجھ سے سیاہی گر گئی۔ مجھے معاف کر دیں،\" اس نے کہا۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "hand"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Abbu hugged him. \"Thank you for telling the truth. I am proud of you.\"",
+    "ur": "ابو نے اسے گلے لگایا۔ \"سچ بتانے کا شکریہ۔ مجھے تم پر فخر ہے۔\"",
+    "bg": "home",
+    "art": [
+     "lamp",
+     "book"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Together they wiped the book with a cloth. Hassan's heart felt light again.",
+    "ur": "دونوں نے مل کر کپڑے سے کتاب صاف کی۔ حسن کا دل پھر سے ہلکا ہو گیا۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "towel"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_rayan_eid_moon",
+  "title_en": "Rayan Looks for the Eid Moon",
+  "title_ur": "ریان اور عید کا چاند",
+  "age": "4-6",
+  "color": "#C7B3F5",
+  "cover_art": "moon",
+  "moral_en": "Patience brings happy surprises.",
+  "moral_ur": "صبر کا پھل میٹھا ہوتا ہے۔",
+  "pages": [
+   {
+    "en": "On the last day of Ramadan, Rayan went up to the roof with his family.",
+    "ur": "رمضان کے آخری دن ریان اپنے گھر والوں کے ساتھ چھت پر گیا۔",
+    "bg": "sky",
+    "art": [
+     "house",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"We are looking for the new moon,\" said Abbu. \"If we see it, tomorrow is Eid!\"",
+    "ur": "\"ہم نیا چاند ڈھونڈ رہے ہیں،\" ابو نے کہا۔ \"اگر چاند نظر آ گیا تو کل عید ہوگی!\"",
+    "bg": "sky",
+    "art": [
+     "moon",
+     "cloud"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The sky was orange and pink. Birds flew home to their nests.",
+    "ur": "آسمان نارنجی اور گلابی تھا۔ پرندے اپنے گھونسلوں کی طرف اڑ رہے تھے۔",
+    "bg": "sky",
+    "art": [
+     "bird",
+     "nest"
+    ],
+    "moves": [
+     "fly",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Rayan looked and looked, but clouds were in the way.",
+    "ur": "ریان دیکھتا رہا اور دیکھتا رہا، مگر بادل راستے میں تھے۔",
+    "bg": "sky",
+    "art": [
+     "cloud"
+    ],
+    "moves": [
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Be patient,\" said Dadi. Soon the wind blew the clouds away.",
+    "ur": "\"صبر کرو،\" دادی نے کہا۔ تھوڑی دیر میں ہوا نے بادل اڑا دیے۔",
+    "bg": "sky",
+    "art": [
+     "cloud",
+     "tree"
+    ],
+    "moves": [
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"There it is!\" A thin silver moon was smiling in the sky.",
+    "ur": "\"وہ رہا!\" ایک باریک سا چاندی جیسا چاند آسمان میں مسکرا رہا تھا۔",
+    "bg": "night",
+    "art": [
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Everyone said, \"Chand Raat Mubarak!\" Rayan could hardly wait for Eid.",
+    "ur": "سب نے کہا، \"چاند رات مبارک!\" ریان کو عید کا بے تابی سے انتظار تھا۔",
+    "bg": "night",
+    "art": [
+     "moon",
+     "star",
+     "gift"
+    ],
+    "moves": [
+     "float",
+     "spin",
+     "bounce"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "b_zoya_busy_ants",
+  "title_en": "Zoya and the Busy Ants",
+  "title_ur": "زویا اور محنتی چیونٹیاں",
+  "age": "3-5",
+  "color": "#7ED67A",
+  "cover_art": "ant",
+  "moral_en": "Every creature, big or small, deserves kindness.",
+  "moral_ur": "ہر مخلوق، چاہے بڑی ہو یا چھوٹی، مہربانی کی حقدار ہے۔",
+  "pages": [
+   {
+    "en": "Zoya saw a long line of tiny ants in the garden.",
+    "ur": "زویا نے باغ میں ننھی ننھی چیونٹیوں کی ایک لمبی قطار دیکھی۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Each ant was carrying a tiny crumb. They worked very hard.",
+    "ur": "ہر چیونٹی نے ایک ننھا سا دانہ اٹھایا ہوا تھا۔ وہ بہت محنت کر رہی تھیں۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "bread"
+    ],
+    "moves": [
+     "walk",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Her cousin Arham lifted his foot to stamp on them. \"Stop!\" said Zoya.",
+    "ur": "اس کے چچازاد بھائی ارحم نے ان پر پاؤں رکھنے کے لیے پیر اٹھایا۔ \"رکو!\" زویا نے کہا۔",
+    "bg": "grass",
+    "art": [
+     "foot",
+     "ant"
+    ],
+    "moves": [
+     "walk",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Ants are small, but they have homes and families too,\" she said.",
+    "ur": "\"چیونٹیاں چھوٹی ہیں، مگر ان کے بھی گھر اور خاندان ہوتے ہیں،\" اس نے کہا۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "leaf"
+    ],
+    "moves": [
+     "walk",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They watched the ants carry food into their little hole.",
+    "ur": "دونوں نے چیونٹیوں کو کھانا اپنے ننھے سے سوراخ میں لے جاتے دیکھا۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Zoya put a few bread crumbs near the line.",
+    "ur": "زویا نے قطار کے پاس روٹی کے کچھ ٹکڑے رکھ دیے۔",
+    "bg": "grass",
+    "art": [
+     "bread",
+     "ant"
+    ],
+    "moves": [
+     "wiggle",
+     "walk"
+    ],
+    "noor": false
+   },
+   {
+    "en": "\"Now they have a feast!\" laughed Arham. \"I will never stamp on ants again.\"",
+    "ur": "\"اب تو ان کی دعوت ہو گئی!\" ارحم ہنسا۔ \"میں اب کبھی چیونٹیوں پر پاؤں نہیں رکھوں گا۔\"",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_nuh",
+  "cat": "prophets",
+  "source": "Quran 71:1-3; Quran 29:14; Quran 11:36-44; Quran 54:11-14; Quran 23:27",
+  "title_en": "Prophet Nuh and the Ark",
+  "title_ur": "حضرت نوح علیہ السلام اور کشتی",
+  "age": "4-6",
+  "color": "#7EC8F2",
+  "cover_art": "ship",
+  "moral_en": "Allah keeps safe the people who believe in Him and obey Him.",
+  "moral_ur": "اللہ تعالیٰ ایمان والوں اور اپنے فرمانبردار بندوں کو محفوظ رکھتا ہے۔",
+  "pages": [
+   {
+    "en": "Long ago, Allah sent Prophet Nuh (peace be upon him) to his people. He asked them to worship only Allah.",
+    "ur": "بہت پہلے اللہ تعالیٰ نے حضرت نوح علیہ السلام کو ان کی قوم کے پاس بھیجا۔ انہوں نے لوگوں سے کہا کہ صرف اللہ کی عبادت کرو۔",
+    "bg": "grass",
+    "art": [
+     "sun",
+     "tree"
+    ],
+    "moves": [
+     "spin",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Nuh (peace be upon him) called his people for a very long time, nine hundred and fifty years. But most of them did not listen.",
+    "ur": "حضرت نوح علیہ السلام بہت لمبے عرصے تک، ساڑھے نو سو سال تک، اپنی قوم کو سمجھاتے رہے۔ لیکن زیادہ تر لوگوں نے ان کی بات نہ مانی۔",
+    "bg": "grass",
+    "art": [
+     "sun",
+     "cloud"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah told Prophet Nuh (peace be upon him) to build an ark. An ark is a very big boat.",
+    "ur": "اللہ تعالیٰ نے حضرت نوح علیہ السلام کو ایک کشتی بنانے کا حکم دیا۔ یہ ایک بہت بڑی کشتی تھی۔",
+    "bg": "grass",
+    "art": [
+     "ship",
+     "tree"
+    ],
+    "moves": [
+     "grow",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Some people walked by and laughed at him. But Prophet Nuh (peace be upon him) kept working with patience.",
+    "ur": "کچھ لوگ پاس سے گزرتے تو ان کا مذاق اڑاتے۔ لیکن حضرت نوح علیہ السلام صبر کے ساتھ کام کرتے رہے۔",
+    "bg": "grass",
+    "art": [
+     "ship",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah told him to take a pair of every kind of animal into the ark, and the people who believed.",
+    "ur": "اللہ تعالیٰ نے انہیں حکم دیا کہ ہر قسم کے جانوروں کا ایک ایک جوڑا اور ایمان والوں کو کشتی میں سوار کر لو۔",
+    "bg": "farm",
+    "art": [
+     "camel",
+     "cow",
+     "bird"
+    ],
+    "moves": [
+     "walk",
+     "walk",
+     "fly"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then heavy rain poured from the sky, and water came up from the ground.",
+    "ur": "پھر آسمان سے زور دار بارش برسنے لگی اور زمین سے بھی پانی ابلنے لگا۔",
+    "bg": "sky",
+    "art": [
+     "rain",
+     "cloud",
+     "water"
+    ],
+    "moves": [
+     "float",
+     "float",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The ark sailed on waves as big as mountains. Allah kept everyone inside the ark safe.",
+    "ur": "کشتی پہاڑوں جیسی اونچی لہروں پر چلتی رہی۔ اللہ تعالیٰ نے کشتی کے اندر سب کو محفوظ رکھا۔",
+    "bg": "sea",
+    "art": [
+     "ship",
+     "water"
+    ],
+    "moves": [
+     "float",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "At last the rain stopped and the water went down. The ark came to rest on a mountain called Judi.",
+    "ur": "آخرکار بارش رک گئی اور پانی اتر گیا۔ کشتی جودی نام کے ایک پہاڑ پر جا ٹھہری۔",
+    "bg": "sky",
+    "art": [
+     "ship",
+     "mountain",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "grow",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_ibrahim_fire",
+  "cat": "prophets",
+  "source": "Quran 6:75-79; Quran 19:41-42; Quran 21:51-70; Quran 37:83-98",
+  "title_en": "Prophet Ibrahim and the Cool Fire",
+  "title_ur": "حضرت ابراہیم علیہ السلام اور ٹھنڈی آگ",
+  "age": "4-6",
+  "color": "#FFC9A8",
+  "cover_art": "fire",
+  "moral_en": "Trust Allah. He is the best helper.",
+  "moral_ur": "اللہ پر بھروسا رکھو۔ وہی سب سے اچھا مددگار ہے۔",
+  "pages": [
+   {
+    "en": "One night, Prophet Ibrahim (peace be upon him) looked up at the sky. He saw a bright star.",
+    "ur": "ایک رات حضرت ابراہیم علیہ السلام نے آسمان کی طرف دیکھا۔ انہیں ایک چمکتا ہوا ستارہ نظر آیا۔",
+    "bg": "night",
+    "art": [
+     "star"
+    ],
+    "moves": [
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The star went away. Then the moon came up, and it also went away. Then the big sun rose, and it set too.",
+    "ur": "ستارہ چھپ گیا۔ پھر چاند نکلا، وہ بھی چھپ گیا۔ پھر بڑا سورج نکلا، وہ بھی ڈوب گیا۔",
+    "bg": "sky",
+    "art": [
+     "star",
+     "moon",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Ibrahim (peace be upon him) said he would worship only Allah, who made the skies and the earth.",
+    "ur": "حضرت ابراہیم علیہ السلام نے کہا کہ میں صرف اللہ کی عبادت کروں گا جس نے آسمان اور زمین بنائے۔",
+    "bg": "sky",
+    "art": [
+     "sun",
+     "cloud"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "His people prayed to idols made of stone. Prophet Ibrahim (peace be upon him) told them that idols cannot hear or see or help anyone.",
+    "ur": "ان کی قوم پتھر کے بتوں کی پوجا کرتی تھی۔ حضرت ابراہیم علیہ السلام نے انہیں بتایا کہ بت نہ سن سکتے ہیں، نہ دیکھ سکتے ہیں اور نہ کسی کی مدد کر سکتے ہیں۔",
+    "bg": "desert",
+    "art": [
+     "ear",
+     "eye"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The people became very angry. They made a huge fire and threw Prophet Ibrahim (peace be upon him) into it.",
+    "ur": "لوگ بہت غصے میں آ گئے۔ انہوں نے بہت بڑی آگ جلائی اور حضرت ابراہیم علیہ السلام کو اس میں ڈال دیا۔",
+    "bg": "desert",
+    "art": [
+     "fire"
+    ],
+    "moves": [
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "But Allah said: O fire, be cool and safe for Ibrahim!",
+    "ur": "لیکن اللہ تعالیٰ نے فرمایا: اے آگ، ابراہیم کے لیے ٹھنڈی اور سلامتی والی بن جا۔",
+    "bg": "sky",
+    "art": [
+     "fire",
+     "cloud"
+    ],
+    "moves": [
+     "sway",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The fire did not hurt Prophet Ibrahim (peace be upon him) at all. Allah kept him safe.",
+    "ur": "آگ نے حضرت ابراہیم علیہ السلام کو ذرا بھی نقصان نہ پہنچایا۔ اللہ تعالیٰ نے انہیں محفوظ رکھا۔",
+    "bg": "desert",
+    "art": [
+     "fire",
+     "sun"
+    ],
+    "moves": [
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Ibrahim (peace be upon him) trusted Allah, and Allah saved him.",
+    "ur": "حضرت ابراہیم علیہ السلام نے اللہ پر بھروسا کیا اور اللہ نے انہیں بچا لیا۔",
+    "bg": "sky",
+    "art": [
+     "sun",
+     "star"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_ibrahim_kabah",
+  "cat": "prophets",
+  "source": "Quran 14:37; Quran 2:125-127; Quran 2:144; Quran 2:158; Quran 22:26; Sahih al-Bukhari 3364",
+  "title_en": "Building the Kabah",
+  "title_ur": "خانہ کعبہ کی تعمیر",
+  "age": "4-6",
+  "color": "#FFD966",
+  "cover_art": "mosque",
+  "moral_en": "Do good work for Allah, and ask Him to accept it.",
+  "moral_ur": "اللہ کے لیے اچھے کام کرو اور اس سے دعا کرو کہ وہ قبول فرمائے۔",
+  "pages": [
+   {
+    "en": "Prophet Ibrahim (peace be upon him) took his wife Hajar and baby Ismail to a valley in Makkah. There were no people and no water there.",
+    "ur": "حضرت ابراہیم علیہ السلام اپنی بیوی حضرت ہاجرہ اور ننھے حضرت اسماعیل علیہ السلام کو مکہ کی ایک وادی میں لے گئے۔ وہاں نہ کوئی انسان تھا اور نہ پانی۔",
+    "bg": "desert",
+    "art": [
+     "sun",
+     "mountain"
+    ],
+    "moves": [
+     "spin",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah had told him to do this. Prophet Ibrahim (peace be upon him) made dua to Allah to take care of them.",
+    "ur": "یہ اللہ تعالیٰ کا حکم تھا۔ حضرت ابراہیم علیہ السلام نے اللہ سے دعا کی کہ وہ ان کی حفاظت فرمائے۔",
+    "bg": "night",
+    "art": [
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When the water ran out, Hajar ran between two hills, Safa and Marwah, looking for help.",
+    "ur": "جب پانی ختم ہو گیا تو حضرت ہاجرہ مدد کی تلاش میں صفا اور مروہ نام کی دو پہاڑیوں کے درمیان دوڑیں۔",
+    "bg": "desert",
+    "art": [
+     "mountain",
+     "sun"
+    ],
+    "moves": [
+     "grow",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then Allah made water come out of the ground. It was the well of Zamzam!",
+    "ur": "پھر اللہ تعالیٰ نے زمین سے پانی نکال دیا۔ یہ زمزم کا کنواں تھا۔",
+    "bg": "desert",
+    "art": [
+     "water",
+     "sun"
+    ],
+    "moves": [
+     "bounce",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Years later, Prophet Ibrahim (peace be upon him) came back. Baby Ismail had grown into a young man.",
+    "ur": "کئی سال بعد حضرت ابراہیم علیہ السلام واپس آئے۔ ننھے اسماعیل اب جوان ہو چکے تھے۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah told them to build the Kabah, a house for worshipping Allah.",
+    "ur": "اللہ تعالیٰ نے انہیں خانہ کعبہ بنانے کا حکم دیا، جو اللہ کی عبادت کا گھر ہے۔",
+    "bg": "desert",
+    "art": [
+     "mosque"
+    ],
+    "moves": [
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Ismail (peace be upon him) brought the stones, and Prophet Ibrahim (peace be upon him) built the walls higher and higher.",
+    "ur": "حضرت اسماعیل علیہ السلام پتھر لاتے اور حضرت ابراہیم علیہ السلام دیواریں اونچی سے اونچی کرتے جاتے۔",
+    "bg": "desert",
+    "art": [
+     "mosque",
+     "sun"
+    ],
+    "moves": [
+     "grow",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "While they built, they prayed: Our Lord, accept this from us.",
+    "ur": "تعمیر کرتے ہوئے وہ دونوں دعا کرتے: اے ہمارے رب، ہم سے یہ کام قبول فرما۔",
+    "bg": "sky",
+    "art": [
+     "mosque",
+     "cloud"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Today, Muslims all over the world turn towards the Kabah when they pray.",
+    "ur": "آج ساری دنیا کے مسلمان نماز پڑھتے وقت خانہ کعبہ کی طرف رخ کرتے ہیں۔",
+    "bg": "night",
+    "art": [
+     "mosque",
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float",
+     "float"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_yunus",
+  "cat": "prophets",
+  "source": "Quran 21:87-88; Quran 37:139-148; Quran 68:48-50; Quran 10:98",
+  "title_en": "Prophet Yunus and the Big Fish",
+  "title_ur": "حضرت یونس علیہ السلام اور بڑی مچھلی",
+  "age": "4-6",
+  "color": "#B5E8F7",
+  "cover_art": "whale",
+  "moral_en": "When we make a mistake, we turn to Allah and say sorry. Allah hears our dua.",
+  "moral_ur": "جب ہم سے غلطی ہو جائے تو ہم اللہ سے معافی مانگیں۔ اللہ ہماری دعا سنتا ہے۔",
+  "pages": [
+   {
+    "en": "Allah sent Prophet Yunus (peace be upon him) to call his people to Allah. But they did not listen.",
+    "ur": "اللہ تعالیٰ نے حضرت یونس علیہ السلام کو اپنی قوم کو اللہ کی طرف بلانے کے لیے بھیجا۔ لیکن لوگوں نے بات نہ سنی۔",
+    "bg": "grass",
+    "art": [
+     "house",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Yunus (peace be upon him) became upset and left them. He got on a ship full of people.",
+    "ur": "حضرت یونس علیہ السلام ناراض ہو کر وہاں سے چلے گئے۔ وہ لوگوں سے بھری ایک کشتی میں سوار ہو گئے۔",
+    "bg": "sea",
+    "art": [
+     "ship",
+     "water"
+    ],
+    "moves": [
+     "float",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Out at sea, he went into the water, and a big fish swallowed him.",
+    "ur": "سمندر کے بیچ میں وہ پانی میں جا پڑے اور ایک بڑی مچھلی نے انہیں نگل لیا۔",
+    "bg": "sea",
+    "art": [
+     "whale",
+     "water"
+    ],
+    "moves": [
+     "swim",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Inside the fish it was very dark. Prophet Yunus (peace be upon him) called out to Allah.",
+    "ur": "مچھلی کے پیٹ میں بہت اندھیرا تھا۔ حضرت یونس علیہ السلام نے اللہ کو پکارا۔",
+    "bg": "night",
+    "art": [
+     "whale",
+     "moon"
+    ],
+    "moves": [
+     "swim",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He said: There is no god but You. Glory be to You. I have done wrong.",
+    "ur": "انہوں نے کہا: تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ہی قصور وار تھا۔",
+    "bg": "night",
+    "art": [
+     "whale",
+     "star"
+    ],
+    "moves": [
+     "sleep",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah heard his dua and saved him. The big fish put him out on the shore.",
+    "ur": "اللہ تعالیٰ نے ان کی دعا سن لی اور انہیں بچا لیا۔ بڑی مچھلی نے انہیں کنارے پر نکال دیا۔",
+    "bg": "sea",
+    "art": [
+     "whale",
+     "sun"
+    ],
+    "moves": [
+     "swim",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He was weak and tired. Allah made a gourd plant with big leaves grow over him to give him shade.",
+    "ur": "وہ بہت کمزور اور تھکے ہوئے تھے۔ اللہ تعالیٰ نے ان پر کدو کی ایک بیل اگا دی جس کے بڑے بڑے پتے ان پر سایہ کرتے تھے۔",
+    "bg": "grass",
+    "art": [
+     "pumpkin",
+     "leaf",
+     "sun"
+    ],
+    "moves": [
+     "grow",
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Yunus (peace be upon him) got better and went back to his people. This time, they all believed.",
+    "ur": "حضرت یونس علیہ السلام صحت یاب ہو کر اپنی قوم کے پاس واپس گئے۔ اس بار سب لوگ ایمان لے آئے۔",
+    "bg": "grass",
+    "art": [
+     "house",
+     "sun",
+     "tree"
+    ],
+    "moves": [
+     "float",
+     "spin",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_musa_sea",
+  "cat": "prophets",
+  "source": "Quran 28:4; Quran 26:52-67; Quran 20:77-79; Quran 2:50",
+  "title_en": "Prophet Musa and the Sea",
+  "title_ur": "حضرت موسیٰ علیہ السلام اور سمندر",
+  "age": "4-6",
+  "color": "#A9B8F5",
+  "cover_art": "water",
+  "moral_en": "Allah is always with those who trust Him.",
+  "moral_ur": "اللہ ہمیشہ ان کے ساتھ ہوتا ہے جو اس پر بھروسا کرتے ہیں۔",
+  "pages": [
+   {
+    "en": "Long ago in Egypt, there was a cruel king called Firaun. He was very unkind to the Children of Israel.",
+    "ur": "بہت پہلے مصر میں فرعون نام کا ایک ظالم بادشاہ تھا۔ وہ بنی اسرائیل پر بہت ظلم کرتا تھا۔",
+    "bg": "desert",
+    "art": [
+     "crown",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah told Prophet Musa (peace be upon him) to leave at night with his people.",
+    "ur": "اللہ تعالیٰ نے حضرت موسیٰ علیہ السلام کو حکم دیا کہ رات کے وقت اپنی قوم کو لے کر نکل جاؤ۔",
+    "bg": "night",
+    "art": [
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "In the morning, Firaun and his big army chased after them.",
+    "ur": "صبح ہوئی تو فرعون اپنی بڑی فوج لے کر ان کے پیچھے چل پڑا۔",
+    "bg": "desert",
+    "art": [
+     "horse",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They reached the sea. The people were scared and said: We will be caught!",
+    "ur": "وہ سمندر کے کنارے پہنچ گئے۔ لوگ ڈر گئے اور کہنے لگے: ہم تو پکڑے جائیں گے۔",
+    "bg": "sea",
+    "art": [
+     "water",
+     "cloud"
+    ],
+    "moves": [
+     "wiggle",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Musa (peace be upon him) said: No! My Lord is with me. He will guide me.",
+    "ur": "حضرت موسیٰ علیہ السلام نے فرمایا: ہرگز نہیں! میرا رب میرے ساتھ ہے، وہ مجھے راستہ دکھائے گا۔",
+    "bg": "sea",
+    "art": [
+     "water",
+     "sun"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah told him to strike the sea with his stick. The sea split in two, and each side stood up like a huge mountain.",
+    "ur": "اللہ تعالیٰ نے انہیں حکم دیا کہ اپنی لاٹھی سمندر پر مارو۔ سمندر پھٹ کر دو حصوں میں بٹ گیا اور ہر حصہ بڑے پہاڑ کی طرح کھڑا ہو گیا۔",
+    "bg": "sea",
+    "art": [
+     "water",
+     "mountain"
+    ],
+    "moves": [
+     "grow",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Musa (peace be upon him) and his people walked across on a dry path.",
+    "ur": "حضرت موسیٰ علیہ السلام اور ان کی قوم سوکھے راستے پر چل کر پار ہو گئے۔",
+    "bg": "desert",
+    "art": [
+     "water",
+     "sun"
+    ],
+    "moves": [
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When Firaun and his army followed, the sea closed over them. Allah saved Prophet Musa (peace be upon him) and his people.",
+    "ur": "جب فرعون اور اس کی فوج پیچھے آئی تو سمندر ان پر واپس مل گیا۔ اللہ تعالیٰ نے حضرت موسیٰ علیہ السلام اور ان کی قوم کو بچا لیا۔",
+    "bg": "sea",
+    "art": [
+     "water",
+     "sun"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "baby_musa_river",
+  "cat": "prophets",
+  "source": "Quran 28:4-13; Quran 20:37-40",
+  "title_en": "Baby Musa on the River",
+  "title_ur": "ننھے موسیٰ علیہ السلام دریا میں",
+  "age": "4-6",
+  "color": "#8FDCC2",
+  "cover_art": "river",
+  "moral_en": "Allah always keeps His promise.",
+  "moral_ur": "اللہ تعالیٰ ہمیشہ اپنا وعدہ پورا کرتا ہے۔",
+  "pages": [
+   {
+    "en": "Firaun, the cruel king of Egypt, was hurting the baby boys of the Children of Israel. At that time, a mother had a baby boy named Musa. He would grow up to be Prophet Musa (peace be upon him).",
+    "ur": "مصر کا ظالم بادشاہ فرعون بنی اسرائیل کے ننھے لڑکوں پر ظلم کرتا تھا۔ انہی دنوں ایک ماں کے ہاں بیٹا پیدا ہوا جس کا نام موسیٰ تھا۔ یہی بچہ بڑا ہو کر حضرت موسیٰ علیہ السلام بنا۔",
+    "bg": "home",
+    "art": [
+     "house",
+     "moon"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah put a message in his mother's heart: Feed him. If you are afraid for him, put him in the river. Do not be afraid or sad. We will bring him back to you.",
+    "ur": "اللہ تعالیٰ نے ان کی والدہ کے دل میں بات ڈالی: اسے دودھ پلاؤ۔ جب اس کے بارے میں ڈر ہو تو اسے دریا میں ڈال دینا۔ نہ ڈرنا اور نہ غم کرنا، ہم اسے تمہارے پاس واپس لے آئیں گے۔",
+    "bg": "home",
+    "art": [
+     "milk",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "So she put baby Musa in a box and placed it on the river.",
+    "ur": "چنانچہ انہوں نے ننھے موسیٰ کو ایک صندوق میں رکھا اور اسے دریا میں ڈال دیا۔",
+    "bg": "sea",
+    "art": [
+     "box",
+     "river"
+    ],
+    "moves": [
+     "float",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "His sister walked along the river bank and watched the box from far away.",
+    "ur": "ان کی بہن دریا کے کنارے کنارے چلتی رہیں اور دور سے صندوق کو دیکھتی رہیں۔",
+    "bg": "grass",
+    "art": [
+     "river",
+     "box",
+     "tree"
+    ],
+    "moves": [
+     "wiggle",
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The river carried the box to Firaun's palace. Firaun's wife saw the baby and loved him.",
+    "ur": "دریا صندوق کو بہا کر فرعون کے محل تک لے گیا۔ فرعون کی بیوی نے بچے کو دیکھا تو اسے اس سے بہت پیار ہو گیا۔",
+    "bg": "grass",
+    "art": [
+     "box",
+     "crown"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "She said: Do not kill him. He may bring us joy.",
+    "ur": "انہوں نے کہا: اسے قتل نہ کرو۔ ہو سکتا ہے یہ ہمارے لیے خوشی کا سبب بنے۔",
+    "bg": "home",
+    "art": [
+     "box",
+     "flower"
+    ],
+    "moves": [
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Baby Musa would not drink milk from any other lady.",
+    "ur": "ننھے موسیٰ کسی اور عورت کا دودھ نہیں پیتے تھے۔",
+    "bg": "home",
+    "art": [
+     "milk",
+     "cup"
+    ],
+    "moves": [
+     "wiggle",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "His sister came and said: Shall I show you a family who will take good care of him?",
+    "ur": "ان کی بہن آئیں اور بولیں: کیا میں تمہیں ایک ایسا گھرانا بتاؤں جو اس کی اچھی دیکھ بھال کرے گا؟",
+    "bg": "home",
+    "art": [
+     "house",
+     "flower"
+    ],
+    "moves": [
+     "float",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "So Allah brought baby Musa back to his own mother, just as He had promised. Her heart became happy, and she was not sad any more.",
+    "ur": "یوں اللہ تعالیٰ نے اپنے وعدے کے مطابق ننھے موسیٰ کو ان کی ماں کے پاس واپس پہنچا دیا۔ ان کا دل خوش ہو گیا اور ان کا غم دور ہو گیا۔",
+    "bg": "home",
+    "art": [
+     "milk",
+     "sun",
+     "flower"
+    ],
+    "moves": [
+     "float",
+     "spin",
+     "grow"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_sulaiman_ant",
+  "cat": "prophets",
+  "source": "Quran 27:15-19",
+  "title_en": "Prophet Sulaiman and the Little Ant",
+  "title_ur": "حضرت سلیمان علیہ السلام اور ننھی چیونٹی",
+  "age": "4-6",
+  "color": "#7ED67A",
+  "cover_art": "ant",
+  "moral_en": "Be thankful to Allah, and care for others, even the smallest ones.",
+  "moral_ur": "اللہ کا شکر ادا کرو اور دوسروں کا خیال رکھو، چاہے وہ کتنے ہی چھوٹے ہوں۔",
+  "pages": [
+   {
+    "en": "Allah gave Prophet Sulaiman (peace be upon him) a great kingdom and much wisdom.",
+    "ur": "اللہ تعالیٰ نے حضرت سلیمان علیہ السلام کو بڑی بادشاہت اور بہت سمجھ عطا کی۔",
+    "bg": "sky",
+    "art": [
+     "crown",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah also taught him to understand the speech of birds.",
+    "ur": "اللہ تعالیٰ نے انہیں پرندوں کی بولی سمجھنا بھی سکھایا۔",
+    "bg": "sky",
+    "art": [
+     "bird",
+     "cloud"
+    ],
+    "moves": [
+     "fly",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Sulaiman (peace be upon him) had a big army of people, jinn and birds.",
+    "ur": "حضرت سلیمان علیہ السلام کا ایک بڑا لشکر تھا جس میں انسان، جن اور پرندے شامل تھے۔",
+    "bg": "grass",
+    "art": [
+     "bird",
+     "sun"
+    ],
+    "moves": [
+     "fly",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "One day, the army marched to a valley full of ants.",
+    "ur": "ایک دن لشکر چلتے چلتے ایک وادی میں پہنچا جہاں بہت سی چیونٹیاں تھیں۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "grass"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A little ant called out: O ants, go into your homes, so that Sulaiman and his army do not step on you without knowing!",
+    "ur": "ایک ننھی چیونٹی نے پکار کر کہا: اے چیونٹیو، اپنے گھروں میں چلی جاؤ، کہیں سلیمان اور ان کا لشکر بے خبری میں تمہیں کچل نہ دے۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "leaf"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Sulaiman (peace be upon him) heard the little ant and smiled.",
+    "ur": "حضرت سلیمان علیہ السلام نے ننھی چیونٹی کی بات سنی اور مسکرا دیے۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "flower"
+    ],
+    "moves": [
+     "hop",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He prayed: My Lord, help me to be thankful for Your blessings, and to do good deeds that please You.",
+    "ur": "انہوں نے دعا کی: اے میرے رب، مجھے توفیق دے کہ میں تیری نعمتوں کا شکر ادا کروں اور ایسے نیک کام کروں جو تجھے پسند ہوں۔",
+    "bg": "sky",
+    "art": [
+     "sun",
+     "cloud"
+    ],
+    "moves": [
+     "spin",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The little ant cared for her friends, and Prophet Sulaiman (peace be upon him) was thankful to Allah.",
+    "ur": "ننھی چیونٹی نے اپنی ساتھیوں کا خیال رکھا، اور حضرت سلیمان علیہ السلام نے اللہ کا شکر ادا کیا۔",
+    "bg": "grass",
+    "art": [
+     "ant",
+     "flower",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_salih_camel",
+  "cat": "prophets",
+  "source": "Quran 7:73-79; Quran 11:61-68; Quran 26:141-158; Quran 54:23-31; Quran 91:11-15",
+  "title_en": "Prophet Salih and the Camel",
+  "title_ur": "حضرت صالح علیہ السلام اور اونٹنی",
+  "age": "4-6",
+  "color": "#FFB3C7",
+  "cover_art": "camel",
+  "moral_en": "Listen to Allah's commands, and be kind to His animals.",
+  "moral_ur": "اللہ کے حکم مانو اور اس کے جانوروں کے ساتھ اچھا سلوک کرو۔",
+  "pages": [
+   {
+    "en": "Long ago lived the people of Thamud. They carved strong houses out of the mountains.",
+    "ur": "بہت پہلے ثمود نام کی ایک قوم رہتی تھی۔ وہ پہاڑوں کو تراش کر مضبوط گھر بناتے تھے۔",
+    "bg": "desert",
+    "art": [
+     "mountain",
+     "house"
+    ],
+    "moves": [
+     "grow",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah sent Prophet Salih (peace be upon him) to them. He said: Worship Allah alone.",
+    "ur": "اللہ تعالیٰ نے حضرت صالح علیہ السلام کو ان کے پاس بھیجا۔ انہوں نے فرمایا: صرف اللہ کی عبادت کرو۔",
+    "bg": "desert",
+    "art": [
+     "sun",
+     "mountain"
+    ],
+    "moves": [
+     "spin",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The people asked Prophet Salih (peace be upon him) to show them a sign from Allah.",
+    "ur": "لوگوں نے حضرت صالح علیہ السلام سے کہا کہ اللہ کی طرف سے کوئی نشانی دکھاؤ۔",
+    "bg": "desert",
+    "art": [
+     "star",
+     "mountain"
+    ],
+    "moves": [
+     "float",
+     "grow"
+    ],
+    "noor": false
+   },
+   {
+    "en": "So Allah sent a special she-camel as a sign.",
+    "ur": "چنانچہ اللہ تعالیٰ نے نشانی کے طور پر ایک خاص اونٹنی بھیجی۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Salih (peace be upon him) said: She has her day to drink the water, and you have your day. Do not harm her.",
+    "ur": "حضرت صالح علیہ السلام نے فرمایا: ایک دن پانی پینے کی باری اس اونٹنی کی ہے اور ایک دن تمہاری۔ اسے کوئی تکلیف نہ پہنچانا۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "water"
+    ],
+    "moves": [
+     "walk",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "But some of the people did not listen. They harmed the camel.",
+    "ur": "لیکن کچھ لوگوں نے بات نہ مانی اور اونٹنی کو نقصان پہنچایا۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "cloud"
+    ],
+    "moves": [
+     "sleep",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "So Allah's punishment came to the people who disobeyed Him.",
+    "ur": "تب اللہ کی نافرمانی کرنے والوں پر اللہ کا عذاب آ گیا۔",
+    "bg": "night",
+    "art": [
+     "cloud",
+     "mountain"
+    ],
+    "moves": [
+     "float",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "But Allah saved Prophet Salih (peace be upon him) and the people who believed.",
+    "ur": "لیکن اللہ تعالیٰ نے حضرت صالح علیہ السلام اور ایمان والوں کو بچا لیا۔",
+    "bg": "desert",
+    "art": [
+     "sun",
+     "mountain"
+    ],
+    "moves": [
+     "spin",
+     "grow"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_yusuf_forgive",
+  "cat": "prophets",
+  "source": "Quran 12:4-5; Quran 12:8-21; Quran 12:54-59; Quran 12:89-100",
+  "title_en": "Prophet Yusuf Forgives His Brothers",
+  "title_ur": "حضرت یوسف علیہ السلام کا معاف کرنا",
+  "age": "5-8",
+  "color": "#C7B3F5",
+  "cover_art": "star",
+  "moral_en": "Forgive others, just as Prophet Yusuf forgave his brothers.",
+  "moral_ur": "دوسروں کو معاف کرو، جیسے حضرت یوسف علیہ السلام نے اپنے بھائیوں کو معاف کیا۔",
+  "pages": [
+   {
+    "en": "When Prophet Yusuf (peace be upon him) was a boy, he had a dream. Eleven stars, the sun and the moon were bowing to him.",
+    "ur": "حضرت یوسف علیہ السلام نے بچپن میں ایک خواب دیکھا۔ گیارہ ستارے، سورج اور چاند انہیں سجدہ کر رہے تھے۔",
+    "bg": "night",
+    "art": [
+     "star",
+     "moon",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "His father, Prophet Yaqub (peace be upon him), told him not to tell this dream to his brothers.",
+    "ur": "ان کے والد حضرت یعقوب علیہ السلام نے انہیں سمجھایا کہ یہ خواب اپنے بھائیوں کو نہ بتانا۔",
+    "bg": "home",
+    "art": [
+     "house",
+     "moon"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "His brothers were jealous of him. They took Yusuf away and put him down into a deep well.",
+    "ur": "ان کے بھائی ان سے حسد کرتے تھے۔ وہ یوسف کو ساتھ لے گئے اور ایک گہرے کنویں میں ڈال دیا۔",
+    "bg": "desert",
+    "art": [
+     "water",
+     "sun"
+    ],
+    "moves": [
+     "wiggle",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Some travellers came by and found him. They took him to Egypt.",
+    "ur": "کچھ مسافر وہاں سے گزرے اور انہیں کنویں سے نکال لیا۔ وہ انہیں مصر لے گئے۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Years later, Allah made Prophet Yusuf (peace be upon him) a trusted leader in Egypt. He looked after the food stores.",
+    "ur": "کئی سال بعد اللہ تعالیٰ نے حضرت یوسف علیہ السلام کو مصر میں ایک بااعتماد حاکم بنا دیا۔ وہ اناج کے گوداموں کی نگرانی کرتے تھے۔",
+    "bg": "home",
+    "art": [
+     "bag",
+     "bread"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A hard time came when there was little food. His brothers came to Egypt to buy food. Prophet Yusuf (peace be upon him) knew them, but they did not know him.",
+    "ur": "پھر قحط کا زمانہ آیا اور کھانا کم ہو گیا۔ ان کے بھائی اناج لینے مصر آئے۔ حضرت یوسف علیہ السلام نے انہیں پہچان لیا لیکن وہ انہیں نہ پہچان سکے۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "bag"
+    ],
+    "moves": [
+     "walk",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Later he told them: I am Yusuf! The brothers felt very sorry for what they had done.",
+    "ur": "بعد میں انہوں نے بتایا: میں یوسف ہوں۔ بھائی اپنے کیے پر بہت شرمندہ ہوئے۔",
+    "bg": "home",
+    "art": [
+     "house",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Yusuf (peace be upon him) said: No blame on you today. May Allah forgive you.",
+    "ur": "حضرت یوسف علیہ السلام نے فرمایا: آج تم پر کوئی الزام نہیں۔ اللہ تمہیں معاف فرمائے۔",
+    "bg": "home",
+    "art": [
+     "flower",
+     "sun"
+    ],
+    "moves": [
+     "grow",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He sent his shirt to his father. Then the whole family came to Egypt, and his dream came true.",
+    "ur": "انہوں نے اپنی قمیص اپنے والد کے پاس بھیجی۔ پھر سارا گھرانہ مصر آ گیا اور ان کا خواب سچ ہو گیا۔",
+    "bg": "sky",
+    "art": [
+     "shirt",
+     "star",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "float",
+     "spin"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "maryam_dates",
+  "cat": "prophets",
+  "source": "Quran 19:16-33; Quran 3:42-46",
+  "title_en": "Maryam and the Date Palm",
+  "title_ur": "حضرت مریم علیہا السلام اور کھجور کا درخت",
+  "age": "5-8",
+  "color": "#8FDCC2",
+  "cover_art": "tree",
+  "moral_en": "Nothing is hard for Allah. He takes care of those who trust Him.",
+  "moral_ur": "اللہ کے لیے کچھ بھی مشکل نہیں۔ وہ اپنے اوپر بھروسا کرنے والوں کا خیال رکھتا ہے۔",
+  "pages": [
+   {
+    "en": "Maryam (peace be upon her) was a good woman who loved to worship Allah.",
+    "ur": "حضرت مریم علیہا السلام ایک نیک خاتون تھیں جنہیں اللہ کی عبادت سے بہت محبت تھی۔",
+    "bg": "home",
+    "art": [
+     "mosque",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "An angel came to her and said: Allah will give you a pure baby boy. This is easy for Allah.",
+    "ur": "ایک فرشتہ ان کے پاس آیا اور کہا: اللہ تعالیٰ آپ کو ایک پاکیزہ بیٹا عطا کرے گا۔ یہ اللہ کے لیے آسان ہے۔",
+    "bg": "sky",
+    "art": [
+     "star",
+     "cloud"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "When it was time for the baby to come, Maryam (peace be upon her) went to a far place. She rested by the trunk of a palm tree, tired and worried.",
+    "ur": "جب بچے کی پیدائش کا وقت آیا تو حضرت مریم علیہا السلام ایک دور جگہ چلی گئیں۔ وہ تھکی ہوئی اور پریشان ہو کر کھجور کے ایک تنے کے پاس بیٹھ گئیں۔",
+    "bg": "desert",
+    "art": [
+     "tree",
+     "sun"
+    ],
+    "moves": [
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "A voice told her: Do not be sad. Your Lord has made a little stream below you.",
+    "ur": "ایک آواز نے ان سے کہا: غم نہ کرو۔ تمہارے رب نے تمہارے نیچے ایک چھوٹی سی نہر جاری کر دی ہے۔",
+    "bg": "desert",
+    "art": [
+     "river",
+     "tree"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Shake the trunk of the palm tree, and fresh ripe dates will fall for you. Eat, drink and be happy.",
+    "ur": "کھجور کے تنے کو اپنی طرف ہلاؤ، تم پر تازہ پکی ہوئی کھجوریں گریں گی۔ کھاؤ، پیو اور خوش رہو۔",
+    "bg": "desert",
+    "art": [
+     "tree",
+     "water"
+    ],
+    "moves": [
+     "sway",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah gave Maryam (peace be upon her) a baby boy, Prophet Isa (peace be upon him). She carried him to her people. They asked her many questions, and she pointed to the baby.",
+    "ur": "اللہ تعالیٰ نے حضرت مریم علیہا السلام کو بیٹا عطا کیا، یہ حضرت عیسیٰ علیہ السلام تھے۔ وہ انہیں گود میں لے کر اپنی قوم کے پاس آئیں۔ لوگوں نے بہت سے سوال کیے تو انہوں نے بچے کی طرف اشارہ کر دیا۔",
+    "bg": "home",
+    "art": [
+     "house",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then baby Isa spoke! He said: I am a servant of Allah. Allah has given me the Book and made me a prophet.",
+    "ur": "تب ننھے عیسیٰ علیہ السلام بول پڑے! انہوں نے کہا: میں اللہ کا بندہ ہوں۔ اللہ نے مجھے کتاب دی ہے اور نبی بنایا ہے۔",
+    "bg": "home",
+    "art": [
+     "book",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He said that Allah told him to pray, to give charity, and to be good to his mother.",
+    "ur": "انہوں نے بتایا کہ اللہ نے انہیں نماز پڑھنے، زکوٰۃ دینے اور اپنی والدہ کے ساتھ اچھا سلوک کرنے کا حکم دیا ہے۔",
+    "bg": "sky",
+    "art": [
+     "sun",
+     "flower"
+    ],
+    "moves": [
+     "spin",
+     "grow"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_muhammad_cave",
+  "cat": "prophets",
+  "source": "Quran 9:40; Quran 8:30; Sahih al-Bukhari 3653; Sahih Muslim 2381; Sahih al-Bukhari 3905; Sahih al-Bukhari 3906; Sahih al-Bukhari 3925",
+  "title_en": "The Cave on the Way to Madinah",
+  "title_ur": "مدینہ کے سفر میں غار",
+  "age": "5-8",
+  "color": "#A9B8F5",
+  "cover_art": "mountain",
+  "moral_en": "Do not be afraid. Allah is with us.",
+  "moral_ur": "ڈرو نہیں، اللہ ہمارے ساتھ ہے۔",
+  "pages": [
+   {
+    "en": "In Makkah, many people were unkind to Prophet Muhammad (peace be upon him) and to the Muslims.",
+    "ur": "مکہ میں بہت سے لوگ حضرت محمد صلی اللہ علیہ وسلم اور مسلمانوں کو تکلیف دیتے تھے۔",
+    "bg": "desert",
+    "art": [
+     "mosque",
+     "sun"
+    ],
+    "moves": [
+     "float",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah allowed Prophet Muhammad (peace be upon him) to move to the city of Madinah. His dear friend Abu Bakr (may Allah be pleased with him) went with him.",
+    "ur": "اللہ تعالیٰ نے حضرت محمد صلی اللہ علیہ وسلم کو مدینہ جانے کی اجازت دی۔ ان کے پیارے دوست حضرت ابو بکر رضی اللہ عنہ بھی ان کے ساتھ چلے۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "They hid in a cave on a mountain called Thawr for three nights.",
+    "ur": "وہ دونوں ثور نام کے پہاڑ کے ایک غار میں تین راتیں چھپے رہے۔",
+    "bg": "night",
+    "art": [
+     "mountain",
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "grow",
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "The people who were looking for them came very close to the cave.",
+    "ur": "ان کو ڈھونڈنے والے لوگ غار کے بالکل قریب پہنچ گئے۔",
+    "bg": "night",
+    "art": [
+     "mountain",
+     "moon"
+    ],
+    "moves": [
+     "grow",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Abu Bakr (may Allah be pleased with him) whispered: If one of them looks down at his feet, he will see us!",
+    "ur": "حضرت ابو بکر رضی اللہ عنہ نے آہستہ سے کہا: اگر ان میں سے کوئی اپنے پاؤں کی طرف دیکھے تو ہمیں دیکھ لے گا۔",
+    "bg": "night",
+    "art": [
+     "foot",
+     "star"
+    ],
+    "moves": [
+     "wiggle",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Muhammad (peace be upon him) said: Do not be sad. Allah is with us. What do you think of two people when Allah is the third with them?",
+    "ur": "حضرت محمد صلی اللہ علیہ وسلم نے فرمایا: غم نہ کرو، اللہ ہمارے ساتھ ہے۔ ان دو کے بارے میں تمہارا کیا خیال ہے جن کا تیسرا اللہ ہو؟",
+    "bg": "night",
+    "art": [
+     "moon",
+     "star"
+    ],
+    "moves": [
+     "float",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Allah kept them safe. The people went away and did not find them.",
+    "ur": "اللہ تعالیٰ نے ان کی حفاظت فرمائی۔ ڈھونڈنے والے واپس چلے گئے اور انہیں نہ پا سکے۔",
+    "bg": "night",
+    "art": [
+     "mountain",
+     "star"
+    ],
+    "moves": [
+     "grow",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Then they rode on camels across the desert to Madinah. The people of Madinah were very, very happy to welcome them.",
+    "ur": "پھر وہ اونٹوں پر سوار ہو کر صحرا پار کرتے ہوئے مدینہ پہنچے۔ مدینہ کے لوگ ان کے آنے پر بے حد خوش ہوئے۔",
+    "bg": "desert",
+    "art": [
+     "camel",
+     "sun"
+    ],
+    "moves": [
+     "walk",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "In Madinah, the Muslims built a mosque together, and they worshipped Allah in peace.",
+    "ur": "مدینہ میں مسلمانوں نے مل کر ایک مسجد بنائی اور سکون سے اللہ کی عبادت کرنے لگے۔",
+    "bg": "sky",
+    "art": [
+     "mosque",
+     "sun",
+     "tree"
+    ],
+    "moves": [
+     "grow",
+     "spin",
+     "sway"
+    ],
+    "noor": false
+   }
+  ]
+ },
+ {
+  "id": "prophet_muhammad_camel",
+  "cat": "prophets",
+  "source": "Sunan Abi Dawud 2549 (graded sahih by al-Albani); also Musnad Ahmad 1745",
+  "title_en": "The Camel Who Cried",
+  "title_ur": "رونے والا اونٹ",
+  "age": "4-6",
+  "color": "#FFD966",
+  "cover_art": "camel",
+  "moral_en": "Be kind to animals. Feed them and do not make them too tired.",
+  "moral_ur": "جانوروں پر رحم کرو۔ انہیں کھانا دو اور ان سے حد سے زیادہ کام نہ لو۔",
+  "pages": [
+   {
+    "en": "One day, Prophet Muhammad (peace be upon him) went into a garden in Madinah.",
+    "ur": "ایک دن حضرت محمد صلی اللہ علیہ وسلم مدینہ کے ایک باغ میں تشریف لے گئے۔",
+    "bg": "grass",
+    "art": [
+     "tree",
+     "sun"
+    ],
+    "moves": [
+     "sway",
+     "spin"
+    ],
+    "noor": false
+   },
+   {
+    "en": "There was a camel in the garden. When the camel saw Prophet Muhammad (peace be upon him), it made a sad sound, and tears came from its eyes.",
+    "ur": "باغ میں ایک اونٹ تھا۔ جب اونٹ نے حضرت محمد صلی اللہ علیہ وسلم کو دیکھا تو وہ درد بھری آواز نکالنے لگا اور اس کی آنکھوں سے آنسو بہنے لگے۔",
+    "bg": "grass",
+    "art": [
+     "camel",
+     "tree"
+    ],
+    "moves": [
+     "wiggle",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Muhammad (peace be upon him) went to the camel and gently stroked it behind its ears. The camel became calm.",
+    "ur": "حضرت محمد صلی اللہ علیہ وسلم اونٹ کے پاس گئے اور پیار سے اس کے کانوں کے پیچھے ہاتھ پھیرا۔ اونٹ پرسکون ہو گیا۔",
+    "bg": "grass",
+    "art": [
+     "camel",
+     "hand"
+    ],
+    "moves": [
+     "sway",
+     "float"
+    ],
+    "noor": false
+   },
+   {
+    "en": "He asked: Whose camel is this? A young man came and said: It is mine.",
+    "ur": "آپ صلی اللہ علیہ وسلم نے پوچھا: یہ اونٹ کس کا ہے؟ ایک نوجوان آیا اور بولا: یہ میرا ہے۔",
+    "bg": "grass",
+    "art": [
+     "camel",
+     "tree"
+    ],
+    "moves": [
+     "walk",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Muhammad (peace be upon him) said: Do you not fear Allah about this animal that Allah has given you? It tells me that you keep it hungry and make it work too hard.",
+    "ur": "حضرت محمد صلی اللہ علیہ وسلم نے فرمایا: کیا تم اس جانور کے بارے میں اللہ سے نہیں ڈرتے جو اللہ نے تمہیں دیا ہے؟ یہ مجھ سے شکایت کر رہا ہے کہ تم اسے بھوکا رکھتے ہو اور اس سے بہت زیادہ کام لیتے ہو۔",
+    "bg": "grass",
+    "art": [
+     "camel",
+     "grass"
+    ],
+    "moves": [
+     "sleep",
+     "sway"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Animals feel hungry and tired too, just like us. Allah wants us to feed them and be gentle with them.",
+    "ur": "جانوروں کو بھی ہماری طرح بھوک اور تھکن محسوس ہوتی ہے۔ اللہ چاہتا ہے کہ ہم انہیں کھانا دیں اور ان سے نرمی کریں۔",
+    "bg": "farm",
+    "art": [
+     "camel",
+     "grass",
+     "water"
+    ],
+    "moves": [
+     "walk",
+     "sway",
+     "wiggle"
+    ],
+    "noor": false
+   },
+   {
+    "en": "Prophet Muhammad (peace be upon him) was kind to everyone, even to animals.",
+    "ur": "حضرت محمد صلی اللہ علیہ وسلم سب پر مہربان تھے، یہاں تک کہ جانوروں پر بھی۔",
+    "bg": "sky",
+    "art": [
+     "camel",
+     "sun",
+     "bird"
+    ],
+    "moves": [
+     "walk",
+     "spin",
+     "fly"
+    ],
+    "noor": false
+   }
+  ]
+ }
+]

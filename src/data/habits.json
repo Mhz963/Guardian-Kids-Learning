@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "brush_teeth",
+    "en": "Brushing Teeth",
+    "ur": "دانت صاف کرنا",
+    "color": "#7EC8F2",
+    "art": "toothbrush",
+    "steps": [
+      {
+        "en": "Put a little toothpaste on your brush.",
+        "ur": "برش پر تھوڑا سا ٹوتھ پیسٹ لگائیں۔",
+        "art": "toothbrush"
+      },
+      {
+        "en": "Brush up and down, round and round.",
+        "ur": "اوپر نیچے اور گول گول برش کریں۔",
+        "art": "tooth"
+      },
+      {
+        "en": "Brush in the morning and at night.",
+        "ur": "صبح اور رات کو برش کریں۔",
+        "art": "sun"
+      },
+      {
+        "en": "Rinse with water. Shiny, happy teeth!",
+        "ur": "پانی سے کلی کریں۔ چمکتے ہوئے خوش دانت!",
+        "art": "water"
+      }
+    ],
+    "cat": "clean"
+  },
+  {
+    "id": "wash_hands",
+    "en": "Washing Hands",
+    "ur": "ہاتھ دھونا",
+    "color": "#8FDCC2",
+    "art": "soap",
+    "steps": [
+      {
+        "en": "Wet your hands with water.",
+        "ur": "ہاتھ پانی سے گیلے کریں۔",
+        "art": "water"
+      },
+      {
+        "en": "Rub with soap, front and back.",
+        "ur": "صابن لگا کر آگے پیچھے اچھی طرح ملیں۔",
+        "art": "soap"
+      },
+      {
+        "en": "Rinse the bubbles away.",
+        "ur": "جھاگ کو پانی سے دھو لیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Dry your hands with a towel.",
+        "ur": "تولیے سے ہاتھ خشک کریں۔",
+        "art": "towel"
+      }
+    ],
+    "cat": "clean"
+  },
+  {
+    "id": "greeting",
+    "en": "Saying Salaam",
+    "ur": "سلام کرنا",
+    "color": "#F2D56B",
+    "art": "hand",
+    "steps": [
+      {
+        "en": "When we meet someone, we say Assalamu alaikum.",
+        "ur": "جب ہم کسی سے ملیں تو السلام علیکم کہیں۔",
+        "art": null
+      },
+      {
+        "en": "When someone says salaam, we reply Wa alaikum assalam.",
+        "ur": "جب کوئی سلام کرے تو وعلیکم السلام کہیں۔",
+        "art": null
+      },
+      {
+        "en": "Smile and look at them kindly.",
+        "ur": "مسکرا کر پیار سے دیکھیں۔",
+        "art": "mouth"
+      },
+      {
+        "en": "A kind greeting makes everyone happy.",
+        "ur": "پیار سے سلام کرنے سے سب خوش ہوتے ہیں۔",
+        "art": null
+      }
+    ],
+    "cat": "kind"
+  },
+  {
+    "id": "please_thank_you",
+    "en": "Please and Thank You",
+    "ur": "مہربانی اور شکریہ",
+    "color": "#FFC9A8",
+    "art": "gift",
+    "steps": [
+      {
+        "en": "When we ask for something, we say please.",
+        "ur": "جب ہمیں کچھ چاہیے تو ہم مہربانی کر کے کہتے ہیں۔",
+        "art": null
+      },
+      {
+        "en": "When someone helps us, we say thank you.",
+        "ur": "جب کوئی ہماری مدد کرے تو ہم شکریہ کہتے ہیں۔",
+        "art": "gift"
+      },
+      {
+        "en": "We can also say JazakAllah.",
+        "ur": "ہم جزاک اللہ بھی کہہ سکتے ہیں۔",
+        "art": null
+      },
+      {
+        "en": "Kind words are like little gifts.",
+        "ur": "اچھے الفاظ چھوٹے چھوٹے تحفوں جیسے ہیں۔",
+        "art": "gift"
+      }
+    ],
+    "cat": "kind"
+  },
+  {
+    "id": "sharing",
+    "en": "Sharing",
+    "ur": "مل بانٹ کر رہنا",
+    "color": "#C7B3F5",
+    "art": "ball",
+    "steps": [
+      {
+        "en": "Share your toys with your friends.",
+        "ur": "اپنے کھلونے دوستوں کے ساتھ بانٹیں۔",
+        "art": "ball"
+      },
+      {
+        "en": "Take turns. First you, then me.",
+        "ur": "باری باری کھیلیں۔ پہلے آپ، پھر میں۔",
+        "art": null
+      },
+      {
+        "en": "Share your snack if a friend has none.",
+        "ur": "اگر دوست کے پاس کھانا نہ ہو تو اپنا کھانا بانٹیں۔",
+        "art": "apple"
+      },
+      {
+        "en": "Sharing makes playing more fun.",
+        "ur": "مل کر کھیلنے میں زیادہ مزہ آتا ہے۔",
+        "art": null
+      }
+    ],
+    "cat": "kind"
+  },
+  {
+    "id": "tidy_toys",
+    "en": "Tidying Toys",
+    "ur": "کھلونے سمیٹنا",
+    "color": "#FFD966",
+    "art": "box",
+    "steps": [
+      {
+        "en": "When playtime ends, pick up your toys.",
+        "ur": "کھیل ختم ہو تو اپنے کھلونے اٹھائیں۔",
+        "art": "ball"
+      },
+      {
+        "en": "Put them back in the toy box.",
+        "ur": "انہیں کھلونوں کے ڈبے میں واپس رکھیں۔",
+        "art": "box"
+      },
+      {
+        "en": "Put your books on the shelf.",
+        "ur": "اپنی کتابیں جگہ پر رکھیں۔",
+        "art": "book"
+      },
+      {
+        "en": "A tidy room is a happy room.",
+        "ur": "صاف ستھرا کمرہ خوش کمرہ ہے۔",
+        "art": "house"
+      }
+    ],
+    "cat": "home"
+  },
+  {
+    "id": "sleep_on_time",
+    "en": "Sleeping on Time",
+    "ur": "وقت پر سونا",
+    "color": "#3FA3DD",
+    "art": "moon",
+    "steps": [
+      {
+        "en": "When it gets dark, it is time to get ready for bed.",
+        "ur": "اندھیرا ہو تو سونے کی تیاری کا وقت ہے۔",
+        "art": "moon"
+      },
+      {
+        "en": "Brush your teeth and change into night clothes.",
+        "ur": "دانت صاف کریں اور رات کے کپڑے پہنیں۔",
+        "art": "toothbrush"
+      },
+      {
+        "en": "Read the dua before sleeping.",
+        "ur": "سونے سے پہلے دعا پڑھیں۔",
+        "art": null
+      },
+      {
+        "en": "Close your eyes and rest. Good night!",
+        "ur": "آنکھیں بند کریں اور آرام کریں۔ شب بخیر!",
+        "art": "bed"
+      }
+    ],
+    "cat": "routine"
+  },
+  {
+    "id": "eat_healthy",
+    "en": "Eating Healthy",
+    "ur": "صحت مند کھانا",
+    "color": "#7ED67A",
+    "art": "apple",
+    "steps": [
+      {
+        "en": "Eat fruits and vegetables every day.",
+        "ur": "روزانہ پھل اور سبزیاں کھائیں۔",
+        "art": "carrot"
+      },
+      {
+        "en": "Drink milk and lots of water.",
+        "ur": "دودھ پئیں اور خوب پانی پئیں۔",
+        "art": "milk"
+      },
+      {
+        "en": "Sweets are a small treat, not every day.",
+        "ur": "مٹھائی کبھی کبھی تھوڑی سی کھائیں۔",
+        "art": "cake"
+      },
+      {
+        "en": "Say Bismillah and eat with your right hand.",
+        "ur": "بسم اللہ پڑھ کر دائیں ہاتھ سے کھائیں۔",
+        "art": "plate"
+      }
+    ],
+    "cat": "health"
+  },
+  {
+    "id": "road_safety",
+    "en": "Road Safety",
+    "ur": "سڑک پر حفاظت",
+    "color": "#FF8A80",
+    "art": "traffic_light",
+    "steps": [
+      {
+        "en": "Always hold a grown-up's hand near the road.",
+        "ur": "سڑک کے پاس ہمیشہ کسی بڑے کا ہاتھ پکڑیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Red light means stop.",
+        "ur": "لال بتی کا مطلب ہے رک جاؤ۔",
+        "art": "traffic_light"
+      },
+      {
+        "en": "Yellow light means get ready.",
+        "ur": "پیلی بتی کا مطلب ہے تیار ہو جاؤ۔",
+        "art": "traffic_light"
+      },
+      {
+        "en": "Green light means cars can go. We wait and look both ways.",
+        "ur": "ہری بتی پر گاڑیاں چلتی ہیں۔ ہم رک کر دونوں طرف دیکھتے ہیں۔",
+        "art": "car"
+      },
+      {
+        "en": "Cross at the zebra crossing with a grown-up.",
+        "ur": "کسی بڑے کے ساتھ زیبرا کراسنگ سے سڑک پار کریں۔",
+        "art": "zebra"
+      }
+    ],
+    "cat": "safety"
+  },
+  {
+    "id": "stay_close",
+    "en": "Staying Close in Crowds",
+    "ur": "بھیڑ میں ساتھ رہنا",
+    "color": "#C9A227",
+    "art": "hand",
+    "steps": [
+      {
+        "en": "In a busy place, stay close to your parents.",
+        "ur": "رش والی جگہ پر امی ابو کے پاس رہیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Hold their hand and do not run away.",
+        "ur": "ان کا ہاتھ پکڑے رکھیں اور دور نہ بھاگیں۔",
+        "art": null
+      },
+      {
+        "en": "Learn your name and your parent's phone number.",
+        "ur": "اپنا نام اور امی ابو کا فون نمبر یاد رکھیں۔",
+        "art": null
+      },
+      {
+        "en": "If you get lost, stand still and ask a shopkeeper or a police officer for help.",
+        "ur": "اگر آپ کھو جائیں تو ایک جگہ رک جائیں اور دکاندار یا پولیس والے سے مدد مانگیں۔",
+        "art": null
+      }
+    ],
+    "cat": "safety"
+  },
+  {
+    "id": "kind_to_animals",
+    "en": "Being Kind to Animals",
+    "ur": "جانوروں سے پیار",
+    "color": "#8FDCC2",
+    "art": "cat",
+    "steps": [
+      {
+        "en": "Animals have feelings too.",
+        "ur": "جانور بھی محسوس کرتے ہیں۔",
+        "art": "dog"
+      },
+      {
+        "en": "Be gentle. Never hit or tease them.",
+        "ur": "نرمی سے پیش آئیں۔ انہیں کبھی نہ ماریں نہ تنگ کریں۔",
+        "art": "cat"
+      },
+      {
+        "en": "Put out water for birds on hot days.",
+        "ur": "گرمی میں پرندوں کے لیے پانی رکھیں۔",
+        "art": "bird"
+      },
+      {
+        "en": "Ask a grown-up before touching an animal you do not know.",
+        "ur": "انجان جانور کو چھونے سے پہلے کسی بڑے سے پوچھیں۔",
+        "art": null
+      }
+    ],
+    "cat": "nature"
+  },
+  {
+    "id": "drink_water",
+    "cat": "health",
+    "en": "Drinking Water",
+    "ur": "پانی پینا",
+    "color": "#7ED67A",
+    "art": "cup",
+    "steps": [
+      {
+        "en": "Drink a glass of water when you wake up.",
+        "ur": "صبح اٹھ کر ایک گلاس پانی پئیں۔",
+        "art": "cup"
+      },
+      {
+        "en": "Drink water when you play and feel hot.",
+        "ur": "کھیلتے وقت گرمی لگے تو پانی پئیں۔",
+        "art": "water"
+      },
+      {
+        "en": "Choose water instead of fizzy drinks.",
+        "ur": "بوتل والے میٹھے مشروب کے بجائے پانی پئیں۔",
+        "art": "jug"
+      }
+    ]
+  },
+  {
+    "id": "eat_fruit",
+    "cat": "health",
+    "en": "Eating Fruit",
+    "ur": "پھل کھانا",
+    "color": "#7ED67A",
+    "art": "banana",
+    "steps": [
+      {
+        "en": "Eat a fruit every day.",
+        "ur": "روزانہ ایک پھل کھائیں۔",
+        "art": "apple"
+      },
+      {
+        "en": "Try a new fruit this week.",
+        "ur": "اس ہفتے کوئی نیا پھل چکھیں۔",
+        "art": "mango"
+      },
+      {
+        "en": "Wash fruit before you eat it.",
+        "ur": "پھل کھانے سے پہلے دھوئیں۔",
+        "art": "water"
+      }
+    ]
+  },
+  {
+    "id": "eat_veg",
+    "cat": "health",
+    "en": "Eating Vegetables",
+    "ur": "سبزیاں کھانا",
+    "color": "#7ED67A",
+    "art": "carrot",
+    "steps": [
+      {
+        "en": "Put colourful vegetables on your plate.",
+        "ur": "اپنی پلیٹ میں رنگ برنگی سبزیاں رکھیں۔",
+        "art": "plate"
+      },
+      {
+        "en": "Vegetables help you grow strong.",
+        "ur": "سبزیاں کھانے سے آپ طاقتور بنتے ہیں۔",
+        "art": "carrot"
+      },
+      {
+        "en": "Take one more bite of a new vegetable.",
+        "ur": "نئی سبزی کا ایک نوالہ اور چکھیں۔",
+        "art": "peas"
+      }
+    ]
+  },
+  {
+    "id": "less_sweets",
+    "cat": "health",
+    "en": "Fewer Sweets",
+    "ur": "کم میٹھا",
+    "color": "#7ED67A",
+    "art": "cake",
+    "steps": [
+      {
+        "en": "Sweets are a small treat, not for every day.",
+        "ur": "مٹھائی کبھی کبھار کے لیے ہے، روز کے لیے نہیں۔",
+        "art": "cake"
+      },
+      {
+        "en": "Choose fruit when you want something sweet.",
+        "ur": "میٹھا کھانے کا دل چاہے تو پھل کھائیں۔",
+        "art": "strawberry"
+      },
+      {
+        "en": "Brush your teeth after sweets.",
+        "ur": "میٹھا کھانے کے بعد دانت صاف کریں۔",
+        "art": "toothbrush"
+      }
+    ]
+  },
+  {
+    "id": "breakfast",
+    "cat": "health",
+    "en": "Eating Breakfast",
+    "ur": "ناشتہ کرنا",
+    "color": "#7ED67A",
+    "art": "egg",
+    "steps": [
+      {
+        "en": "Eat breakfast every morning.",
+        "ur": "روزانہ صبح ناشتہ کریں۔",
+        "art": "egg"
+      },
+      {
+        "en": "Breakfast gives you energy to learn and play.",
+        "ur": "ناشتہ پڑھنے اور کھیلنے کی طاقت دیتا ہے۔",
+        "art": "bread"
+      },
+      {
+        "en": "Sit with your family for breakfast.",
+        "ur": "گھر والوں کے ساتھ بیٹھ کر ناشتہ کریں۔",
+        "art": "milk"
+      }
+    ]
+  },
+  {
+    "id": "exercise",
+    "cat": "health",
+    "en": "Moving Every Day",
+    "ur": "روزانہ ورزش",
+    "color": "#7ED67A",
+    "art": "ball",
+    "steps": [
+      {
+        "en": "Run, jump and play outside every day.",
+        "ur": "روزانہ باہر دوڑیں، کودیں اور کھیلیں۔",
+        "art": "ball"
+      },
+      {
+        "en": "Stretch up high like a tall giraffe.",
+        "ur": "زرافے کی طرح اونچا ہو کر جسم کو کھینچیں۔",
+        "art": "giraffe"
+      },
+      {
+        "en": "Ride a bicycle or go for a walk.",
+        "ur": "سائیکل چلائیں یا سیر کو جائیں۔",
+        "art": "bicycle"
+      }
+    ]
+  },
+  {
+    "id": "sit_straight",
+    "cat": "health",
+    "en": "Sitting Up Straight",
+    "ur": "سیدھا بیٹھنا",
+    "color": "#7ED67A",
+    "art": "chair",
+    "steps": [
+      {
+        "en": "Sit with your back straight.",
+        "ur": "کمر سیدھی کر کے بیٹھیں۔",
+        "art": "chair"
+      },
+      {
+        "en": "Keep your feet flat on the floor.",
+        "ur": "پاؤں زمین پر سیدھے رکھیں۔",
+        "art": "foot"
+      },
+      {
+        "en": "Do not hold your book too close to your eyes.",
+        "ur": "کتاب کو آنکھوں کے بہت قریب نہ رکھیں۔",
+        "art": "eye"
+      }
+    ]
+  },
+  {
+    "id": "screen_time",
+    "cat": "health",
+    "en": "Less Screen Time",
+    "ur": "کم اسکرین",
+    "color": "#7ED67A",
+    "art": "watch",
+    "steps": [
+      {
+        "en": "Use screens only for a short time.",
+        "ur": "فون اور ٹی وی تھوڑی دیر کے لیے دیکھیں۔",
+        "art": "clock"
+      },
+      {
+        "en": "When the time is up, switch off happily.",
+        "ur": "وقت پورا ہو تو خوشی سے بند کر دیں۔",
+        "art": "watch"
+      },
+      {
+        "en": "Play, draw or read instead.",
+        "ur": "اس کے بجائے کھیلیں، تصویر بنائیں یا پڑھیں۔",
+        "art": "pencil"
+      }
+    ]
+  },
+  {
+    "id": "fresh_air",
+    "cat": "health",
+    "en": "Playing in Fresh Air",
+    "ur": "کھلی ہوا میں کھیلنا",
+    "color": "#7ED67A",
+    "art": "sun",
+    "steps": [
+      {
+        "en": "Go outside and enjoy the fresh air.",
+        "ur": "باہر جا کر تازہ ہوا میں سانس لیں۔",
+        "art": "tree"
+      },
+      {
+        "en": "Wear a hat when the sun is hot.",
+        "ur": "تیز دھوپ میں ٹوپی پہنیں۔",
+        "art": "hat"
+      },
+      {
+        "en": "Come inside when it gets dark.",
+        "ur": "اندھیرا ہو تو گھر آ جائیں۔",
+        "art": "moon"
+      }
+    ]
+  },
+  {
+    "id": "bath",
+    "cat": "clean",
+    "en": "Taking a Bath",
+    "ur": "نہانا",
+    "color": "#7EC8F2",
+    "art": "soap",
+    "steps": [
+      {
+        "en": "Take a bath to wash away the dirt.",
+        "ur": "میل صاف کرنے کے لیے نہائیں۔",
+        "art": "water"
+      },
+      {
+        "en": "Wash behind your ears and between your toes.",
+        "ur": "کانوں کے پیچھے اور انگلیوں کے بیچ بھی دھوئیں۔",
+        "art": "ear"
+      },
+      {
+        "en": "Dry yourself with a towel.",
+        "ur": "تولیے سے جسم خشک کریں۔",
+        "art": "towel"
+      }
+    ]
+  },
+  {
+    "id": "comb_hair",
+    "cat": "clean",
+    "en": "Combing Hair",
+    "ur": "کنگھی کرنا",
+    "color": "#7EC8F2",
+    "art": "comb",
+    "steps": [
+      {
+        "en": "Comb your hair every morning.",
+        "ur": "روزانہ صبح بالوں میں کنگھی کریں۔",
+        "art": "comb"
+      },
+      {
+        "en": "Comb gently, starting from the ends.",
+        "ur": "نرمی سے، بالوں کے سروں سے کنگھی شروع کریں۔",
+        "art": "hair"
+      },
+      {
+        "en": "Keep your comb clean and use your own.",
+        "ur": "اپنی کنگھی صاف رکھیں اور اپنی ہی استعمال کریں۔",
+        "art": "comb"
+      }
+    ]
+  },
+  {
+    "id": "nails",
+    "cat": "clean",
+    "en": "Short Clean Nails",
+    "ur": "صاف ناخن",
+    "color": "#7EC8F2",
+    "art": "hand",
+    "steps": [
+      {
+        "en": "Ask a grown up to cut your nails.",
+        "ur": "کسی بڑے سے ناخن کٹوائیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Do not bite your nails.",
+        "ur": "ناخن دانتوں سے نہ کاٹیں۔",
+        "art": "mouth"
+      },
+      {
+        "en": "Scrub under your nails when you wash.",
+        "ur": "ہاتھ دھوتے وقت ناخنوں کے نیچے بھی صاف کریں۔",
+        "art": "soap"
+      }
+    ]
+  },
+  {
+    "id": "clean_clothes",
+    "cat": "clean",
+    "en": "Clean Clothes",
+    "ur": "صاف کپڑے",
+    "color": "#7EC8F2",
+    "art": "shirt",
+    "steps": [
+      {
+        "en": "Wear clean clothes every day.",
+        "ur": "روزانہ صاف کپڑے پہنیں۔",
+        "art": "shirt"
+      },
+      {
+        "en": "Put dirty clothes in the laundry basket.",
+        "ur": "میلے کپڑے دھلائی کی ٹوکری میں ڈالیں۔",
+        "art": "box"
+      },
+      {
+        "en": "Fold your clean clothes neatly.",
+        "ur": "صاف کپڑے تہہ کر کے رکھیں۔",
+        "art": "shirt"
+      }
+    ]
+  },
+  {
+    "id": "tissue",
+    "cat": "clean",
+    "en": "Using a Tissue",
+    "ur": "ٹشو استعمال کرنا",
+    "color": "#7EC8F2",
+    "art": "nose",
+    "steps": [
+      {
+        "en": "Use a tissue to blow your nose.",
+        "ur": "ناک صاف کرنے کے لیے ٹشو استعمال کریں۔",
+        "art": "nose"
+      },
+      {
+        "en": "Throw the tissue in the bin.",
+        "ur": "ٹشو کوڑے دان میں پھینکیں۔",
+        "art": "bin"
+      },
+      {
+        "en": "Then wash your hands.",
+        "ur": "پھر ہاتھ دھوئیں۔",
+        "art": "soap"
+      }
+    ]
+  },
+  {
+    "id": "cover_cough",
+    "cat": "clean",
+    "en": "Covering Coughs",
+    "ur": "کھانسی پر منہ ڈھانپنا",
+    "color": "#7EC8F2",
+    "art": "mouth",
+    "steps": [
+      {
+        "en": "Cough or sneeze into your elbow.",
+        "ur": "کھانسی یا چھینک کہنی میں کریں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Turn your face away from other people.",
+        "ur": "دوسروں کی طرف سے منہ پھیر لیں۔",
+        "art": "mouth"
+      },
+      {
+        "en": "Wash your hands afterwards.",
+        "ur": "بعد میں ہاتھ دھوئیں۔",
+        "art": "soap"
+      }
+    ]
+  },
+  {
+    "id": "shoes_place",
+    "cat": "clean",
+    "en": "Shoes in Their Place",
+    "ur": "جوتے اپنی جگہ پر",
+    "color": "#7EC8F2",
+    "art": "shoe",
+    "steps": [
+      {
+        "en": "Take off your shoes at the door.",
+        "ur": "دروازے پر جوتے اتاریں۔",
+        "art": "door"
+      },
+      {
+        "en": "Put them side by side in their place.",
+        "ur": "انہیں ساتھ ساتھ ان کی جگہ پر رکھیں۔",
+        "art": "shoe"
+      },
+      {
+        "en": "Wipe muddy shoes before you come in.",
+        "ur": "اندر آنے سے پہلے گندے جوتے صاف کریں۔",
+        "art": "shoe"
+      }
+    ]
+  },
+  {
+    "id": "tidy_room",
+    "cat": "clean",
+    "en": "A Tidy Room",
+    "ur": "صاف کمرہ",
+    "color": "#7EC8F2",
+    "art": "bed",
+    "steps": [
+      {
+        "en": "Put each thing back in its place.",
+        "ur": "ہر چیز اس کی جگہ پر واپس رکھیں۔",
+        "art": "box"
+      },
+      {
+        "en": "Pick things up from the floor.",
+        "ur": "زمین سے چیزیں اٹھائیں۔",
+        "art": "ball"
+      },
+      {
+        "en": "In a tidy room things are easy to find.",
+        "ur": "صاف کمرے میں چیزیں آسانی سے ملتی ہیں۔",
+        "art": "key"
+      }
+    ]
+  },
+  {
+    "id": "neat_bag",
+    "cat": "clean",
+    "en": "A Neat School Bag",
+    "ur": "صاف بستہ",
+    "color": "#7EC8F2",
+    "art": "bag",
+    "steps": [
+      {
+        "en": "Empty your bag after school.",
+        "ur": "اسکول کے بعد بستہ خالی کریں۔",
+        "art": "bag"
+      },
+      {
+        "en": "Throw away old papers and wrappers.",
+        "ur": "پرانے کاغذ اور ریپر پھینک دیں۔",
+        "art": "bin"
+      },
+      {
+        "en": "Pack your books for tomorrow.",
+        "ur": "کل کی کتابیں رکھ لیں۔",
+        "art": "book"
+      }
+    ]
+  },
+  {
+    "id": "make_bed",
+    "cat": "home",
+    "en": "Making the Bed",
+    "ur": "بستر ٹھیک کرنا",
+    "color": "#FFD966",
+    "art": "bed",
+    "steps": [
+      {
+        "en": "Pull the sheet flat.",
+        "ur": "چادر سیدھی کر کے بچھائیں۔",
+        "art": "bed"
+      },
+      {
+        "en": "Fold your quilt or blanket.",
+        "ur": "رضائی یا کمبل تہہ کریں۔",
+        "art": "quilt"
+      },
+      {
+        "en": "Put your pillow at the top.",
+        "ur": "تکیہ اوپر کی طرف رکھیں۔",
+        "art": "bed"
+      }
+    ]
+  },
+  {
+    "id": "set_table",
+    "cat": "home",
+    "en": "Setting the Table",
+    "ur": "دسترخوان لگانا",
+    "color": "#FFD966",
+    "art": "plate",
+    "steps": [
+      {
+        "en": "Put a plate for each person.",
+        "ur": "ہر ایک کے لیے پلیٹ رکھیں۔",
+        "art": "plate"
+      },
+      {
+        "en": "Add a spoon and a glass.",
+        "ur": "چمچ اور گلاس رکھیں۔",
+        "art": "spoon"
+      },
+      {
+        "en": "Call everyone to eat.",
+        "ur": "سب کو کھانے کے لیے بلائیں۔",
+        "art": "bell"
+      }
+    ]
+  },
+  {
+    "id": "clear_plates",
+    "cat": "home",
+    "en": "Clearing Plates",
+    "ur": "برتن اٹھانا",
+    "color": "#FFD966",
+    "art": "plate",
+    "steps": [
+      {
+        "en": "Carry your plate to the kitchen.",
+        "ur": "اپنی پلیٹ باورچی خانے تک لے جائیں۔",
+        "art": "plate"
+      },
+      {
+        "en": "Hold it with both hands.",
+        "ur": "دونوں ہاتھوں سے پکڑیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Wipe the crumbs off the table.",
+        "ur": "میز سے ٹکڑے صاف کریں۔",
+        "art": "towel"
+      }
+    ]
+  },
+  {
+    "id": "water_plants",
+    "cat": "home",
+    "en": "Watering Plants",
+    "ur": "پودوں کو پانی دینا",
+    "color": "#FFD966",
+    "art": "flower",
+    "steps": [
+      {
+        "en": "Fill a small jug with water.",
+        "ur": "چھوٹے جگ میں پانی بھریں۔",
+        "art": "jug"
+      },
+      {
+        "en": "Pour it gently at the roots.",
+        "ur": "جڑوں میں آہستہ سے پانی ڈالیں۔",
+        "art": "leaf"
+      },
+      {
+        "en": "Watch your plant grow.",
+        "ur": "اپنے پودے کو بڑھتا دیکھیں۔",
+        "art": "flower"
+      }
+    ]
+  },
+  {
+    "id": "feed_pet",
+    "cat": "home",
+    "en": "Feeding a Pet",
+    "ur": "پالتو جانور کو کھانا دینا",
+    "color": "#FFD966",
+    "art": "cat",
+    "steps": [
+      {
+        "en": "Feed your pet at the same time each day.",
+        "ur": "روز ایک ہی وقت پر جانور کو کھانا دیں۔",
+        "art": "cat"
+      },
+      {
+        "en": "Keep its water bowl full.",
+        "ur": "اس کے پانی کا برتن بھرا رکھیں۔",
+        "art": "water"
+      },
+      {
+        "en": "Wash your hands afterwards.",
+        "ur": "بعد میں ہاتھ دھوئیں۔",
+        "art": "soap"
+      }
+    ]
+  },
+  {
+    "id": "fold_clothes",
+    "cat": "home",
+    "en": "Folding Clothes",
+    "ur": "کپڑے تہہ کرنا",
+    "color": "#FFD966",
+    "art": "shirt",
+    "steps": [
+      {
+        "en": "Lay the shirt flat.",
+        "ur": "قمیض سیدھی بچھائیں۔",
+        "art": "shirt"
+      },
+      {
+        "en": "Fold the sleeves in, then fold it in half.",
+        "ur": "آستینیں اندر موڑیں، پھر آدھا تہہ کریں۔",
+        "art": "shirt"
+      },
+      {
+        "en": "Put it in the cupboard.",
+        "ur": "الماری میں رکھ دیں۔",
+        "art": "box"
+      }
+    ]
+  },
+  {
+    "id": "match_socks",
+    "cat": "home",
+    "en": "Matching Socks",
+    "ur": "موزوں کی جوڑی",
+    "color": "#FFD966",
+    "art": "sock",
+    "steps": [
+      {
+        "en": "Find two socks that match.",
+        "ur": "دو ایک جیسے موزے ڈھونڈیں۔",
+        "art": "sock"
+      },
+      {
+        "en": "Roll them together.",
+        "ur": "انہیں ساتھ لپیٹ لیں۔",
+        "art": "sock"
+      },
+      {
+        "en": "Put them in the drawer.",
+        "ur": "دراز میں رکھ دیں۔",
+        "art": "box"
+      }
+    ]
+  },
+  {
+    "id": "help_kitchen",
+    "cat": "home",
+    "en": "Helping in the Kitchen",
+    "ur": "باورچی خانے میں مدد",
+    "color": "#FFD966",
+    "art": "spoon",
+    "steps": [
+      {
+        "en": "Ask a grown up how you can help.",
+        "ur": "بڑوں سے پوچھیں کہ آپ کیا مدد کر سکتے ہیں۔",
+        "art": "spoon"
+      },
+      {
+        "en": "Wash the vegetables and fruit.",
+        "ur": "سبزیاں اور پھل دھوئیں۔",
+        "art": "tomato"
+      },
+      {
+        "en": "Stay away from the hot stove.",
+        "ur": "گرم چولہے سے دور رہیں۔",
+        "art": "fire"
+      }
+    ]
+  },
+  {
+    "id": "switch_off",
+    "cat": "home",
+    "en": "Switching Off",
+    "ur": "بتی بند کرنا",
+    "color": "#FFD966",
+    "art": "lamp",
+    "steps": [
+      {
+        "en": "Switch off the light when you leave a room.",
+        "ur": "کمرے سے نکلیں تو بتی بند کریں۔",
+        "art": "lamp"
+      },
+      {
+        "en": "Switch off the fan too.",
+        "ur": "پنکھا بھی بند کریں۔",
+        "art": "fan"
+      },
+      {
+        "en": "Saving electricity helps everyone.",
+        "ur": "بجلی بچانا سب کے لیے اچھا ہے۔",
+        "art": "sun"
+      }
+    ]
+  },
+  {
+    "id": "doors_gently",
+    "cat": "home",
+    "en": "Closing Doors Gently",
+    "ur": "دروازہ آرام سے بند کرنا",
+    "color": "#FFD966",
+    "art": "door",
+    "steps": [
+      {
+        "en": "Close doors softly. Do not bang them.",
+        "ur": "دروازہ آہستہ بند کریں، زور سے نہیں۔",
+        "art": "door"
+      },
+      {
+        "en": "Keep your fingers away from the edge.",
+        "ur": "انگلیاں کنارے سے دور رکھیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Hold the door for the person behind you.",
+        "ur": "پیچھے آنے والے کے لیے دروازہ پکڑیں۔",
+        "art": "door"
+      }
+    ]
+  },
+  {
+    "id": "helping_others",
+    "cat": "kind",
+    "en": "Helping Others",
+    "ur": "دوسروں کی مدد",
+    "color": "#FFC9A8",
+    "art": "hand",
+    "steps": [
+      {
+        "en": "Look around. Who needs help?",
+        "ur": "دیکھیں، کس کو مدد کی ضرورت ہے؟",
+        "art": "eye"
+      },
+      {
+        "en": "Offer to carry something.",
+        "ur": "کچھ اٹھانے میں مدد کی پیشکش کریں۔",
+        "art": "bag"
+      },
+      {
+        "en": "Help without being asked.",
+        "ur": "کہے بغیر مدد کریں۔",
+        "art": "hand"
+      }
+    ]
+  },
+  {
+    "id": "saying_sorry",
+    "cat": "kind",
+    "en": "Saying Sorry",
+    "ur": "معافی مانگنا",
+    "color": "#FFC9A8",
+    "art": "hand",
+    "steps": [
+      {
+        "en": "Stop and think about what happened.",
+        "ur": "رکیں اور سوچیں کہ کیا ہوا۔",
+        "art": "cloud"
+      },
+      {
+        "en": "Look at them and say sorry.",
+        "ur": "ان کی طرف دیکھ کر معافی مانگیں۔",
+        "art": "eye"
+      },
+      {
+        "en": "Try to make it better.",
+        "ur": "بات ٹھیک کرنے کی کوشش کریں۔",
+        "art": "gift"
+      }
+    ]
+  },
+  {
+    "id": "forgiving",
+    "cat": "kind",
+    "en": "Forgiving",
+    "ur": "معاف کرنا",
+    "color": "#FFC9A8",
+    "art": "dove",
+    "steps": [
+      {
+        "en": "When someone says sorry, forgive them.",
+        "ur": "کوئی معافی مانگے تو معاف کر دیں۔",
+        "art": "dove"
+      },
+      {
+        "en": "Let the anger go away.",
+        "ur": "غصہ دل سے نکال دیں۔",
+        "art": "cloud"
+      },
+      {
+        "en": "Be friends again.",
+        "ur": "پھر سے دوست بن جائیں۔",
+        "art": "ball"
+      }
+    ]
+  },
+  {
+    "id": "taking_turns",
+    "cat": "kind",
+    "en": "Taking Turns",
+    "ur": "باری لینا",
+    "color": "#FFC9A8",
+    "art": "ball",
+    "steps": [
+      {
+        "en": "Wait for your turn.",
+        "ur": "اپنی باری کا انتظار کریں۔",
+        "art": "clock"
+      },
+      {
+        "en": "Say: your turn now.",
+        "ur": "کہیں: اب آپ کی باری۔",
+        "art": "ball"
+      },
+      {
+        "en": "Then it will be your turn again.",
+        "ur": "پھر آپ کی باری آئے گی۔",
+        "art": "yoyo"
+      }
+    ]
+  },
+  {
+    "id": "kind_words",
+    "cat": "kind",
+    "en": "Kind Words",
+    "ur": "اچھے الفاظ",
+    "color": "#FFC9A8",
+    "art": "mouth",
+    "steps": [
+      {
+        "en": "Say nice things to others.",
+        "ur": "دوسروں سے اچھی باتیں کہیں۔",
+        "art": "mouth"
+      },
+      {
+        "en": "Say well done when a friend tries.",
+        "ur": "دوست کوشش کرے تو شاباش کہیں۔",
+        "art": "star"
+      },
+      {
+        "en": "Never use words that hurt.",
+        "ur": "دل دکھانے والے الفاظ کبھی نہ بولیں۔",
+        "art": "flower"
+      }
+    ]
+  },
+  {
+    "id": "including_everyone",
+    "cat": "kind",
+    "en": "Including Everyone",
+    "ur": "سب کو ساتھ ملانا",
+    "color": "#FFC9A8",
+    "art": "balloon",
+    "steps": [
+      {
+        "en": "Look for someone playing alone.",
+        "ur": "اکیلے کھیلنے والے کو دیکھیں۔",
+        "art": "eye"
+      },
+      {
+        "en": "Ask: do you want to play with us?",
+        "ur": "پوچھیں: کیا آپ ہمارے ساتھ کھیلیں گے؟",
+        "art": "ball"
+      },
+      {
+        "en": "Everyone is happy together.",
+        "ur": "سب مل کر خوش ہوتے ہیں۔",
+        "art": "balloon"
+      }
+    ]
+  },
+  {
+    "id": "respect_elders",
+    "cat": "kind",
+    "en": "Respecting Elders",
+    "ur": "بڑوں کا ادب",
+    "color": "#FFC9A8",
+    "art": "hand",
+    "steps": [
+      {
+        "en": "Greet elders first with salaam.",
+        "ur": "بڑوں کو پہلے سلام کریں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Let them sit first.",
+        "ur": "انہیں پہلے بیٹھنے دیں۔",
+        "art": "chair"
+      },
+      {
+        "en": "Listen when they talk.",
+        "ur": "جب وہ بات کریں تو غور سے سنیں۔",
+        "art": "ear"
+      }
+    ]
+  },
+  {
+    "id": "visit_sick",
+    "cat": "kind",
+    "en": "Visiting the Sick",
+    "ur": "بیمار کی عیادت",
+    "color": "#FFC9A8",
+    "art": "flower",
+    "steps": [
+      {
+        "en": "Visit someone who is unwell.",
+        "ur": "بیمار کی عیادت کو جائیں۔",
+        "art": "house"
+      },
+      {
+        "en": "Take a small gift or a flower.",
+        "ur": "چھوٹا سا تحفہ یا پھول لے جائیں۔",
+        "art": "flower"
+      },
+      {
+        "en": "Make dua that they get well soon.",
+        "ur": "ان کی جلد صحت یابی کی دعا کریں۔",
+        "art": "star"
+      }
+    ]
+  },
+  {
+    "id": "smiling",
+    "cat": "kind",
+    "en": "Smiling",
+    "ur": "مسکرانا",
+    "color": "#FFC9A8",
+    "art": "sun",
+    "steps": [
+      {
+        "en": "Smile when you meet people.",
+        "ur": "لوگوں سے ملیں تو مسکرائیں۔",
+        "art": "sun"
+      },
+      {
+        "en": "A smile makes others happy.",
+        "ur": "مسکراہٹ دوسروں کو خوش کرتی ہے۔",
+        "art": "flower"
+      },
+      {
+        "en": "Smiling is a good deed.",
+        "ur": "مسکرانا بھی نیکی ہے۔",
+        "art": "star"
+      }
+    ]
+  },
+  {
+    "id": "homework",
+    "cat": "school",
+    "en": "Doing Homework",
+    "ur": "ہوم ورک کرنا",
+    "color": "#A9B8F5",
+    "art": "pencil",
+    "steps": [
+      {
+        "en": "Sit at a table in a quiet place.",
+        "ur": "پرسکون جگہ پر میز کے پاس بیٹھیں۔",
+        "art": "chair"
+      },
+      {
+        "en": "Do your homework before you play.",
+        "ur": "کھیلنے سے پہلے ہوم ورک کریں۔",
+        "art": "pencil"
+      },
+      {
+        "en": "Check your work at the end.",
+        "ur": "آخر میں اپنا کام دیکھ لیں۔",
+        "art": "eye"
+      }
+    ]
+  },
+  {
+    "id": "reading_daily",
+    "cat": "school",
+    "en": "Reading Every Day",
+    "ur": "روزانہ پڑھنا",
+    "color": "#A9B8F5",
+    "art": "book",
+    "steps": [
+      {
+        "en": "Read a book every day.",
+        "ur": "روزانہ ایک کتاب پڑھیں۔",
+        "art": "book"
+      },
+      {
+        "en": "Read with your family at bedtime.",
+        "ur": "سونے سے پہلے گھر والوں کے ساتھ پڑھیں۔",
+        "art": "moon"
+      },
+      {
+        "en": "Tell someone what the story was about.",
+        "ur": "کسی کو بتائیں کہ کہانی کس بارے میں تھی۔",
+        "art": "mouth"
+      }
+    ]
+  },
+  {
+    "id": "listen_class",
+    "cat": "school",
+    "en": "Listening in Class",
+    "ur": "کلاس میں توجہ",
+    "color": "#A9B8F5",
+    "art": "ear",
+    "steps": [
+      {
+        "en": "Look at your teacher.",
+        "ur": "استاد کی طرف دیکھیں۔",
+        "art": "eye"
+      },
+      {
+        "en": "Listen quietly.",
+        "ur": "خاموشی سے سنیں۔",
+        "art": "ear"
+      },
+      {
+        "en": "Raise your hand to ask.",
+        "ur": "پوچھنے کے لیے ہاتھ اٹھائیں۔",
+        "art": "hand"
+      }
+    ]
+  },
+  {
+    "id": "asking_questions",
+    "cat": "school",
+    "en": "Asking Questions",
+    "ur": "سوال پوچھنا",
+    "color": "#A9B8F5",
+    "art": "book",
+    "steps": [
+      {
+        "en": "It is good to ask when you do not know.",
+        "ur": "جو بات نہ آئے وہ پوچھنا اچھی بات ہے۔",
+        "art": "book"
+      },
+      {
+        "en": "Ask politely.",
+        "ur": "ادب سے پوچھیں۔",
+        "art": "mouth"
+      },
+      {
+        "en": "Listen to the answer.",
+        "ur": "جواب غور سے سنیں۔",
+        "art": "ear"
+      }
+    ]
+  },
+  {
+    "id": "pack_bag",
+    "cat": "school",
+    "en": "Packing Your Bag",
+    "ur": "بستہ تیار کرنا",
+    "color": "#A9B8F5",
+    "art": "bag",
+    "steps": [
+      {
+        "en": "Check your timetable.",
+        "ur": "اپنا ٹائم ٹیبل دیکھیں۔",
+        "art": "clock"
+      },
+      {
+        "en": "Put in your books, pencils and water bottle.",
+        "ur": "کتابیں، پنسلیں اور پانی کی بوتل رکھیں۔",
+        "art": "pencil"
+      },
+      {
+        "en": "Pack it the night before.",
+        "ur": "رات کو ہی بستہ تیار کر لیں۔",
+        "art": "moon"
+      }
+    ]
+  },
+  {
+    "id": "care_books",
+    "cat": "school",
+    "en": "Caring for Books",
+    "ur": "کتابوں کی حفاظت",
+    "color": "#A9B8F5",
+    "art": "book",
+    "steps": [
+      {
+        "en": "Cover your books.",
+        "ur": "کتابوں پر جلد چڑھائیں۔",
+        "art": "book"
+      },
+      {
+        "en": "Use a bookmark. Do not fold the pages.",
+        "ur": "صفحے موڑنے کے بجائے نشانی رکھیں۔",
+        "art": "leaf"
+      },
+      {
+        "en": "Keep books away from food and water.",
+        "ur": "کتابوں کو کھانے اور پانی سے دور رکھیں۔",
+        "art": "water"
+      }
+    ]
+  },
+  {
+    "id": "neat_writing",
+    "cat": "school",
+    "en": "Neat Writing",
+    "ur": "صاف لکھائی",
+    "color": "#A9B8F5",
+    "art": "pen",
+    "steps": [
+      {
+        "en": "Hold your pencil gently.",
+        "ur": "پنسل نرمی سے پکڑیں۔",
+        "art": "pencil"
+      },
+      {
+        "en": "Write slowly and neatly.",
+        "ur": "آہستہ اور صاف لکھیں۔",
+        "art": "pen"
+      },
+      {
+        "en": "Leave spaces between words.",
+        "ur": "الفاظ کے درمیان جگہ چھوڑیں۔",
+        "art": "book"
+      }
+    ]
+  },
+  {
+    "id": "trying_again",
+    "cat": "school",
+    "en": "Trying Again",
+    "ur": "دوبارہ کوشش",
+    "color": "#A9B8F5",
+    "art": "star",
+    "steps": [
+      {
+        "en": "Mistakes help us learn.",
+        "ur": "غلطیوں سے ہم سیکھتے ہیں۔",
+        "art": "pencil"
+      },
+      {
+        "en": "Take a deep breath and try again.",
+        "ur": "گہرا سانس لیں اور پھر کوشش کریں۔",
+        "art": "cloud"
+      },
+      {
+        "en": "Practice makes you better.",
+        "ur": "مشق سے آپ بہتر ہوتے ہیں۔",
+        "art": "star"
+      }
+    ]
+  },
+  {
+    "id": "learn_new",
+    "cat": "school",
+    "en": "Learning Something New",
+    "ur": "کچھ نیا سیکھنا",
+    "color": "#A9B8F5",
+    "art": "lamp",
+    "steps": [
+      {
+        "en": "Learn one new word every day.",
+        "ur": "روزانہ ایک نیا لفظ سیکھیں۔",
+        "art": "book"
+      },
+      {
+        "en": "Ask your family to teach you something.",
+        "ur": "گھر والوں سے کچھ نیا سکھانے کو کہیں۔",
+        "art": "house"
+      },
+      {
+        "en": "Share what you learned.",
+        "ur": "جو سیکھا وہ دوسروں کو بتائیں۔",
+        "art": "mouth"
+      }
+    ]
+  },
+  {
+    "id": "hot_things",
+    "cat": "safety",
+    "en": "Hot Things",
+    "ur": "گرم چیزیں",
+    "color": "#FF8A80",
+    "art": "fire",
+    "steps": [
+      {
+        "en": "Never touch the stove or the iron.",
+        "ur": "چولہے یا استری کو کبھی ہاتھ نہ لگائیں۔",
+        "art": "fire"
+      },
+      {
+        "en": "Stay away from fire and matches.",
+        "ur": "آگ اور ماچس سے دور رہیں۔",
+        "art": "fire"
+      },
+      {
+        "en": "If you see fire, tell a grown up at once.",
+        "ur": "آگ دیکھیں تو فوراً کسی بڑے کو بتائیں۔",
+        "art": "bell"
+      }
+    ]
+  },
+  {
+    "id": "sharp_things",
+    "cat": "safety",
+    "en": "Sharp Things",
+    "ur": "تیز چیزیں",
+    "color": "#FF8A80",
+    "art": "fork",
+    "steps": [
+      {
+        "en": "Do not play with knives or scissors.",
+        "ur": "چھری یا قینچی سے نہ کھیلیں۔",
+        "art": "fork"
+      },
+      {
+        "en": "Carry a pencil with the point down.",
+        "ur": "پنسل کی نوک نیچے کر کے پکڑیں۔",
+        "art": "pencil"
+      },
+      {
+        "en": "Ask a grown up for help.",
+        "ur": "کسی بڑے سے مدد مانگیں۔",
+        "art": "hand"
+      }
+    ]
+  },
+  {
+    "id": "strangers",
+    "cat": "safety",
+    "en": "Stranger Safety",
+    "ur": "اجنبی سے حفاظت",
+    "color": "#FF8A80",
+    "art": "house",
+    "steps": [
+      {
+        "en": "Never go with someone you do not know.",
+        "ur": "کسی انجان کے ساتھ کبھی نہ جائیں۔",
+        "art": "house"
+      },
+      {
+        "en": "Do not take gifts or sweets from strangers.",
+        "ur": "اجنبی سے تحفہ یا مٹھائی نہ لیں۔",
+        "art": "gift"
+      },
+      {
+        "en": "Tell your parents straight away.",
+        "ur": "فوراً اپنے والدین کو بتائیں۔",
+        "art": "house"
+      }
+    ]
+  },
+  {
+    "id": "seat_belt",
+    "cat": "safety",
+    "en": "Seat Belt",
+    "ur": "سیٹ بیلٹ",
+    "color": "#FF8A80",
+    "art": "car",
+    "steps": [
+      {
+        "en": "Sit in your own seat in the car.",
+        "ur": "گاڑی میں اپنی سیٹ پر بیٹھیں۔",
+        "art": "car"
+      },
+      {
+        "en": "Click your seat belt on.",
+        "ur": "سیٹ بیلٹ باندھیں۔",
+        "art": "car"
+      },
+      {
+        "en": "Keep your hands and head inside the window.",
+        "ur": "ہاتھ اور سر کھڑکی سے باہر نہ نکالیں۔",
+        "art": "car"
+      }
+    ]
+  },
+  {
+    "id": "water_safety",
+    "cat": "safety",
+    "en": "Water Safety",
+    "ur": "پانی میں حفاظت",
+    "color": "#FF8A80",
+    "art": "water",
+    "steps": [
+      {
+        "en": "Never go near water alone.",
+        "ur": "اکیلے پانی کے پاس نہ جائیں۔",
+        "art": "river"
+      },
+      {
+        "en": "Always swim with a grown up.",
+        "ur": "ہمیشہ کسی بڑے کے ساتھ تیریں۔",
+        "art": "water"
+      },
+      {
+        "en": "Walk, do not run, near a pool.",
+        "ur": "تالاب کے پاس دوڑیں نہیں، آرام سے چلیں۔",
+        "art": "foot"
+      }
+    ]
+  },
+  {
+    "id": "medicine",
+    "cat": "safety",
+    "en": "Medicine Safety",
+    "ur": "دوائی میں احتیاط",
+    "color": "#FF8A80",
+    "art": "box",
+    "steps": [
+      {
+        "en": "Take medicine only from your parents.",
+        "ur": "دوائی صرف والدین سے لیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Medicine is not sweets.",
+        "ur": "دوائی ٹافی نہیں ہوتی۔",
+        "art": "box"
+      },
+      {
+        "en": "Never touch cleaning bottles.",
+        "ur": "صفائی والی بوتلوں کو کبھی ہاتھ نہ لگائیں۔",
+        "art": "bin"
+      }
+    ]
+  },
+  {
+    "id": "know_details",
+    "cat": "safety",
+    "en": "Knowing Your Details",
+    "ur": "اپنی پہچان یاد رکھنا",
+    "color": "#FF8A80",
+    "art": "house",
+    "steps": [
+      {
+        "en": "Learn your full name.",
+        "ur": "اپنا پورا نام یاد کریں۔",
+        "art": "book"
+      },
+      {
+        "en": "Learn your parent's phone number.",
+        "ur": "والدین کا فون نمبر یاد کریں۔",
+        "art": "house"
+      },
+      {
+        "en": "If you get lost, ask a police officer or a shopkeeper for help.",
+        "ur": "گم ہو جائیں تو پولیس والے یا دکاندار سے مدد مانگیں۔",
+        "art": "hand"
+      }
+    ]
+  },
+  {
+    "id": "play_safely",
+    "cat": "safety",
+    "en": "Playing Safely",
+    "ur": "محفوظ کھیل",
+    "color": "#FF8A80",
+    "art": "ball",
+    "steps": [
+      {
+        "en": "Do not climb on high things.",
+        "ur": "اونچی چیزوں پر نہ چڑھیں۔",
+        "art": "chair"
+      },
+      {
+        "en": "Play away from the road.",
+        "ur": "سڑک سے دور کھیلیں۔",
+        "art": "traffic_light"
+      },
+      {
+        "en": "Tell a grown up if you get hurt.",
+        "ur": "چوٹ لگے تو کسی بڑے کو بتائیں۔",
+        "art": "hand"
+      }
+    ]
+  },
+  {
+    "id": "calming_down",
+    "cat": "feelings",
+    "en": "Calming Down",
+    "ur": "پرسکون ہونا",
+    "color": "#F5B3D0",
+    "art": "cloud",
+    "steps": [
+      {
+        "en": "Stop and take a deep breath.",
+        "ur": "رکیں اور گہرا سانس لیں۔",
+        "art": "cloud"
+      },
+      {
+        "en": "Count slowly to ten.",
+        "ur": "آہستہ آہستہ دس تک گنیں۔",
+        "art": "clock"
+      },
+      {
+        "en": "Then talk about it.",
+        "ur": "پھر بات کریں۔",
+        "art": "mouth"
+      }
+    ]
+  },
+  {
+    "id": "feeling_angry",
+    "cat": "feelings",
+    "en": "When You Feel Angry",
+    "ur": "جب غصہ آئے",
+    "color": "#F5B3D0",
+    "art": "fire",
+    "steps": [
+      {
+        "en": "Do not hit or shout.",
+        "ur": "نہ ماریں، نہ چیخیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Sit down or have a drink of water.",
+        "ur": "بیٹھ جائیں یا پانی پی لیں۔",
+        "art": "cup"
+      },
+      {
+        "en": "Use words to say how you feel.",
+        "ur": "الفاظ میں بتائیں کہ آپ کیسا محسوس کر رہے ہیں۔",
+        "art": "mouth"
+      }
+    ]
+  },
+  {
+    "id": "feeling_sad",
+    "cat": "feelings",
+    "en": "When You Feel Sad",
+    "ur": "جب اداس ہوں",
+    "color": "#F5B3D0",
+    "art": "rain",
+    "steps": [
+      {
+        "en": "It is okay to feel sad.",
+        "ur": "اداس ہونا ٹھیک ہے۔",
+        "art": "rain"
+      },
+      {
+        "en": "Tell someone you love.",
+        "ur": "اپنے کسی پیارے کو بتائیں۔",
+        "art": "house"
+      },
+      {
+        "en": "A hug can help.",
+        "ur": "گلے ملنے سے دل ہلکا ہوتا ہے۔",
+        "art": "sun"
+      }
+    ]
+  },
+  {
+    "id": "feeling_scared",
+    "cat": "feelings",
+    "en": "When You Feel Scared",
+    "ur": "جب ڈر لگے",
+    "color": "#F5B3D0",
+    "art": "moon",
+    "steps": [
+      {
+        "en": "Hold a grown up's hand.",
+        "ur": "کسی بڑے کا ہاتھ پکڑیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Breathe in and out slowly.",
+        "ur": "آہستہ آہستہ سانس لیں۔",
+        "art": "cloud"
+      },
+      {
+        "en": "Tell them what scares you.",
+        "ur": "بتائیں کہ آپ کو کس چیز سے ڈر لگ رہا ہے۔",
+        "art": "mouth"
+      }
+    ]
+  },
+  {
+    "id": "thankful",
+    "cat": "feelings",
+    "en": "Being Thankful",
+    "ur": "شکر گزار ہونا",
+    "color": "#F5B3D0",
+    "art": "sun",
+    "steps": [
+      {
+        "en": "Think of three things you are thankful for.",
+        "ur": "تین چیزیں سوچیں جن کے لیے آپ شکر گزار ہیں۔",
+        "art": "star"
+      },
+      {
+        "en": "Say thank you to your family.",
+        "ur": "گھر والوں کا شکریہ ادا کریں۔",
+        "art": "house"
+      },
+      {
+        "en": "Say Alhamdulillah.",
+        "ur": "الحمدللہ کہیں۔",
+        "art": "sun"
+      }
+    ]
+  },
+  {
+    "id": "patient",
+    "cat": "feelings",
+    "en": "Being Patient",
+    "ur": "صبر کرنا",
+    "color": "#F5B3D0",
+    "art": "clock",
+    "steps": [
+      {
+        "en": "Some things take time.",
+        "ur": "کچھ چیزوں میں وقت لگتا ہے۔",
+        "art": "clock"
+      },
+      {
+        "en": "Wait calmly, without crying.",
+        "ur": "روئے بغیر آرام سے انتظار کریں۔",
+        "art": "cloud"
+      },
+      {
+        "en": "Patience brings sweet rewards.",
+        "ur": "صبر کا پھل میٹھا ہوتا ہے۔",
+        "art": "mango"
+      }
+    ]
+  },
+  {
+    "id": "brave",
+    "cat": "feelings",
+    "en": "Being Brave",
+    "ur": "بہادر بننا",
+    "color": "#F5B3D0",
+    "art": "lion",
+    "steps": [
+      {
+        "en": "Try new things, even if they feel hard.",
+        "ur": "نئی چیزیں آزمائیں، چاہے مشکل لگیں۔",
+        "art": "lion"
+      },
+      {
+        "en": "Tell the truth, even when it is hard.",
+        "ur": "مشکل ہو تب بھی سچ بولیں۔",
+        "art": "star"
+      },
+      {
+        "en": "Stand up for a friend.",
+        "ur": "اپنے دوست کا ساتھ دیں۔",
+        "art": "hand"
+      }
+    ]
+  },
+  {
+    "id": "telling_truth",
+    "cat": "feelings",
+    "en": "Telling the Truth",
+    "ur": "سچ بولنا",
+    "color": "#F5B3D0",
+    "art": "star",
+    "steps": [
+      {
+        "en": "Always tell the truth.",
+        "ur": "ہمیشہ سچ بولیں۔",
+        "art": "star"
+      },
+      {
+        "en": "Say what really happened.",
+        "ur": "وہی بتائیں جو واقعی ہوا۔",
+        "art": "mouth"
+      },
+      {
+        "en": "When you tell the truth, people trust you.",
+        "ur": "سچ بولنے سے لوگ آپ پر بھروسہ کرتے ہیں۔",
+        "art": "hand"
+      }
+    ]
+  },
+  {
+    "id": "asking_help",
+    "cat": "feelings",
+    "en": "Asking for Help",
+    "ur": "مدد مانگنا",
+    "color": "#F5B3D0",
+    "art": "hand",
+    "steps": [
+      {
+        "en": "It is okay not to know everything.",
+        "ur": "ہر چیز نہ آنا ٹھیک ہے۔",
+        "art": "book"
+      },
+      {
+        "en": "Say: can you help me, please?",
+        "ur": "کہیں: کیا آپ میری مدد کریں گے؟",
+        "art": "mouth"
+      },
+      {
+        "en": "Say thank you afterwards.",
+        "ur": "بعد میں شکریہ کہیں۔",
+        "art": "gift"
+      }
+    ]
+  },
+  {
+    "id": "wake_early",
+    "cat": "routine",
+    "en": "Waking Up Early",
+    "ur": "جلدی اٹھنا",
+    "color": "#C7B3F5",
+    "art": "sun",
+    "steps": [
+      {
+        "en": "Wake up early in the morning.",
+        "ur": "صبح سویرے اٹھیں۔",
+        "art": "sun"
+      },
+      {
+        "en": "Stretch and smile.",
+        "ur": "انگڑائی لیں اور مسکرائیں۔",
+        "art": "giraffe"
+      },
+      {
+        "en": "Wash your face.",
+        "ur": "منہ دھوئیں۔",
+        "art": "water"
+      }
+    ]
+  },
+  {
+    "id": "morning_routine",
+    "cat": "routine",
+    "en": "Morning Routine",
+    "ur": "صبح کے کام",
+    "color": "#C7B3F5",
+    "art": "clock",
+    "steps": [
+      {
+        "en": "Use the toilet and wash.",
+        "ur": "بیت الخلا جائیں اور منہ ہاتھ دھوئیں۔",
+        "art": "soap"
+      },
+      {
+        "en": "Brush your teeth and get dressed.",
+        "ur": "دانت صاف کریں اور کپڑے پہنیں۔",
+        "art": "toothbrush"
+      },
+      {
+        "en": "Eat your breakfast.",
+        "ur": "ناشتہ کریں۔",
+        "art": "egg"
+      }
+    ]
+  },
+  {
+    "id": "bedtime_routine",
+    "cat": "routine",
+    "en": "Bedtime Routine",
+    "ur": "سونے سے پہلے کے کام",
+    "color": "#C7B3F5",
+    "art": "moon",
+    "steps": [
+      {
+        "en": "Put on your night clothes.",
+        "ur": "سونے کے کپڑے پہنیں۔",
+        "art": "shirt"
+      },
+      {
+        "en": "Brush your teeth.",
+        "ur": "دانت صاف کریں۔",
+        "art": "toothbrush"
+      },
+      {
+        "en": "Read a story and say your dua.",
+        "ur": "کہانی پڑھیں اور دعا پڑھیں۔",
+        "art": "book"
+      }
+    ]
+  },
+  {
+    "id": "on_time",
+    "cat": "routine",
+    "en": "Being On Time",
+    "ur": "وقت کی پابندی",
+    "color": "#C7B3F5",
+    "art": "clock",
+    "steps": [
+      {
+        "en": "Get ready early.",
+        "ur": "جلدی تیار ہو جائیں۔",
+        "art": "clock"
+      },
+      {
+        "en": "Do not keep others waiting.",
+        "ur": "دوسروں کو انتظار نہ کروائیں۔",
+        "art": "watch"
+      },
+      {
+        "en": "Finish your work on time.",
+        "ur": "اپنا کام وقت پر ختم کریں۔",
+        "art": "pencil"
+      }
+    ]
+  },
+  {
+    "id": "dress_yourself",
+    "cat": "routine",
+    "en": "Dressing Yourself",
+    "ur": "خود کپڑے پہننا",
+    "color": "#C7B3F5",
+    "art": "shirt",
+    "steps": [
+      {
+        "en": "Choose your clothes.",
+        "ur": "اپنے کپڑے چنیں۔",
+        "art": "shirt"
+      },
+      {
+        "en": "Put on your shirt and trousers.",
+        "ur": "قمیض اور پتلون پہنیں۔",
+        "art": "shirt"
+      },
+      {
+        "en": "Put on your socks and shoes.",
+        "ur": "موزے اور جوتے پہنیں۔",
+        "art": "shoe"
+      }
+    ]
+  },
+  {
+    "id": "finish_task",
+    "cat": "routine",
+    "en": "Finishing What You Start",
+    "ur": "شروع کیا کام پورا کرنا",
+    "color": "#C7B3F5",
+    "art": "star",
+    "steps": [
+      {
+        "en": "Start one thing at a time.",
+        "ur": "ایک وقت میں ایک کام شروع کریں۔",
+        "art": "pencil"
+      },
+      {
+        "en": "Keep going until it is done.",
+        "ur": "ختم ہونے تک کام جاری رکھیں۔",
+        "art": "clock"
+      },
+      {
+        "en": "Then tidy up.",
+        "ur": "پھر چیزیں سمیٹیں۔",
+        "art": "box"
+      }
+    ]
+  },
+  {
+    "id": "plan_day",
+    "cat": "routine",
+    "en": "Planning the Day",
+    "ur": "دن کی تیاری",
+    "color": "#C7B3F5",
+    "art": "clock",
+    "steps": [
+      {
+        "en": "Think: what will I do today?",
+        "ur": "سوچیں: آج میں کیا کروں گا؟",
+        "art": "cloud"
+      },
+      {
+        "en": "Do the important things first.",
+        "ur": "ضروری کام پہلے کریں۔",
+        "art": "star"
+      },
+      {
+        "en": "Leave time to play.",
+        "ur": "کھیلنے کا وقت بھی رکھیں۔",
+        "art": "ball"
+      }
+    ]
+  },
+  {
+    "id": "rest",
+    "cat": "routine",
+    "en": "Resting",
+    "ur": "آرام کرنا",
+    "color": "#C7B3F5",
+    "art": "bed",
+    "steps": [
+      {
+        "en": "Rest when you feel tired.",
+        "ur": "تھکن ہو تو آرام کریں۔",
+        "art": "bed"
+      },
+      {
+        "en": "Get enough sleep every night.",
+        "ur": "ہر رات پوری نیند لیں۔",
+        "art": "moon"
+      },
+      {
+        "en": "A rested body learns better.",
+        "ur": "آرام کرنے سے جسم بہتر سیکھتا ہے۔",
+        "art": "star"
+      }
+    ]
+  },
+  {
+    "id": "save_water",
+    "cat": "nature",
+    "en": "Saving Water",
+    "ur": "پانی بچانا",
+    "color": "#8FDCC2",
+    "art": "water",
+    "steps": [
+      {
+        "en": "Turn off the tap while you brush.",
+        "ur": "برش کرتے وقت نل بند رکھیں۔",
+        "art": "toothbrush"
+      },
+      {
+        "en": "Tell a grown up about a dripping tap.",
+        "ur": "ٹپکتے نل کے بارے میں بڑوں کو بتائیں۔",
+        "art": "water"
+      },
+      {
+        "en": "Use only the water you need.",
+        "ur": "صرف ضرورت کے مطابق پانی استعمال کریں۔",
+        "art": "jug"
+      }
+    ]
+  },
+  {
+    "id": "no_litter",
+    "cat": "nature",
+    "en": "No Littering",
+    "ur": "کچرا نہ پھیلانا",
+    "color": "#8FDCC2",
+    "art": "bin",
+    "steps": [
+      {
+        "en": "Keep wrappers in your pocket until you find a bin.",
+        "ur": "کوڑے دان ملنے تک ریپر جیب میں رکھیں۔",
+        "art": "bin"
+      },
+      {
+        "en": "Pick up litter you see.",
+        "ur": "جو کچرا نظر آئے وہ اٹھا لیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Keep parks clean.",
+        "ur": "پارک صاف رکھیں۔",
+        "art": "tree"
+      }
+    ]
+  },
+  {
+    "id": "plant_tree",
+    "cat": "nature",
+    "en": "Planting a Tree",
+    "ur": "درخت لگانا",
+    "color": "#8FDCC2",
+    "art": "tree",
+    "steps": [
+      {
+        "en": "Dig a small hole.",
+        "ur": "چھوٹا سا گڑھا کھودیں۔",
+        "art": "leaf"
+      },
+      {
+        "en": "Put in the seed and cover it with soil.",
+        "ur": "بیج ڈال کر مٹی سے ڈھانپ دیں۔",
+        "art": "leaf"
+      },
+      {
+        "en": "Water it and watch it grow.",
+        "ur": "پانی دیں اور اسے بڑھتا دیکھیں۔",
+        "art": "tree"
+      }
+    ]
+  },
+  {
+    "id": "water_birds",
+    "cat": "nature",
+    "en": "Water for Birds",
+    "ur": "پرندوں کے لیے پانی",
+    "color": "#8FDCC2",
+    "art": "bird",
+    "steps": [
+      {
+        "en": "Put a bowl of water outside.",
+        "ur": "باہر پانی کا برتن رکھیں۔",
+        "art": "water"
+      },
+      {
+        "en": "Add some grain for the birds.",
+        "ur": "پرندوں کے لیے دانہ ڈالیں۔",
+        "art": "bird"
+      },
+      {
+        "en": "Watch them quietly.",
+        "ur": "خاموشی سے انہیں دیکھیں۔",
+        "art": "eye"
+      }
+    ]
+  },
+  {
+    "id": "reuse",
+    "cat": "nature",
+    "en": "Reusing Things",
+    "ur": "چیزیں دوبارہ استعمال کرنا",
+    "color": "#8FDCC2",
+    "art": "box",
+    "steps": [
+      {
+        "en": "Use both sides of the paper.",
+        "ur": "کاغذ کے دونوں طرف استعمال کریں۔",
+        "art": "book"
+      },
+      {
+        "en": "Make toys from old boxes.",
+        "ur": "پرانے ڈبوں سے کھلونے بنائیں۔",
+        "art": "box"
+      },
+      {
+        "en": "Take a cloth bag when you go shopping.",
+        "ur": "خریداری کے لیے کپڑے کا تھیلا ساتھ رکھیں۔",
+        "art": "bag"
+      }
+    ]
+  },
+  {
+    "id": "little_creatures",
+    "cat": "nature",
+    "en": "Gentle with Little Creatures",
+    "ur": "ننھے جانداروں سے نرمی",
+    "color": "#8FDCC2",
+    "art": "butterfly",
+    "steps": [
+      {
+        "en": "Watch butterflies. Do not catch them.",
+        "ur": "تتلیوں کو دیکھیں، پکڑیں نہیں۔",
+        "art": "butterfly"
+      },
+      {
+        "en": "Do not step on ants.",
+        "ur": "چیونٹیوں پر پاؤں نہ رکھیں۔",
+        "art": "ant"
+      },
+      {
+        "en": "Leave nests alone.",
+        "ur": "گھونسلوں کو نہ چھیڑیں۔",
+        "art": "nest"
+      }
+    ]
+  },
+  {
+    "id": "no_food_waste",
+    "cat": "nature",
+    "en": "Not Wasting Food",
+    "ur": "کھانا ضائع نہ کرنا",
+    "color": "#8FDCC2",
+    "art": "rice",
+    "steps": [
+      {
+        "en": "Take a small amount first.",
+        "ur": "پہلے تھوڑا سا لیں۔",
+        "art": "plate"
+      },
+      {
+        "en": "Ask for more if you are still hungry.",
+        "ur": "بھوک ہو تو اور مانگ لیں۔",
+        "art": "spoon"
+      },
+      {
+        "en": "Finish what is on your plate.",
+        "ur": "پلیٹ میں جو ہے وہ ختم کریں۔",
+        "art": "rice"
+      }
+    ]
+  },
+  {
+    "id": "enjoy_nature",
+    "cat": "nature",
+    "en": "Enjoying Nature",
+    "ur": "قدرت سے لطف",
+    "color": "#8FDCC2",
+    "art": "flower",
+    "steps": [
+      {
+        "en": "Look at the clouds and the sky.",
+        "ur": "بادلوں اور آسمان کو دیکھیں۔",
+        "art": "cloud"
+      },
+      {
+        "en": "Smell the flowers gently.",
+        "ur": "پھولوں کو نرمی سے سونگھیں۔",
+        "art": "flower"
+      },
+      {
+        "en": "Say SubhanAllah for Allah's beautiful world.",
+        "ur": "اللہ کی خوبصورت دنیا پر سبحان اللہ کہیں۔",
+        "art": "rainbow"
+      }
+    ]
+  },
+  {
+    "id": "saying_bismillah",
+    "cat": "deen",
+    "en": "Saying Bismillah",
+    "ur": "بسم اللہ کہنا",
+    "color": "#BFE8C8",
+    "art": "book",
+    "steps": [
+      {
+        "en": "Say Bismillah before you eat.",
+        "ur": "کھانے سے پہلے بسم اللہ کہیں۔",
+        "art": "plate"
+      },
+      {
+        "en": "Say Bismillah before you study.",
+        "ur": "پڑھنے سے پہلے بسم اللہ کہیں۔",
+        "art": "book"
+      },
+      {
+        "en": "Say Bismillah when you leave home.",
+        "ur": "گھر سے نکلتے وقت بسم اللہ کہیں۔",
+        "art": "door"
+      }
+    ]
+  },
+  {
+    "id": "making_wudu",
+    "cat": "deen",
+    "en": "Making Wudu",
+    "ur": "وضو کرنا",
+    "color": "#BFE8C8",
+    "art": "water",
+    "steps": [
+      {
+        "en": "Say Bismillah and wash your hands.",
+        "ur": "بسم اللہ پڑھ کر ہاتھ دھوئیں۔",
+        "art": "hand"
+      },
+      {
+        "en": "Rinse your mouth and nose, then wash your face and arms.",
+        "ur": "کلی کریں، ناک میں پانی ڈالیں، پھر چہرہ اور بازو دھوئیں۔",
+        "art": "water"
+      },
+      {
+        "en": "Wipe your head and wash your feet.",
+        "ur": "سر کا مسح کریں اور پاؤں دھوئیں۔",
+        "art": "foot"
+      }
+    ]
+  },
+  {
+    "id": "praying_salah",
+    "cat": "deen",
+    "en": "Praying Salah",
+    "ur": "نماز پڑھنا",
+    "color": "#BFE8C8",
+    "art": "mosque",
+    "steps": [
+      {
+        "en": "Listen for the adhan.",
+        "ur": "اذان غور سے سنیں۔",
+        "art": "ear"
+      },
+      {
+        "en": "Pray with your family.",
+        "ur": "گھر والوں کے ساتھ نماز پڑھیں۔",
+        "art": "mosque"
+      },
+      {
+        "en": "Pray five times a day.",
+        "ur": "دن میں پانچ وقت نماز پڑھیں۔",
+        "art": "clock"
+      }
+    ]
+  },
+  {
+    "id": "reading_quran",
+    "cat": "deen",
+    "en": "Reading Quran",
+    "ur": "قرآن پڑھنا",
+    "color": "#BFE8C8",
+    "art": "book",
+    "steps": [
+      {
+        "en": "Make wudu before you hold the Quran.",
+        "ur": "قرآن پکڑنے سے پہلے وضو کریں۔",
+        "art": "water"
+      },
+      {
+        "en": "Read a little every day.",
+        "ur": "روزانہ تھوڑا سا پڑھیں۔",
+        "art": "book"
+      },
+      {
+        "en": "Listen to its beautiful words.",
+        "ur": "اس کے خوبصورت الفاظ غور سے سنیں۔",
+        "art": "ear"
+      }
+    ]
+  },
+  {
+    "id": "daily_duas",
+    "cat": "deen",
+    "en": "Daily Duas",
+    "ur": "روز کی دعائیں",
+    "color": "#BFE8C8",
+    "art": "moon",
+    "steps": [
+      {
+        "en": "Say a dua before you sleep.",
+        "ur": "سونے سے پہلے دعا پڑھیں۔",
+        "art": "moon"
+      },
+      {
+        "en": "Say a dua when you wake up.",
+        "ur": "جاگنے پر دعا پڑھیں۔",
+        "art": "sun"
+      },
+      {
+        "en": "Say a dua when you leave home.",
+        "ur": "گھر سے نکلتے وقت دعا پڑھیں۔",
+        "art": "door"
+      }
+    ]
+  },
+  {
+    "id": "remembering_allah",
+    "cat": "deen",
+    "en": "Remembering Allah",
+    "ur": "اللہ کا ذکر",
+    "color": "#BFE8C8",
+    "art": "star",
+    "steps": [
+      {
+        "en": "Say SubhanAllah.",
+        "ur": "سبحان اللہ کہیں۔",
+        "art": "star"
+      },
+      {
+        "en": "Say Alhamdulillah.",
+        "ur": "الحمدللہ کہیں۔",
+        "art": "sun"
+      },
+      {
+        "en": "Say Allahu Akbar.",
+        "ur": "اللہ اکبر کہیں۔",
+        "art": "moon"
+      }
+    ]
+  },
+  {
+    "id": "giving_sadaqah",
+    "cat": "deen",
+    "en": "Giving Sadaqah",
+    "ur": "صدقہ دینا",
+    "color": "#BFE8C8",
+    "art": "box",
+    "steps": [
+      {
+        "en": "Keep a small charity box.",
+        "ur": "صدقے کا ایک چھوٹا سا ڈبہ رکھیں۔",
+        "art": "box"
+      },
+      {
+        "en": "Put in a coin when you can.",
+        "ur": "جب ہو سکے ایک سکہ ڈالیں۔",
+        "art": "box"
+      },
+      {
+        "en": "Even a smile is sadaqah.",
+        "ur": "مسکرانا بھی صدقہ ہے۔",
+        "art": "sun"
+      }
+    ]
+  },
+  {
+    "id": "jumuah",
+    "cat": "deen",
+    "en": "Getting Ready for Jumuah",
+    "ur": "جمعہ کی تیاری",
+    "color": "#BFE8C8",
+    "art": "mosque",
+    "steps": [
+      {
+        "en": "Take a bath on Friday.",
+        "ur": "جمعہ کے دن غسل کریں۔",
+        "art": "soap"
+      },
+      {
+        "en": "Wear clean clothes.",
+        "ur": "صاف کپڑے پہنیں۔",
+        "art": "shirt"
+      },
+      {
+        "en": "Go early to the masjid.",
+        "ur": "مسجد جلدی جائیں۔",
+        "art": "mosque"
+      }
+    ]
+  },
+  {
+    "id": "dua_parents",
+    "cat": "deen",
+    "en": "Dua for Parents",
+    "ur": "والدین کے لیے دعا",
+    "color": "#BFE8C8",
+    "art": "house",
+    "steps": [
+      {
+        "en": "Love your parents.",
+        "ur": "اپنے والدین سے محبت کریں۔",
+        "art": "house"
+      },
+      {
+        "en": "Say: Rabbir hamhuma kama rabbayani sagheera.",
+        "ur": "کہیں: رب ارحمہما کما ربیانی صغیرا۔",
+        "art": "star"
+      },
+      {
+        "en": "Help them every day.",
+        "ur": "روزانہ ان کی مدد کریں۔",
+        "art": "hand"
+      }
+    ]
+  }
+]

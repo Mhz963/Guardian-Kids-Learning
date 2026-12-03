@@ -1,0 +1,2758 @@
+[
+ {
+  "id": "pe_animal_parade",
+  "title_en": "The Animal Parade",
+  "title_ur": "جانوروں کی پریڈ",
+  "lang": "en",
+  "color": "#FFD966",
+  "bg": "grass",
+  "art": [
+   "elephant",
+   "rabbit",
+   "monkey",
+   "lion"
+  ],
+  "lines": [
+   {
+    "text": "Stomp, stomp, stomp goes the elephant grey,",
+    "art": "elephant"
+   },
+   {
+    "text": "He leads the parade on a sunny day.",
+    "art": "sun"
+   },
+   {
+    "text": "Hop, hop, hop goes the rabbit so small,",
+    "art": "rabbit"
+   },
+   {
+    "text": "She bounces along like a soft white ball.",
+    "art": "ball"
+   },
+   {
+    "text": "Swing, swing, swing goes the monkey up high,",
+    "art": "monkey"
+   },
+   {
+    "text": "He waves from a branch as the clouds float by.",
+    "art": "cloud"
+   },
+   {
+    "text": "Plod, plod, plod goes the camel so tall,",
+    "art": "camel"
+   },
+   {
+    "text": "He carries the bags and he never will fall.",
+    "art": "camel"
+   },
+   {
+    "text": "Roar, roar, roar goes the lion, then STOP!",
+    "art": "lion"
+   },
+   {
+    "text": "And all of the animals sit down with a flop!",
+    "art": "rabbit"
+   }
+  ]
+ },
+ {
+  "id": "pe_moon_and_stars",
+  "title_en": "Hello Moon, Hello Stars",
+  "title_ur": "چاند اور تارے",
+  "lang": "en",
+  "color": "#8FDCC2",
+  "bg": "night",
+  "art": [
+   "moon",
+   "star",
+   "owl",
+   "cloud"
+  ],
+  "lines": [
+   {
+    "text": "Hello, round moon, so silver and bright,",
+    "art": "moon"
+   },
+   {
+    "text": "You smile at my window all through the night.",
+    "art": "house"
+   },
+   {
+    "text": "Hello, little stars, one, two, three,",
+    "art": "star"
+   },
+   {
+    "text": "You twinkle and wink and you blink down at me.",
+    "art": "star"
+   },
+   {
+    "text": "The owl in the tree says a soft hoo-hoo,",
+    "art": "owl"
+   },
+   {
+    "text": "The clouds drift by in the dark night blue.",
+    "art": "cloud"
+   },
+   {
+    "text": "Allah made the moon and the stars up high,",
+    "art": "moon"
+   },
+   {
+    "text": "To sparkle like jewels in the deep night sky.",
+    "art": "star"
+   },
+   {
+    "text": "So goodnight, moon, and goodnight, star,",
+    "art": "moon"
+   },
+   {
+    "text": "I will wave to you both from wherever you are!",
+    "art": "star"
+   }
+  ]
+ },
+ {
+  "id": "pe_pitter_patter_rain",
+  "title_en": "Pitter Patter Rain",
+  "title_ur": "رم جھم بارش",
+  "lang": "en",
+  "color": "#7EC8F2",
+  "bg": "sky",
+  "art": [
+   "rain",
+   "cloud",
+   "umbrella",
+   "frog"
+  ],
+  "lines": [
+   {
+    "text": "Pitter, patter, down comes the rain,",
+    "art": "rain"
+   },
+   {
+    "text": "Tapping and tapping on my window pane.",
+    "art": "house"
+   },
+   {
+    "text": "Grey clouds rumble, big and round,",
+    "art": "cloud"
+   },
+   {
+    "text": "Splish and splash, it hits the ground.",
+    "art": "water"
+   },
+   {
+    "text": "Out comes my umbrella, red and wide,",
+    "art": "umbrella"
+   },
+   {
+    "text": "Out come my boots, I jump outside!",
+    "art": "shoe"
+   },
+   {
+    "text": "The frog says ribbit, the duck says quack,",
+    "art": "frog"
+   },
+   {
+    "text": "They love the rain and they want it back.",
+    "art": "duck"
+   },
+   {
+    "text": "The flowers drink and the trees grow tall,",
+    "art": "flower"
+   },
+   {
+    "text": "Thank you, rain, for watering all!",
+    "art": "tree"
+   }
+  ]
+ },
+ {
+  "id": "pe_by_the_sea",
+  "title_en": "By the Big Blue Sea",
+  "title_ur": "سمندر کے کنارے",
+  "lang": "en",
+  "color": "#FFC9A8",
+  "bg": "sea",
+  "art": [
+   "fish",
+   "whale",
+   "turtle",
+   "boat"
+  ],
+  "lines": [
+   {
+    "text": "Swish goes the sea, so big and blue,",
+    "art": "water"
+   },
+   {
+    "text": "Waves come rolling, one and two.",
+    "art": "water"
+   },
+   {
+    "text": "Little fish swim, flick, flick, flick,",
+    "art": "fish"
+   },
+   {
+    "text": "Round the rocks, so fast and quick.",
+    "art": "fish"
+   },
+   {
+    "text": "A turtle paddles, slow and steady,",
+    "art": "turtle"
+   },
+   {
+    "text": "A boat sails off, the sails are ready.",
+    "art": "boat"
+   },
+   {
+    "text": "Up comes the whale with a great big spout,",
+    "art": "whale"
+   },
+   {
+    "text": "Splash! The water shoots right out!",
+    "art": "water"
+   },
+   {
+    "text": "I dig in the sand and I play all day,"
+   },
+   {
+    "text": "Then wave to the sea, hooray, hooray!",
+    "art": "sun"
+   }
+  ]
+ },
+ {
+  "id": "pe_fruit_basket",
+  "title_en": "My Fruit Basket",
+  "title_ur": "پھلوں کی ٹوکری",
+  "lang": "en",
+  "color": "#C7B3F5",
+  "bg": "home",
+  "art": [
+   "apple",
+   "banana",
+   "mango",
+   "grapes"
+  ],
+  "lines": [
+   {
+    "text": "In my basket, what do I see?"
+   },
+   {
+    "text": "Yummy fruits for you and me!",
+    "art": "apple"
+   },
+   {
+    "text": "A crunchy apple, round and red,",
+    "art": "apple"
+   },
+   {
+    "text": "A yellow banana, Mama said.",
+    "art": "banana"
+   },
+   {
+    "text": "A juicy mango, sweet as can be,",
+    "art": "mango"
+   },
+   {
+    "text": "A bunch of grapes, I count them, three!",
+    "art": "grapes"
+   },
+   {
+    "text": "An orange orange, peel it round,",
+    "art": "orange"
+   },
+   {
+    "text": "A watermelon rolls on the ground.",
+    "art": "watermelon"
+   },
+   {
+    "text": "Bismillah, I take a bite,",
+    "art": "apple"
+   },
+   {
+    "text": "Fruits keep me healthy, strong and bright!",
+    "art": "banana"
+   }
+  ]
+ },
+ {
+  "id": "pe_colour_hunt",
+  "title_en": "The Colour Hunt",
+  "title_ur": "رنگوں کی تلاش",
+  "lang": "en",
+  "color": "#FF8A80",
+  "bg": "grass",
+  "art": [
+   "rainbow",
+   "flower",
+   "leaf",
+   "sun"
+  ],
+  "lines": [
+   {
+    "text": "Red is the apple, crunchy and sweet,",
+    "art": "apple"
+   },
+   {
+    "text": "Orange is the carrot I like to eat.",
+    "art": "carrot"
+   },
+   {
+    "text": "Yellow is the sun that shines up high,",
+    "art": "sun"
+   },
+   {
+    "text": "Green is the leaf that waves goodbye.",
+    "art": "leaf"
+   },
+   {
+    "text": "Blue is the sea where the fishes play,",
+    "art": "fish"
+   },
+   {
+    "text": "Purple are the grapes on a summer day.",
+    "art": "grapes"
+   },
+   {
+    "text": "Pink is the flower, soft and new,",
+    "art": "flower"
+   },
+   {
+    "text": "White is the cloud and the milk cup too.",
+    "art": "milk"
+   },
+   {
+    "text": "Put them together, what do you know?"
+   },
+   {
+    "text": "Look up high, it is a big rainbow!",
+    "art": "rainbow"
+   }
+  ]
+ },
+ {
+  "id": "pe_count_to_ten",
+  "title_en": "Count to Ten",
+  "title_ur": "دس تک گنتی",
+  "lang": "en",
+  "color": "#FFB3C7",
+  "bg": "farm",
+  "art": [
+   "duck",
+   "hen",
+   "sheep",
+   "cow"
+  ],
+  "lines": [
+   {
+    "text": "One little duck says quack, quack, quack,",
+    "art": "duck"
+   },
+   {
+    "text": "Two little hens run there and back.",
+    "art": "hen"
+   },
+   {
+    "text": "Three little sheep go baa all day,",
+    "art": "sheep"
+   },
+   {
+    "text": "Four little goats skip off to play.",
+    "art": "goat"
+   },
+   {
+    "text": "Five little cows say moo, moo, moo,",
+    "art": "cow"
+   },
+   {
+    "text": "Six little birds fly into the blue.",
+    "art": "bird"
+   },
+   {
+    "text": "Seven little frogs jump, plop, plop, plop,",
+    "art": "frog"
+   },
+   {
+    "text": "Eight little bees buzz, then they stop.",
+    "art": "bee"
+   },
+   {
+    "text": "Nine little ants march in a line,",
+    "art": "ant"
+   },
+   {
+    "text": "Ten! Hooray! We counted fine!",
+    "art": "star"
+   }
+  ]
+ },
+ {
+  "id": "pe_my_family",
+  "title_en": "My Family",
+  "title_ur": "میرا خاندان",
+  "lang": "en",
+  "color": "#B5E8F7",
+  "bg": "home",
+  "art": [
+   "house",
+   "book",
+   "ball",
+   "plate"
+  ],
+  "lines": [
+   {
+    "text": "Ammi gives the warmest hugs,",
+    "art": "hand"
+   },
+   {
+    "text": "She tucks me in with cosy rugs.",
+    "art": "quilt"
+   },
+   {
+    "text": "Abbu lifts me to the sky,",
+    "art": "cloud"
+   },
+   {
+    "text": "I spread my arms, I fly, I fly!",
+    "art": "plane"
+   },
+   {
+    "text": "Dadi tells me stories old,",
+    "art": "book"
+   },
+   {
+    "text": "Of kind brave hearts and days of gold.",
+    "art": "star"
+   },
+   {
+    "text": "My brother shares his bat and ball,",
+    "art": "ball"
+   },
+   {
+    "text": "My sister helps me if I fall.",
+    "art": "hand"
+   },
+   {
+    "text": "We eat together, side by side,",
+    "art": "plate"
+   },
+   {
+    "text": "My family is my joy and pride!",
+    "art": "house"
+   }
+  ]
+ },
+ {
+  "id": "pe_my_busy_body",
+  "title_en": "My Busy Body",
+  "title_ur": "میرا جسم",
+  "lang": "en",
+  "color": "#7ED67A",
+  "bg": "home",
+  "art": [
+   "eye",
+   "ear",
+   "nose",
+   "hand"
+  ],
+  "lines": [
+   {
+    "text": "Two little eyes to see the sun,",
+    "art": "eye"
+   },
+   {
+    "text": "Two little ears to hear the fun,",
+    "art": "ear"
+   },
+   {
+    "text": "One little nose to smell a rose,",
+    "art": "nose"
+   },
+   {
+    "text": "Ten little toes in tidy rows.",
+    "art": "foot"
+   },
+   {
+    "text": "One little mouth to smile and say,",
+    "art": "mouth"
+   },
+   {
+    "text": "\"Assalamu alaikum, have a good day!\""
+   },
+   {
+    "text": "Two little hands to clap, clap, clap,",
+    "art": "hand"
+   },
+   {
+    "text": "Two little feet to tap, tap, tap.",
+    "art": "foot"
+   },
+   {
+    "text": "My body is a gift, it's true,",
+    "art": "gift"
+   },
+   {
+    "text": "I keep it clean and healthy too!",
+    "art": "soap"
+   }
+  ]
+ },
+ {
+  "id": "pe_sleepy_time",
+  "title_en": "Sleepy Time",
+  "title_ur": "سونے کا وقت",
+  "lang": "en",
+  "color": "#A9B8F5",
+  "bg": "night",
+  "art": [
+   "moon",
+   "bed",
+   "quilt",
+   "star"
+  ],
+  "lines": [
+   {
+    "text": "The sun has gone, the moon is out,",
+    "art": "moon"
+   },
+   {
+    "text": "No more running round about."
+   },
+   {
+    "text": "Pyjamas on and teeth all clean,",
+    "art": "toothbrush"
+   },
+   {
+    "text": "The sleepiest child you have ever seen.",
+    "art": "bed"
+   },
+   {
+    "text": "I say my dua, soft and low,",
+    "art": "star"
+   },
+   {
+    "text": "Then snuggle in from head to toe.",
+    "art": "quilt"
+   },
+   {
+    "text": "The lamp goes off, click, goodnight,",
+    "art": "lamp"
+   },
+   {
+    "text": "The stars are twinkling, small and bright.",
+    "art": "star"
+   },
+   {
+    "text": "I close my eyes and drift away,",
+    "art": "eye"
+   },
+   {
+    "text": "To wake up fresh for a brand new day.",
+    "art": "bed"
+   }
+  ]
+ },
+ {
+  "id": "pe_good_morning_world",
+  "title_en": "Good Morning, World",
+  "title_ur": "صبح بخیر",
+  "lang": "en",
+  "color": "#FFD966",
+  "bg": "sky",
+  "art": [
+   "sun",
+   "bird",
+   "flower",
+   "clock"
+  ],
+  "lines": [
+   {
+    "text": "Wake up, wake up, the sun is here,",
+    "art": "sun"
+   },
+   {
+    "text": "The birds are singing loud and clear.",
+    "art": "bird"
+   },
+   {
+    "text": "The clock goes tick, the clock goes tock,",
+    "art": "clock"
+   },
+   {
+    "text": "Our hen says cluck around the block.",
+    "art": "hen"
+   },
+   {
+    "text": "I stretch my arms up to the sky,",
+    "art": "hand"
+   },
+   {
+    "text": "I wash my face and pat it dry.",
+    "art": "towel"
+   },
+   {
+    "text": "Alhamdulillah for a brand new day,",
+    "art": "sun"
+   },
+   {
+    "text": "I eat my breakfast, then I play!",
+    "art": "bread"
+   },
+   {
+    "text": "The flowers open, one by one,",
+    "art": "flower"
+   },
+   {
+    "text": "Good morning, world! Good morning, sun!",
+    "art": "sun"
+   }
+  ]
+ },
+ {
+  "id": "pe_bubble_bath",
+  "title_en": "Bubble Bath",
+  "title_ur": "جھاگ والا غسل",
+  "lang": "en",
+  "color": "#8FDCC2",
+  "bg": "home",
+  "art": [
+   "soap",
+   "duck",
+   "towel",
+   "water"
+  ],
+  "lines": [
+   {
+    "text": "Turn the tap, the water's warm,",
+    "art": "water"
+   },
+   {
+    "text": "Watch the bubbles start to form!",
+    "art": "soap"
+   },
+   {
+    "text": "Bubbles on my nose, pop, pop,",
+    "art": "nose"
+   },
+   {
+    "text": "Bubbles on my head, right on top!",
+    "art": "hair"
+   },
+   {
+    "text": "My yellow duck goes floating by,",
+    "art": "duck"
+   },
+   {
+    "text": "He bobs and bobs, he waves goodbye!",
+    "art": "duck"
+   },
+   {
+    "text": "Wash my arms and wash my knees,",
+    "art": "hand"
+   },
+   {
+    "text": "Wash behind my ears, oh please!",
+    "art": "ear"
+   },
+   {
+    "text": "Out I come, all clean and new,",
+    "art": "towel"
+   },
+   {
+    "text": "A fluffy towel, I'm snug in you!",
+    "art": "towel"
+   }
+  ]
+ },
+ {
+  "id": "pe_down_on_the_farm",
+  "title_en": "Down on the Farm",
+  "title_ur": "فارم پر ایک دن",
+  "lang": "en",
+  "color": "#7EC8F2",
+  "bg": "farm",
+  "art": [
+   "cow",
+   "hen",
+   "goat",
+   "horse"
+  ],
+  "lines": [
+   {
+    "text": "Down on the farm when the sun comes up,",
+    "art": "sun"
+   },
+   {
+    "text": "The cow says moo and fills my cup.",
+    "art": "milk"
+   },
+   {
+    "text": "The hen lays eggs in her cosy nest,",
+    "art": "hen"
+   },
+   {
+    "text": "Brown and white, she does her best.",
+    "art": "egg"
+   },
+   {
+    "text": "The goat says maa and nibbles grass,",
+    "art": "goat"
+   },
+   {
+    "text": "The horse goes trotting, clip-clop, past.",
+    "art": "horse"
+   },
+   {
+    "text": "The sheep are woolly, soft and white,",
+    "art": "sheep"
+   },
+   {
+    "text": "The ox pulls carts with all his might.",
+    "art": "ox"
+   },
+   {
+    "text": "Thank you, farm, for food so good,",
+    "art": "corn"
+   },
+   {
+    "text": "We eat it up the way we should!",
+    "art": "bread"
+   }
+  ]
+ },
+ {
+  "id": "pe_beep_beep_go",
+  "title_en": "Beep Beep, Here We Go",
+  "title_ur": "گاڑیاں چلیں",
+  "lang": "en",
+  "color": "#FFC9A8",
+  "bg": "sky",
+  "art": [
+   "car",
+   "bus",
+   "train",
+   "plane"
+  ],
+  "lines": [
+   {
+    "text": "Beep, beep, goes the little red car,",
+    "art": "car"
+   },
+   {
+    "text": "Driving near and driving far.",
+    "art": "car"
+   },
+   {
+    "text": "The big yellow bus goes round the town,",
+    "art": "bus"
+   },
+   {
+    "text": "Taking children up and down.",
+    "art": "bus"
+   },
+   {
+    "text": "Choo, choo, the train runs on the track,",
+    "art": "train"
+   },
+   {
+    "text": "It goes to the city and then comes back.",
+    "art": "train"
+   },
+   {
+    "text": "Zoom! The plane flies way up high,",
+    "art": "plane"
+   },
+   {
+    "text": "Waving to the clouds in the sky.",
+    "art": "cloud"
+   },
+   {
+    "text": "The rickshaw rattles, tuk, tuk, tuk,",
+    "art": "rickshaw"
+   },
+   {
+    "text": "And honk, honk, honk goes the big blue truck!",
+    "art": "truck"
+   }
+  ]
+ },
+ {
+  "id": "pe_be_kind",
+  "title_en": "Be Kind",
+  "title_ur": "رحم دل بنو",
+  "lang": "en",
+  "color": "#C7B3F5",
+  "bg": "grass",
+  "art": [
+   "flower",
+   "dove",
+   "cat",
+   "tree"
+  ],
+  "lines": [
+   {
+    "text": "A kind word is like a flower,",
+    "art": "flower"
+   },
+   {
+    "text": "It brightens up a gloomy hour.",
+    "art": "sun"
+   },
+   {
+    "text": "Help your friend who's fallen down,",
+    "art": "hand"
+   },
+   {
+    "text": "Turn that little frown around.",
+    "art": "mouth"
+   },
+   {
+    "text": "Share your pencils, share your toys,",
+    "art": "pencil"
+   },
+   {
+    "text": "Kindness spreads to girls and boys.",
+    "art": "ball"
+   },
+   {
+    "text": "Feed the birds and pat the cat,",
+    "art": "bird"
+   },
+   {
+    "text": "Be gentle when you do all that.",
+    "art": "cat"
+   },
+   {
+    "text": "A smile is free, so give one away,",
+    "art": "dove"
+   },
+   {
+    "text": "And kindness grows from day to day!",
+    "art": "tree"
+   }
+  ]
+ },
+ {
+  "id": "pe_thank_you_allah",
+  "title_en": "Thank You, Allah",
+  "title_ur": "یا اللہ تیرا شکر",
+  "lang": "en",
+  "color": "#FF8A80",
+  "bg": "grass",
+  "art": [
+   "sun",
+   "tree",
+   "river",
+   "mountain"
+  ],
+  "lines": [
+   {
+    "text": "Thank you, Allah, for the sun so bright,",
+    "art": "sun"
+   },
+   {
+    "text": "Thank you for the moon at night.",
+    "art": "moon"
+   },
+   {
+    "text": "Thank you for the tall green trees,",
+    "art": "tree"
+   },
+   {
+    "text": "For buzzing, busy honeybees.",
+    "art": "bee"
+   },
+   {
+    "text": "Thank you for the rivers wide,",
+    "art": "river"
+   },
+   {
+    "text": "For mountains high on every side.",
+    "art": "mountain"
+   },
+   {
+    "text": "Thank you for the rain that falls,",
+    "art": "rain"
+   },
+   {
+    "text": "For birds that sing their morning calls.",
+    "art": "bird"
+   },
+   {
+    "text": "Thank you for the fruits I eat,",
+    "art": "mango"
+   },
+   {
+    "text": "So juicy, crunchy, fresh and sweet.",
+    "art": "apple"
+   },
+   {
+    "text": "Thank you for my family dear,",
+    "art": "house"
+   },
+   {
+    "text": "Alhamdulillah, You are always near!",
+    "art": "star"
+   }
+  ]
+ },
+ {
+  "id": "pe_off_to_school",
+  "title_en": "Off to School",
+  "title_ur": "اسکول چلیں",
+  "lang": "en",
+  "color": "#FFB3C7",
+  "bg": "school",
+  "art": [
+   "bag",
+   "book",
+   "pencil",
+   "bell"
+  ],
+  "lines": [
+   {
+    "text": "Bag on my back, off I go,",
+    "art": "bag"
+   },
+   {
+    "text": "Off to school, hello, hello!",
+    "art": "bus"
+   },
+   {
+    "text": "My teacher smiles and says salaam,"
+   },
+   {
+    "text": "We sit down nicely, quiet and calm.",
+    "art": "chair"
+   },
+   {
+    "text": "I read my book, I learn A B C,",
+    "art": "book"
+   },
+   {
+    "text": "I draw a tree as tall as can be!",
+    "art": "pencil"
+   },
+   {
+    "text": "Ding, ding, the bell, it's time to play,",
+    "art": "bell"
+   },
+   {
+    "text": "We run outside, hooray, hooray!",
+    "art": "ball"
+   },
+   {
+    "text": "Then home I go with lots to tell,",
+    "art": "house"
+   },
+   {
+    "text": "I love my school, I love it well!",
+    "art": "book"
+   }
+  ]
+ },
+ {
+  "id": "pe_my_best_friend",
+  "title_en": "My Best Friend",
+  "title_ur": "میرا پیارا دوست",
+  "lang": "en",
+  "color": "#B5E8F7",
+  "bg": "grass",
+  "art": [
+   "ball",
+   "kite",
+   "balloon"
+  ],
+  "lines": [
+   {
+    "text": "My friend and I, we run and play,",
+    "art": "ball"
+   },
+   {
+    "text": "We laugh together every day.",
+    "art": "sun"
+   },
+   {
+    "text": "We build a tower, box on box,",
+    "art": "box"
+   },
+   {
+    "text": "We hop and skip in our stripy socks.",
+    "art": "sock"
+   },
+   {
+    "text": "If I am sad, my friend is there,",
+    "art": "hand"
+   },
+   {
+    "text": "With a hug to show how much they care."
+   },
+   {
+    "text": "We share an apple, half for me,",
+    "art": "apple"
+   },
+   {
+    "text": "And half for you, as fair as can be.",
+    "art": "apple"
+   },
+   {
+    "text": "Best friends, best friends, hand in hand,",
+    "art": "kite"
+   },
+   {
+    "text": "The best of friends in all the land!",
+    "art": "balloon"
+   }
+  ]
+ },
+ {
+  "id": "pe_four_seasons",
+  "title_en": "Four Happy Seasons",
+  "title_ur": "چار موسم",
+  "lang": "en",
+  "color": "#7ED67A",
+  "bg": "grass",
+  "art": [
+   "flower",
+   "sun",
+   "leaf",
+   "snowflake"
+  ],
+  "lines": [
+   {
+    "text": "In spring the flowers wake and grow,",
+    "art": "flower"
+   },
+   {
+    "text": "The bees come buzzing to and fro.",
+    "art": "bee"
+   },
+   {
+    "text": "In summer the sun is hot and high,",
+    "art": "sun"
+   },
+   {
+    "text": "We lick cold ice cream, my oh my!",
+    "art": "icecream"
+   },
+   {
+    "text": "In autumn the leaves turn red and brown,",
+    "art": "leaf"
+   },
+   {
+    "text": "They twirl and swirl and tumble down.",
+    "art": "leaf"
+   },
+   {
+    "text": "In winter the snowflakes float and fall,",
+    "art": "snowflake"
+   },
+   {
+    "text": "We wear warm hats, both big and small.",
+    "art": "hat"
+   },
+   {
+    "text": "Spring and summer, autumn, winter too,",
+    "art": "tree"
+   },
+   {
+    "text": "Four lovely seasons, all for you!",
+    "art": "sun"
+   }
+  ]
+ },
+ {
+  "id": "pe_fly_kite_fly",
+  "title_en": "Fly, Kite, Fly",
+  "title_ur": "اڑ جا پتنگ",
+  "lang": "en",
+  "color": "#A9B8F5",
+  "bg": "sky",
+  "art": [
+   "kite",
+   "sun",
+   "cloud",
+   "bird"
+  ],
+  "lines": [
+   {
+    "text": "Hold the string and run, run, run,",
+    "art": "kite"
+   },
+   {
+    "text": "Up goes my kite to meet the sun!",
+    "art": "sun"
+   },
+   {
+    "text": "It dips and dives, it twirls around,",
+    "art": "kite"
+   },
+   {
+    "text": "It tugs and tugs to leave the ground.",
+    "art": "kite"
+   },
+   {
+    "text": "Past the birds and past the trees,",
+    "art": "bird"
+   },
+   {
+    "text": "It dances in the windy breeze.",
+    "art": "tree"
+   },
+   {
+    "text": "Higher, higher, near the cloud,",
+    "art": "cloud"
+   },
+   {
+    "text": "I jump and shout, I feel so proud!",
+    "art": "kite"
+   },
+   {
+    "text": "When the wind is still, it floats back down,",
+    "art": "kite"
+   },
+   {
+    "text": "The happiest kite in all the town!",
+    "art": "house"
+   }
+  ]
+ },
+ {
+  "id": "pe_little_butterfly",
+  "title_en": "The Little Butterfly",
+  "title_ur": "ننھی تتلی",
+  "lang": "en",
+  "color": "#FFD966",
+  "bg": "grass",
+  "art": [
+   "butterfly",
+   "flower",
+   "leaf"
+  ],
+  "lines": [
+   {
+    "text": "Once a tiny egg on a leaf so green,",
+    "art": "egg"
+   },
+   {
+    "text": "Out came a caterpillar, long and lean.",
+    "art": "leaf"
+   },
+   {
+    "text": "Munch, munch, munch, it ate all day,",
+    "art": "leaf"
+   },
+   {
+    "text": "Then wrapped itself up and tucked away."
+   },
+   {
+    "text": "It slept and slept in a cosy case,"
+   },
+   {
+    "text": "Then out it popped with a brand new face!",
+    "art": "butterfly"
+   },
+   {
+    "text": "Flutter, flutter, wings so bright,",
+    "art": "butterfly"
+   },
+   {
+    "text": "Orange and yellow, black and white.",
+    "art": "butterfly"
+   },
+   {
+    "text": "It visits the flowers, one by one,",
+    "art": "flower"
+   },
+   {
+    "text": "Fly, butterfly, fly in the sun!",
+    "art": "sun"
+   }
+  ]
+ },
+ {
+  "id": "pe_my_little_garden",
+  "title_en": "My Little Garden",
+  "title_ur": "میرا ننھا باغ",
+  "lang": "en",
+  "color": "#8FDCC2",
+  "bg": "grass",
+  "art": [
+   "flower",
+   "carrot",
+   "tomato",
+   "tree"
+  ],
+  "lines": [
+   {
+    "text": "I dig a hole and plant a seed,",
+    "art": "hand"
+   },
+   {
+    "text": "Some sun and water, that's what it needs.",
+    "art": "sun"
+   },
+   {
+    "text": "Drip, drop, drip from my watering jug,",
+    "art": "jug"
+   },
+   {
+    "text": "Hello, little ant! Hello, little bug!",
+    "art": "ant"
+   },
+   {
+    "text": "Up pops a shoot, so tiny and green,",
+    "art": "leaf"
+   },
+   {
+    "text": "The smallest plant I have ever seen!",
+    "art": "grass"
+   },
+   {
+    "text": "Now carrots, tomatoes, peas in a row,",
+    "art": "carrot"
+   },
+   {
+    "text": "And sunflowers smiling, watch them grow!",
+    "art": "flower"
+   },
+   {
+    "text": "My garden grows a little each day,",
+    "art": "tomato"
+   },
+   {
+    "text": "Alhamdulillah, hip hip hooray!",
+    "art": "tree"
+   }
+  ]
+ },
+ {
+  "id": "pe_wash_your_hands",
+  "title_en": "Wash Your Hands",
+  "title_ur": "ہاتھ دھوئیں",
+  "lang": "en",
+  "color": "#7EC8F2",
+  "bg": "home",
+  "art": [
+   "soap",
+   "hand",
+   "water",
+   "towel"
+  ],
+  "lines": [
+   {
+    "text": "Before I eat and after play,",
+    "art": "hand"
+   },
+   {
+    "text": "I wash my hands the proper way.",
+    "art": "hand"
+   },
+   {
+    "text": "Turn the tap, the water flows,",
+    "art": "water"
+   },
+   {
+    "text": "Soap on hands, the bubble grows.",
+    "art": "soap"
+   },
+   {
+    "text": "Rub the front and rub the back,",
+    "art": "hand"
+   },
+   {
+    "text": "In between, don't miss a crack!",
+    "art": "hand"
+   },
+   {
+    "text": "Rub my thumbs and nails, one, two,",
+    "art": "hand"
+   },
+   {
+    "text": "Count to twenty, that will do!",
+    "art": "clock"
+   },
+   {
+    "text": "Rinse it off, then shake, shake, shake,",
+    "art": "water"
+   },
+   {
+    "text": "Dry with a towel for clean hands' sake!",
+    "art": "towel"
+   }
+  ]
+ },
+ {
+  "id": "pe_brush_your_teeth",
+  "title_en": "Brush Your Teeth",
+  "title_ur": "دانت صاف کریں",
+  "lang": "en",
+  "color": "#FFC9A8",
+  "bg": "home",
+  "art": [
+   "toothbrush",
+   "tooth",
+   "cup"
+  ],
+  "lines": [
+   {
+    "text": "Brush, brush, brush my teeth,",
+    "art": "toothbrush"
+   },
+   {
+    "text": "On the top and underneath.",
+    "art": "tooth"
+   },
+   {
+    "text": "Up and down and round and round,",
+    "art": "toothbrush"
+   },
+   {
+    "text": "Brushing makes a swishy sound.",
+    "art": "mouth"
+   },
+   {
+    "text": "Brush the front and brush the back,",
+    "art": "tooth"
+   },
+   {
+    "text": "Brush away my sugary snack.",
+    "art": "cake"
+   },
+   {
+    "text": "Two whole minutes, morning and night,",
+    "art": "clock"
+   },
+   {
+    "text": "My teeth are clean and sparkly bright!",
+    "art": "tooth"
+   },
+   {
+    "text": "Rinse and spit, just one more time,",
+    "art": "cup"
+   },
+   {
+    "text": "My smile is shiny, look at mine!",
+    "art": "mouth"
+   }
+  ]
+ },
+ {
+  "id": "pe_sharing_is_fun",
+  "title_en": "Sharing Is Fun",
+  "title_ur": "مل بانٹ کر کھیلیں",
+  "lang": "en",
+  "color": "#C7B3F5",
+  "bg": "grass",
+  "art": [
+   "ball",
+   "mango",
+   "balloon"
+  ],
+  "lines": [
+   {
+    "text": "I have a ball, a big red ball,",
+    "art": "ball"
+   },
+   {
+    "text": "I could keep it, keep it all.",
+    "art": "ball"
+   },
+   {
+    "text": "But Hamza's sitting all alone,"
+   },
+   {
+    "text": "He has no ball to call his own.",
+    "art": "ball"
+   },
+   {
+    "text": "\"Come and play!\" I call and say,",
+    "art": "mouth"
+   },
+   {
+    "text": "We kick the ball the whole long day!",
+    "art": "ball"
+   },
+   {
+    "text": "Sara shares her mangoes too,",
+    "art": "mango"
+   },
+   {
+    "text": "One for me and one for you.",
+    "art": "mango"
+   },
+   {
+    "text": "When we share, there is no trouble,",
+    "art": "hand"
+   },
+   {
+    "text": "And all the fun becomes double!",
+    "art": "balloon"
+   }
+  ]
+ },
+ {
+  "id": "pu_chanda_mamu",
+  "title_en": "Uncle Moon",
+  "title_ur": "چندا ماموں",
+  "lang": "ur",
+  "color": "#FFD966",
+  "bg": "night",
+  "art": [
+   "moon",
+   "star",
+   "cloud"
+  ],
+  "lines": [
+   {
+    "text": "گول سا چندا آیا ہے،",
+    "art": "moon"
+   },
+   {
+    "text": "چاندی سی کرنیں لایا ہے۔",
+    "art": "moon"
+   },
+   {
+    "text": "بادل میں چھپ چھپ جاتا ہے،",
+    "art": "cloud"
+   },
+   {
+    "text": "پھر ہنس کر باہر آتا ہے۔",
+    "art": "moon"
+   },
+   {
+    "text": "تاروں سے مل کر ہنستا ہے،",
+    "art": "star"
+   },
+   {
+    "text": "دور گگن میں بستا ہے۔"
+   },
+   {
+    "text": "کھڑکی سے یہ جھانک رہا ہے،",
+    "art": "house"
+   },
+   {
+    "text": "سب بچوں کو تاک رہا ہے۔",
+    "art": "moon"
+   },
+   {
+    "text": "چندا ماموں، اب سو جاؤ،",
+    "art": "bed"
+   },
+   {
+    "text": "کل پھر ہم سے ملنے آؤ۔",
+    "art": "moon"
+   }
+  ]
+ },
+ {
+  "id": "pu_nanhe_taare",
+  "title_en": "Little Stars",
+  "title_ur": "ننھے تارے",
+  "lang": "ur",
+  "color": "#8FDCC2",
+  "bg": "night",
+  "art": [
+   "star",
+   "moon"
+  ],
+  "lines": [
+   {
+    "text": "رات ہوئی تو نکلے تارے،",
+    "art": "star"
+   },
+   {
+    "text": "ننھے منے، پیارے پیارے۔",
+    "art": "star"
+   },
+   {
+    "text": "جھلمل جھلمل، جگمگ کرتے،",
+    "art": "star"
+   },
+   {
+    "text": "نیلے آنگن میں ہیں بکھرتے۔"
+   },
+   {
+    "text": "چاند کے ساتھی بن کر آئے،",
+    "art": "moon"
+   },
+   {
+    "text": "سب کے دل کو خوب لبھائے۔",
+    "art": "star"
+   },
+   {
+    "text": "اللہ نے یہ دیپ جلائے،",
+    "art": "star"
+   },
+   {
+    "text": "اندھیرے میں راہ دکھائے۔"
+   },
+   {
+    "text": "صبح ہوئی تو چھپ گئے سارے،",
+    "art": "sun"
+   },
+   {
+    "text": "شام کو پھر آئیں گے تارے۔",
+    "art": "star"
+   }
+  ]
+ },
+ {
+  "id": "pu_barish_aayi",
+  "title_en": "Here Comes the Rain",
+  "title_ur": "بارش آئی",
+  "lang": "ur",
+  "color": "#7EC8F2",
+  "bg": "sky",
+  "art": [
+   "rain",
+   "cloud",
+   "umbrella",
+   "rainbow"
+  ],
+  "lines": [
+   {
+    "text": "کالے بادل گھر کر آئے،",
+    "art": "cloud"
+   },
+   {
+    "text": "ساتھ میں ٹھنڈی بوندیں لائے۔",
+    "art": "rain"
+   },
+   {
+    "text": "چھم چھم چھم چھم بارش آئی،",
+    "art": "rain"
+   },
+   {
+    "text": "سب بچوں کے من کو بھائی۔"
+   },
+   {
+    "text": "پیڑ نہا کر ہرے ہوئے ہیں،",
+    "art": "tree"
+   },
+   {
+    "text": "پھول بھی تازہ کھلے ہوئے ہیں۔",
+    "art": "flower"
+   },
+   {
+    "text": "مینڈک بولا ٹر ٹر ٹر،",
+    "art": "frog"
+   },
+   {
+    "text": "ہم نے کھولی چھتری سر پر۔",
+    "art": "umbrella"
+   },
+   {
+    "text": "کاغذ کی اک ناؤ بنائی،",
+    "art": "boat"
+   },
+   {
+    "text": "ناؤ چلی تو تالی بجائی۔"
+   },
+   {
+    "text": "بارش رکی تو دھوپ بھی آئی،",
+    "art": "sun"
+   },
+   {
+    "text": "رنگ برنگی دھنک بھی چھائی۔",
+    "art": "rainbow"
+   }
+  ]
+ },
+ {
+  "id": "pu_phalon_ki_tokri",
+  "title_en": "A Basket of Fruit",
+  "title_ur": "پھلوں کی ٹوکری",
+  "lang": "ur",
+  "color": "#FFC9A8",
+  "bg": "home",
+  "art": [
+   "mango",
+   "banana",
+   "apple"
+  ],
+  "lines": [
+   {
+    "text": "آؤ بچو، پھل کھائیں ہم،",
+    "art": "plate"
+   },
+   {
+    "text": "طاقت سے بھر جائیں ہم۔"
+   },
+   {
+    "text": "آم ہے پیلا، رس سے بھرا،",
+    "art": "mango"
+   },
+   {
+    "text": "میٹھا میٹھا، خوب کھرا۔",
+    "art": "mango"
+   },
+   {
+    "text": "کیلا لمبا، پیلا پیلا،",
+    "art": "banana"
+   },
+   {
+    "text": "بندر بولا: میرا کیلا!",
+    "art": "monkey"
+   },
+   {
+    "text": "سیب ہے سرخ، گلابی گال،",
+    "art": "apple"
+   },
+   {
+    "text": "کھا کر ہو جاؤ خوش حال۔"
+   },
+   {
+    "text": "پھل کھا کر ہم شکر کریں،",
+    "art": "plate"
+   },
+   {
+    "text": "اللہ کا ہم ذکر کریں۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_meri_billi",
+  "title_en": "My Kitten",
+  "title_ur": "میری بلی",
+  "lang": "ur",
+  "color": "#C7B3F5",
+  "bg": "home",
+  "art": [
+   "cat",
+   "milk",
+   "ball"
+  ],
+  "lines": [
+   {
+    "text": "میری بلی بھولی بھالی،",
+    "art": "cat"
+   },
+   {
+    "text": "اجلی اجلی، کچھ کچھ کالی۔"
+   },
+   {
+    "text": "میاؤں میاؤں کرتی آئے،",
+    "art": "cat"
+   },
+   {
+    "text": "دودھ کا پیالہ چٹ کر جائے۔",
+    "art": "milk"
+   },
+   {
+    "text": "نرم سی دم کو خوب ہلائے،",
+    "art": "cat"
+   },
+   {
+    "text": "گیند کے پیچھے دوڑ لگائے۔",
+    "art": "ball"
+   },
+   {
+    "text": "چوہا دیکھا، کان کھڑے،",
+    "art": "mouse"
+   },
+   {
+    "text": "چوہے میاں بھاگ پڑے۔"
+   },
+   {
+    "text": "دھوپ میں جا کر سو جاتی ہے،",
+    "art": "sun"
+   },
+   {
+    "text": "خواب میں مچھلی کھا جاتی ہے۔",
+    "art": "fish"
+   }
+  ]
+ },
+ {
+  "id": "pu_hara_tota",
+  "title_en": "The Green Parrot",
+  "title_ur": "ہرا طوطا",
+  "lang": "ur",
+  "color": "#FF8A80",
+  "bg": "forest",
+  "art": [
+   "parrot",
+   "tree",
+   "mango"
+  ],
+  "lines": [
+   {
+    "text": "ہرا ہرا ہے طوطا میاں،",
+    "art": "parrot"
+   },
+   {
+    "text": "لال چونچ اور میٹھی زباں۔"
+   },
+   {
+    "text": "ڈالی ڈالی اڑتا جائے،",
+    "art": "tree"
+   },
+   {
+    "text": "میٹھے میٹھے بول سنائے۔",
+    "art": "parrot"
+   },
+   {
+    "text": "ٹیں ٹیں کر کے بات کرے وہ،",
+    "art": "parrot"
+   },
+   {
+    "text": "سب کی نقلیں ساتھ کرے وہ۔"
+   },
+   {
+    "text": "ہری مرچ بھی شوق سے کھائے،"
+   },
+   {
+    "text": "پکا آم ملے تو اترائے۔",
+    "art": "mango"
+   },
+   {
+    "text": "آؤ طوطے، میرے پاس،",
+    "art": "parrot"
+   },
+   {
+    "text": "مت ہونا تم کبھی اداس۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_titli_rani",
+  "title_en": "Butterfly Queen",
+  "title_ur": "تتلی رانی",
+  "lang": "ur",
+  "color": "#FFB3C7",
+  "bg": "grass",
+  "art": [
+   "butterfly",
+   "flower"
+  ],
+  "lines": [
+   {
+    "text": "تتلی رانی، تتلی رانی،",
+    "art": "butterfly"
+   },
+   {
+    "text": "رنگ برنگی، بڑی سیانی۔"
+   },
+   {
+    "text": "پھول پھول پر اڑتی جائے،",
+    "art": "flower"
+   },
+   {
+    "text": "پر اپنے رنگین دکھائے۔",
+    "art": "butterfly"
+   },
+   {
+    "text": "پیلے، نیلے، لال، ہرے پر،"
+   },
+   {
+    "text": "بیٹھی ہے وہ پھول کے اوپر۔",
+    "art": "flower"
+   },
+   {
+    "text": "میں جو پکڑوں، اڑ جاتی ہے،",
+    "art": "butterfly"
+   },
+   {
+    "text": "دور سے ہاتھ ہلاتی ہے۔"
+   },
+   {
+    "text": "اچھا تتلی، اڑتی جاؤ،",
+    "art": "butterfly"
+   },
+   {
+    "text": "باغ میں خوشیاں خوب لٹاؤ۔",
+    "art": "flower"
+   }
+  ]
+ },
+ {
+  "id": "pu_murgha_bola",
+  "title_en": "The Rooster Crows",
+  "title_ur": "مرغا بولا",
+  "lang": "ur",
+  "color": "#B5E8F7",
+  "bg": "farm",
+  "art": [
+   "hen",
+   "sun",
+   "egg"
+  ],
+  "lines": [
+   {
+    "text": "ککڑوں کوں، ککڑوں کوں،",
+    "art": "hen"
+   },
+   {
+    "text": "اٹھ جاؤ بچو، سوتے کیوں؟",
+    "art": "bed"
+   },
+   {
+    "text": "لال کلغی سر پر سجائے،",
+    "art": "hen"
+   },
+   {
+    "text": "مرغا صبح سویرے آئے۔"
+   },
+   {
+    "text": "سورج نے پھیلایا اجالا،",
+    "art": "sun"
+   },
+   {
+    "text": "مرغا ہے یہ کلغی والا۔",
+    "art": "hen"
+   },
+   {
+    "text": "مرغی نے انڈا دیا ہے،",
+    "art": "egg"
+   },
+   {
+    "text": "چوزوں نے بھی شور کیا ہے۔"
+   },
+   {
+    "text": "آؤ ہم بھی جلدی جاگیں،",
+    "art": "house"
+   },
+   {
+    "text": "منہ دھو کر اسکول کو بھاگیں۔",
+    "art": "bag"
+   }
+  ]
+ },
+ {
+  "id": "pu_hathi_aaya",
+  "title_en": "Here Comes the Elephant",
+  "title_ur": "ہاتھی آیا",
+  "lang": "ur",
+  "color": "#7ED67A",
+  "bg": "forest",
+  "art": [
+   "elephant",
+   "tree",
+   "water"
+  ],
+  "lines": [
+   {
+    "text": "ہاتھی آیا، ہاتھی آیا،",
+    "art": "elephant"
+   },
+   {
+    "text": "دھم دھم کرتا شور مچایا۔"
+   },
+   {
+    "text": "لمبی سونڈ اور موٹے پاؤں،",
+    "art": "elephant"
+   },
+   {
+    "text": "چل کر آیا ہمارے گاؤں۔",
+    "art": "house"
+   },
+   {
+    "text": "سونڈ سے پانی بھر کر لائے،",
+    "art": "water"
+   },
+   {
+    "text": "سب کو ٹھنڈا خوب نہلائے۔",
+    "art": "elephant"
+   },
+   {
+    "text": "کیلوں کا اک ڈھیر بھی کھائے،",
+    "art": "banana"
+   },
+   {
+    "text": "پیٹ نہ پھر بھی اس کا بھر پائے۔"
+   },
+   {
+    "text": "اتنا بڑا ہے، پھر بھی پیارا،",
+    "art": "elephant"
+   },
+   {
+    "text": "جنگل کا ہے راج دلارا۔",
+    "art": "tree"
+   }
+  ]
+ },
+ {
+  "id": "pu_pyari_ammi",
+  "title_en": "My Dear Ammi",
+  "title_ur": "پیاری امی",
+  "lang": "ur",
+  "color": "#A9B8F5",
+  "bg": "home",
+  "art": [
+   "house",
+   "bread",
+   "bed"
+  ],
+  "lines": [
+   {
+    "text": "امی میری سب سے پیاری،",
+    "art": "house"
+   },
+   {
+    "text": "میں جاؤں ان پر واری واری۔"
+   },
+   {
+    "text": "صبح سویرے مجھے جگائیں،",
+    "art": "sun"
+   },
+   {
+    "text": "پیار سے میرا منہ دھلائیں۔",
+    "art": "soap"
+   },
+   {
+    "text": "گرم گرم روٹی پکائیں،",
+    "art": "bread"
+   },
+   {
+    "text": "اپنے ہاتھ سے مجھے کھلائیں۔",
+    "art": "plate"
+   },
+   {
+    "text": "چوٹ لگے تو مرہم لگائیں،"
+   },
+   {
+    "text": "میٹھی باتوں سے بہلائیں۔",
+    "art": "hand"
+   },
+   {
+    "text": "رات کو میٹھی لوری سنائیں،",
+    "art": "moon"
+   },
+   {
+    "text": "تھپک تھپک کر مجھے سلائیں۔",
+    "art": "bed"
+   },
+   {
+    "text": "یا اللہ! امی رہیں شاد،",
+    "art": "flower"
+   },
+   {
+    "text": "ان سے گھر ہو یوں آباد۔",
+    "art": "house"
+   }
+  ]
+ },
+ {
+  "id": "pu_mere_abbu",
+  "title_en": "My Abbu",
+  "title_ur": "میرے ابو",
+  "lang": "ur",
+  "color": "#FFD966",
+  "bg": "home",
+  "art": [
+   "house",
+   "car",
+   "book",
+   "ball"
+  ],
+  "lines": [
+   {
+    "text": "میرے ابو، اچھے ابو،",
+    "art": "house"
+   },
+   {
+    "text": "سب سے سچے، سچے ابو۔"
+   },
+   {
+    "text": "صبح سویرے کام پہ جائیں،",
+    "art": "car"
+   },
+   {
+    "text": "شام کو ہنستے گھر کو آئیں۔",
+    "art": "house"
+   },
+   {
+    "text": "میرے لیے کتابیں لائیں،",
+    "art": "book"
+   },
+   {
+    "text": "پیار سے مجھ کو سبق پڑھائیں۔",
+    "art": "pen"
+   },
+   {
+    "text": "ساتھ مرے وہ گیند سے کھیلیں،",
+    "art": "ball"
+   },
+   {
+    "text": "ناز مرے ہنس ہنس کر جھیلیں۔"
+   },
+   {
+    "text": "جمعے کو مسجد لے جائیں،",
+    "art": "mosque"
+   },
+   {
+    "text": "اچھی اچھی باتیں سکھائیں۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_dadi_jaan",
+  "title_en": "Dear Grandma",
+  "title_ur": "دادی جان",
+  "lang": "ur",
+  "color": "#8FDCC2",
+  "bg": "home",
+  "art": [
+   "glasses",
+   "book",
+   "quilt"
+  ],
+  "lines": [
+   {
+    "text": "دادی جان کی عینک گول،",
+    "art": "glasses"
+   },
+   {
+    "text": "میٹھے میٹھے ان کے بول۔"
+   },
+   {
+    "text": "شام ڈھلے وہ پاس بلائیں،",
+    "art": "house"
+   },
+   {
+    "text": "قصے اور کہانی سنائیں۔",
+    "art": "book"
+   },
+   {
+    "text": "بادشاہ اور شہزادی کی بات،",
+    "art": "crown"
+   },
+   {
+    "text": "سنتے سنتے ہو گئی رات۔",
+    "art": "moon"
+   },
+   {
+    "text": "نرم رضائی میں ہم لیٹیں،",
+    "art": "quilt"
+   },
+   {
+    "text": "دادی جان سے پیار سے لپٹیں۔"
+   },
+   {
+    "text": "دادی جان، اللہ کی رحمت،",
+    "art": "house"
+   },
+   {
+    "text": "آپ سے ہے گھر میں برکت۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_mera_school",
+  "title_en": "My School",
+  "title_ur": "میرا اسکول",
+  "lang": "ur",
+  "color": "#7EC8F2",
+  "bg": "school",
+  "art": [
+   "bag",
+   "book",
+   "pencil",
+   "bell"
+  ],
+  "lines": [
+   {
+    "text": "صبح سویرے بستہ اٹھایا،",
+    "art": "bag"
+   },
+   {
+    "text": "میں اسکول میں ہنستا آیا۔",
+    "art": "bus"
+   },
+   {
+    "text": "ٹن ٹن ٹن ٹن گھنٹی بولی،",
+    "art": "bell"
+   },
+   {
+    "text": "آ گئی سب بچوں کی ٹولی۔"
+   },
+   {
+    "text": "استانی جی سبق پڑھائیں،",
+    "art": "book"
+   },
+   {
+    "text": "الف، ب، پ ہم کو سکھائیں۔",
+    "art": "pen"
+   },
+   {
+    "text": "پنسل سے ہم لکھتے جائیں،",
+    "art": "pencil"
+   },
+   {
+    "text": "کاپی پر تصویر بنائیں۔",
+    "art": "book"
+   },
+   {
+    "text": "دوستوں کے سنگ کھیلیں کھیل،",
+    "art": "ball"
+   },
+   {
+    "text": "آپس میں ہو سب کا میل۔"
+   },
+   {
+    "text": "علم کی دولت ہم کو پیاری،",
+    "art": "book"
+   },
+   {
+    "text": "اسکول کی ہر بات نیاری۔",
+    "art": "bag"
+   }
+  ]
+ },
+ {
+  "id": "pu_subah_hui",
+  "title_en": "Good Morning",
+  "title_ur": "صبح ہوئی",
+  "lang": "ur",
+  "color": "#FFC9A8",
+  "bg": "sky",
+  "art": [
+   "sun",
+   "bird",
+   "flower"
+  ],
+  "lines": [
+   {
+    "text": "صبح ہوئی اور سورج نکلا،",
+    "art": "sun"
+   },
+   {
+    "text": "سارا جگ ہے اجلا اجلا۔"
+   },
+   {
+    "text": "ڈالی ڈالی چڑیاں بولیں،",
+    "art": "bird"
+   },
+   {
+    "text": "پھولوں نے بھی آنکھیں کھولیں۔",
+    "art": "flower"
+   },
+   {
+    "text": "بسم اللہ پڑھ کر اٹھ جائیں،",
+    "art": "bed"
+   },
+   {
+    "text": "سستی کو ہم دور بھگائیں۔"
+   },
+   {
+    "text": "منجن سے ہم دانت چمکائیں،",
+    "art": "toothbrush"
+   },
+   {
+    "text": "صابن سے منہ ہاتھ دھلائیں۔",
+    "art": "soap"
+   },
+   {
+    "text": "امی کو سلام کریں ہم،",
+    "art": "house"
+   },
+   {
+    "text": "ناشتہ کر کے کام کریں ہم۔",
+    "art": "bread"
+   }
+  ]
+ },
+ {
+  "id": "pu_raat_aayi",
+  "title_en": "Night Has Come",
+  "title_ur": "رات آئی",
+  "lang": "ur",
+  "color": "#C7B3F5",
+  "bg": "night",
+  "art": [
+   "moon",
+   "star",
+   "owl",
+   "bed"
+  ],
+  "lines": [
+   {
+    "text": "سورج ڈوبا، رات ہے آئی،",
+    "art": "moon"
+   },
+   {
+    "text": "تاروں کی چادر لہرائی۔",
+    "art": "star"
+   },
+   {
+    "text": "الو جاگا، آنکھیں کھولیں،",
+    "art": "owl"
+   },
+   {
+    "text": "جھینگر نے بھی بولیاں بولیں۔",
+    "art": "grasshopper"
+   },
+   {
+    "text": "امی نے بستر بچھایا،",
+    "art": "bed"
+   },
+   {
+    "text": "ابو نے قصہ سنایا۔",
+    "art": "book"
+   },
+   {
+    "text": "دعا پڑھیں اور سو جائیں،",
+    "art": "bed"
+   },
+   {
+    "text": "میٹھے خوابوں میں کھو جائیں۔",
+    "art": "star"
+   },
+   {
+    "text": "شب بخیر اے چندا تارو،",
+    "art": "moon"
+   },
+   {
+    "text": "صبح ملیں گے، پیارے یارو۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_eid_aayi",
+  "title_en": "Eid Has Come",
+  "title_ur": "عید آئی",
+  "lang": "ur",
+  "color": "#FF8A80",
+  "bg": "home",
+  "art": [
+   "moon",
+   "mosque",
+   "gift"
+  ],
+  "lines": [
+   {
+    "text": "چاند نظر آیا، عید آئی،",
+    "art": "moon"
+   },
+   {
+    "text": "سب کے لیے خوشیاں ہے لائی۔"
+   },
+   {
+    "text": "نئے نئے کپڑے ہم نے پہنے،",
+    "art": "shirt"
+   },
+   {
+    "text": "بہنوں نے پہنے ہیں گہنے۔",
+    "art": "ring"
+   },
+   {
+    "text": "ابو کے سنگ مسجد جائیں،",
+    "art": "mosque"
+   },
+   {
+    "text": "عید کی ہم نماز پڑھ آئیں۔"
+   },
+   {
+    "text": "گلے ملے سب ہنستے ہنستے،",
+    "art": "house"
+   },
+   {
+    "text": "عید مبارک کہتے کہتے۔"
+   },
+   {
+    "text": "دادی نے دی عیدی ہم کو،",
+    "art": "gift"
+   },
+   {
+    "text": "میٹھی سویاں بھائیں سب کو۔",
+    "art": "cup"
+   }
+  ]
+ },
+ {
+  "id": "pu_pehla_roza",
+  "title_en": "My First Roza",
+  "title_ur": "میرا پہلا روزہ",
+  "lang": "ur",
+  "color": "#FFB3C7",
+  "bg": "night",
+  "art": [
+   "moon",
+   "star",
+   "water",
+   "clock"
+  ],
+  "lines": [
+   {
+    "text": "سحری میں امی نے جگایا،",
+    "art": "moon"
+   },
+   {
+    "text": "میرا پہلا روزہ آیا۔",
+    "art": "star"
+   },
+   {
+    "text": "پراٹھا اور دودھ کا پیالہ،",
+    "art": "bread"
+   },
+   {
+    "text": "سحری کا ہے مزہ نرالا۔",
+    "art": "milk"
+   },
+   {
+    "text": "دن بھر بھوک لگی تو کیا ہے،",
+    "art": "sun"
+   },
+   {
+    "text": "صبر کا میٹھا پھل ملا ہے۔"
+   },
+   {
+    "text": "گھڑی کی سوئی تکتے تکتے،",
+    "art": "clock"
+   },
+   {
+    "text": "شام ہوئی ہم ہنستے ہنستے۔"
+   },
+   {
+    "text": "مغرب کی جب ہوئی اذان،",
+    "art": "mosque"
+   },
+   {
+    "text": "روزہ کھولا، شکر ہے رحمان۔",
+    "art": "water"
+   },
+   {
+    "text": "سب نے دی مجھ کو شاباش،",
+    "art": "gift"
+   },
+   {
+    "text": "دل میرا ہے خوش اور ہشاش۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_pani_ki_qadr",
+  "title_en": "Every Drop Counts",
+  "title_ur": "پانی کی قدر",
+  "lang": "ur",
+  "color": "#B5E8F7",
+  "bg": "home",
+  "art": [
+   "water",
+   "tree",
+   "jug"
+  ],
+  "lines": [
+   {
+    "text": "پانی اللہ کی ہے نعمت،",
+    "art": "water"
+   },
+   {
+    "text": "پانی سے ہے ہر سو برکت۔",
+    "art": "river"
+   },
+   {
+    "text": "پیاس بجھائے، کھیت اگائے،",
+    "art": "corn"
+   },
+   {
+    "text": "پیڑوں کو یہ ہرا بنائے۔",
+    "art": "tree"
+   },
+   {
+    "text": "نل کو کھلا مت چھوڑو بھائی،",
+    "art": "water"
+   },
+   {
+    "text": "بوند بوند ہے بڑی کمائی۔"
+   },
+   {
+    "text": "برش کرو تو نل کو روکو،",
+    "art": "toothbrush"
+   },
+   {
+    "text": "بہتا پانی دیکھو، ٹوکو۔"
+   },
+   {
+    "text": "تھوڑا پانی، کام زیادہ،",
+    "art": "jug"
+   },
+   {
+    "text": "یہ ہے ہم سب کا ارادہ۔",
+    "art": "cup"
+   }
+  ]
+ },
+ {
+  "id": "pu_safai",
+  "title_en": "Clean and Neat",
+  "title_ur": "صفائی",
+  "lang": "ur",
+  "color": "#7ED67A",
+  "bg": "home",
+  "art": [
+   "soap",
+   "comb",
+   "bin",
+   "house"
+  ],
+  "lines": [
+   {
+    "text": "صابن سے ہم ہاتھ دھلائیں،",
+    "art": "soap"
+   },
+   {
+    "text": "کھانا پھر ہم مل کر کھائیں۔",
+    "art": "plate"
+   },
+   {
+    "text": "روز نہائیں، صاف رہیں ہم،",
+    "art": "towel"
+   },
+   {
+    "text": "صاف رہیں تو خوش ہیں ہر دم۔"
+   },
+   {
+    "text": "کنگھی سے ہم بال سنواریں،",
+    "art": "comb"
+   },
+   {
+    "text": "کپڑے صاف ہوں، روپ نکھاریں۔",
+    "art": "shirt"
+   },
+   {
+    "text": "کچرا کوڑے دان میں ڈالیں،",
+    "art": "bin"
+   },
+   {
+    "text": "گھر اور گلی کو صاف سنبھالیں۔"
+   },
+   {
+    "text": "صاف ستھرا ہو جب گھر سارا،",
+    "art": "house"
+   },
+   {
+    "text": "لگتا ہے کتنا پیارا پیارا۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_sach_bolo",
+  "title_en": "Always Tell the Truth",
+  "title_ur": "سچ بولو",
+  "lang": "ur",
+  "color": "#A9B8F5",
+  "bg": "home",
+  "art": [
+   "vase",
+   "ball",
+   "house"
+  ],
+  "lines": [
+   {
+    "text": "گیند سے میرا ٹوٹا گلدان،",
+    "art": "ball"
+   },
+   {
+    "text": "ڈر سے کانپی میری جان۔",
+    "art": "vase"
+   },
+   {
+    "text": "امی بولیں: کس نے توڑا؟",
+    "art": "vase"
+   },
+   {
+    "text": "میں نے سچ کا ہاتھ نہ چھوڑا۔"
+   },
+   {
+    "text": "میں بولا: امی، میری غلطی،"
+   },
+   {
+    "text": "آئندہ نہ ہوگی ایسی۔",
+    "art": "ball"
+   },
+   {
+    "text": "امی نے مجھ کو گلے لگایا،",
+    "art": "house"
+   },
+   {
+    "text": "سچ کا میٹھا پھل یوں پایا۔"
+   },
+   {
+    "text": "سچ بولو تو ڈر نہیں لگتا،",
+    "art": "sun"
+   },
+   {
+    "text": "دل میں روشن دیا ہے جلتا۔",
+    "art": "lamp"
+   },
+   {
+    "text": "اللہ سچوں سے خوش ہوتا،"
+   },
+   {
+    "text": "جھوٹ سے سب کا بھروسہ کھوتا۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_allah_ka_shukr",
+  "title_en": "Thank You, Allah",
+  "title_ur": "اللہ کا شکر",
+  "lang": "ur",
+  "color": "#FFD966",
+  "bg": "sky",
+  "art": [
+   "sun",
+   "rain",
+   "flower",
+   "apple"
+  ],
+  "lines": [
+   {
+    "text": "اللہ نے سورج چمکایا،",
+    "art": "sun"
+   },
+   {
+    "text": "اللہ نے بادل برسایا۔",
+    "art": "rain"
+   },
+   {
+    "text": "رنگ برنگے پھول کھلائے،",
+    "art": "flower"
+   },
+   {
+    "text": "میٹھے میٹھے پھل بھی لائے۔",
+    "art": "apple"
+   },
+   {
+    "text": "آنکھیں دیں کہ دیکھوں دنیا،",
+    "art": "eye"
+   },
+   {
+    "text": "کان دیے کہ سن لوں چڑیا۔",
+    "art": "ear"
+   },
+   {
+    "text": "ہاتھ دیے اور پاؤں دیے،",
+    "art": "hand"
+   },
+   {
+    "text": "جینے کے سب سامان دیے۔",
+    "art": "foot"
+   },
+   {
+    "text": "شکر کریں ہم صبح و شام،",
+    "art": "mosque"
+   },
+   {
+    "text": "الحمدللہ، لیں اس کا نام۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_hamara_bagh",
+  "title_en": "Our Garden",
+  "title_ur": "ہمارا باغ",
+  "lang": "ur",
+  "color": "#8FDCC2",
+  "bg": "grass",
+  "art": [
+   "flower",
+   "tree",
+   "bee",
+   "butterfly"
+  ],
+  "lines": [
+   {
+    "text": "باغ ہمارا ہرا بھرا ہے،",
+    "art": "tree"
+   },
+   {
+    "text": "پھولوں سے ہر سو سجا ہے۔",
+    "art": "flower"
+   },
+   {
+    "text": "گیندا، گلاب اور چنبیلی،",
+    "art": "flower"
+   },
+   {
+    "text": "خوشبو ان کی ہے البیلی۔"
+   },
+   {
+    "text": "شہد کی مکھی بھن بھن بولے،",
+    "art": "bee"
+   },
+   {
+    "text": "تتلی اپنے پر کو کھولے۔",
+    "art": "butterfly"
+   },
+   {
+    "text": "اونچے پیڑ پہ چڑیا بیٹھی،",
+    "art": "bird"
+   },
+   {
+    "text": "چوں چوں کرتی میٹھی میٹھی۔"
+   },
+   {
+    "text": "پھول نہ توڑو، شاخ نہ مارو،",
+    "art": "flower"
+   },
+   {
+    "text": "پیار سے ان کو دیکھو یارو۔"
+   }
+  ]
+ },
+ {
+  "id": "pu_rail_gaari",
+  "title_en": "The Train",
+  "title_ur": "ریل گاڑی",
+  "lang": "ur",
+  "color": "#7EC8F2",
+  "bg": "grass",
+  "art": [
+   "train",
+   "tree",
+   "mountain"
+  ],
+  "lines": [
+   {
+    "text": "چھک چھک کرتی ریل چلی،",
+    "art": "train"
+   },
+   {
+    "text": "سیٹی بجاتی، لگے بھلی۔"
+   },
+   {
+    "text": "ڈبوں میں ہیں بیٹھے سارے،",
+    "art": "train"
+   },
+   {
+    "text": "بچے، بوڑھے، پیارے پیارے۔"
+   },
+   {
+    "text": "ہرے بھرے کھیت لہرائے،",
+    "art": "corn"
+   },
+   {
+    "text": "پیڑ بھی ہاتھ ہلاتے آئے۔",
+    "art": "tree"
+   },
+   {
+    "text": "سرنگ آئی، اندھیرا چھایا،",
+    "art": "mountain"
+   },
+   {
+    "text": "پھر سے روشن دن نکل آیا۔",
+    "art": "sun"
+   },
+   {
+    "text": "اسٹیشن پر ریل جو ٹھہری،",
+    "art": "train"
+   },
+   {
+    "text": "نانی کی ہے یہ تو نگری۔",
+    "art": "house"
+   }
+  ]
+ },
+ {
+  "id": "pu_meri_patang",
+  "title_en": "My Kite",
+  "title_ur": "میری پتنگ",
+  "lang": "ur",
+  "color": "#FFC9A8",
+  "bg": "sky",
+  "art": [
+   "kite",
+   "cloud",
+   "bird"
+  ],
+  "lines": [
+   {
+    "text": "لال پتنگ ہے میری پیاری،",
+    "art": "kite"
+   },
+   {
+    "text": "ہوا کے سنگ کرے سواری۔"
+   },
+   {
+    "text": "ڈور کو تھاما مضبوطی سے،",
+    "art": "hand"
+   },
+   {
+    "text": "اڑی پتنگ وہ خوشی خوشی سے۔",
+    "art": "kite"
+   },
+   {
+    "text": "بادل سے وہ باتیں کرتی،",
+    "art": "cloud"
+   },
+   {
+    "text": "پنچھی کے سنگ آگے بڑھتی۔",
+    "art": "bird"
+   },
+   {
+    "text": "چھت پر نہیں، میدان میں جاؤ،",
+    "art": "grass"
+   },
+   {
+    "text": "کھلے میدان میں پتنگ اڑاؤ۔",
+    "art": "kite"
+   },
+   {
+    "text": "تاروں سے تم دور ہی رہنا،"
+   },
+   {
+    "text": "مانو امی ابو کا کہنا۔",
+    "art": "house"
+   }
+  ]
+ },
+ {
+  "id": "pu_meri_gudiya",
+  "title_en": "My Doll",
+  "title_ur": "میری گڑیا",
+  "lang": "ur",
+  "color": "#C7B3F5",
+  "bg": "home",
+  "art": [
+   "gift",
+   "cup",
+   "bed"
+  ],
+  "lines": [
+   {
+    "text": "میری گڑیا، نازوں والی،",
+    "art": "gift"
+   },
+   {
+    "text": "گول سی آنکھیں، زلفیں کالی۔",
+    "art": "hair"
+   },
+   {
+    "text": "پہنے ہے وہ کرتا پیلا،",
+    "art": "shirt"
+   },
+   {
+    "text": "ننھا جوتا، نیلا نیلا۔",
+    "art": "shoe"
+   },
+   {
+    "text": "اس کو کنگھی کر کے سجاؤں،",
+    "art": "comb"
+   },
+   {
+    "text": "گود میں لے کر سیر کراؤں۔"
+   },
+   {
+    "text": "چائے کی دعوت میں بلاؤں،",
+    "art": "cup"
+   },
+   {
+    "text": "خالی کپ سے چائے پلاؤں۔",
+    "art": "cup"
+   },
+   {
+    "text": "لوری دے کر اسے سلاؤں،",
+    "art": "bed"
+   },
+   {
+    "text": "نرم رضائی میں دبکاؤں۔",
+    "art": "quilt"
+   }
+  ]
+ }
+]
