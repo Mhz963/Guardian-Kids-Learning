@@ -1,4 +1,3 @@
-import { load } from './data'
 /* Real Qari recordings for Quran, Kalimas, Duas and the Arabic letters.
  * Drop mp3 files into src/recitation/ named as listed in docs/RECORDINGS.md and rebuild.
  * There is deliberately no computer voice for Arabic: faith content is only ever played from a human recording. */
@@ -40,16 +39,3 @@ export const keys = {
 }
 export const recordingCount = () => Object.keys(BY_KEY).length
 
-/* Word by word: every Arabic word that is written exactly the same way in the Quran (same letters and the same
- * harakat) plays that word from the Quran.com word-by-word recitation. A word with no exact match plays nothing:
- * nothing is guessed and nothing is read by a computer voice. */
-const AR = load<{ source: string; base: string; words: Record<string, string>; ayahs: Record<string, string[]> }>('ar-words', { source: '', base: '', words: {}, ayahs: {} })
-export const WORDS_SOURCE = { name: 'Quran.com word-by-word recitation', site: 'https://quran.com' }
-const wbw = (id?: string) => (id ? `${AR.base}${id}.mp3` : undefined)
-const clean = (w: string) => w.replace(/[\u200d،,.()]/g, '').normalize('NFC')
-/** Recording of a single Arabic word, or undefined when the exact word is not in the Quran. */
-export const wordAudio = (w: string) => wbw(AR.words[clean(w)])
-/** Recording of word i (0-based) of a verse, for the Surahs in the app. */
-export const ayahWordAudio = (n: number, a: number, i: number) => wbw(AR.ayahs[`${n}:${a}`]?.[i])
-/** The words of an Arabic text, as they are written. */
-export const arWords = (t: string) => t.split(/\s+/).filter(Boolean)

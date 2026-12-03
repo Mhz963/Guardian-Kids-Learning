@@ -168,7 +168,7 @@ export const voiceOn = () => settings.voice
 
 /** Play a recorded recitation (Qari audio) at its natural speed. It plays even when Noor's voice is off,
  *  because the child pressed Listen. Resolves true when it finished, false when it was stopped. */
-export function playRecording(src: string, maxSec?: number): Promise<boolean> {
+export function playRecording(src: string, maxSec?: number, startSec?: number): Promise<boolean> {
   stopVoice()
   const my = ++token
   setSpeaking(true)
@@ -185,6 +185,7 @@ export function playRecording(src: string, maxSec?: number): Promise<boolean> {
         if (left <= 0) { a.pause(); end(true) }
       }
     }
+    if (startSec) a.currentTime = startSec
     a.onended = () => end(true)
     a.onerror = () => end(false)
     a.onpause = () => { if (!a.ended) end(false) }

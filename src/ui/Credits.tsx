@@ -23,8 +23,7 @@ export default function Credits() {
       {sec('Rhyme and poem videos, played from these YouTube channels', channels.map(c => ({ what: c, who: `${POEMS.filter(p => p.channel === c).length} videos` })))}
       {sec('Quran recitation', [
         { what: 'Sheikh Mahmoud Khalil Al-Husary (teaching style)', who: 'EveryAyah.com', src: 'https://everyayah.com' },
-        { what: 'Single words of the Quran, word by word', who: 'Quran.com', src: 'https://quran.com' },
-        { what: 'Duas for waking up, sleeping, leaving the home and the washroom', who: 'Hisn al-Muslim', src: 'https://www.hisnmuslim.com' },
+        { what: 'Word timings used to play part of a verse', who: 'Quran.com', src: 'https://quran.com' },
       ])}
     </div>
   )

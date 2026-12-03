@@ -2,8 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { playRecording, sayBi, sfx, stopVoice } from '../audio'
 import { QURAN } from '../data'
-import { keys, RECITER, recording, wordAudio, WORDS_SOURCE } from '../recitation'
-import { AR_WORD_CSS, ArabicWords } from '../ui/ArabicWords'
+import { keys, RECITER, recording } from '../recitation'
 import { useStore } from '../store'
 import { Icon } from '../ui/icons'
 import { BiLabel, Page } from '../ui/kit'
@@ -68,8 +67,7 @@ export default function Arabic() {
 
   const tap = (text: string, rec: string, name?: string) => {
     sfx('pop')
-    // a Qari recording added for this cell wins; otherwise the same word recited in the Quran, if it is one
-    const src = recording(rec) ?? wordAudio(text)
+    const src = recording(rec)
     setBig({ text, name, src })
     if (src) playRecording(src)
   }
@@ -160,7 +158,7 @@ export default function Arabic() {
           </div>
         </div>
       )}
-      <style>{ARABIC_CSS + AR_WORD_CSS}</style>
+      <style>{ARABIC_CSS}</style>
     </Page>
   )
 }
@@ -228,22 +226,18 @@ export function SurahReader() {
           </div>
           {!canPlay && <span style={{ fontSize: 14, opacity: .65 }}>Read with a parent or teacher. The Qari recording for this surah has not been added yet.</span>}
           {canPlay && <span style={{ fontSize: 13, opacity: .65 }}>Recitation: {RECITER.name}, from {RECITER.source}. The first listen needs the internet.</span>}
-          <span style={{ fontSize: 13, opacity: .65 }}>Tap any word to hear it on its own ({WORDS_SOURCE.name})</span>
         </div>
         {s.bismillah && <p className="arabic ayah" style={{ textAlign: 'center' }}>{QURAN.bismillah}</p>}
         {s.ayahs.map((a, i) => (
           <div key={a.n} id={`ayah-${i}`} style={{ borderTop: '2px dashed #E3E0D6', paddingTop: 6 }}>
-            <div className={`arabic ayah ${cur === i ? 'on' : ''}`} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '0 .2em' }}>
-              <ArabicWords text={a.ar} verse={[s.n, a.n]} className="" onTap={() => { run.current++; setPlaying(false); setCur(-1) }} />
-              <span className="ayah-no">{arNum(a.n)}</span>
-            </div>
+            <p className={`arabic ayah ${cur === i ? 'on' : ''}`}>{a.ar}<span className="ayah-no">{arNum(a.n)}</span></p>
             {settings.lang !== 'ur' && <p style={{ fontSize: 17, margin: '2px 8px', opacity: .85 }}>{a.n}. {a.en}</p>}
             {settings.lang !== 'en' && <p className="ur" style={{ fontSize: 18, margin: '2px 8px', opacity: .85 }}>{a.ur}</p>}
           </div>
         ))}
         <p style={{ fontSize: 12, opacity: .6, textAlign: 'center' }}>{QURAN.source}</p>
       </div>
-      <style>{ARABIC_CSS + AR_WORD_CSS}</style>
+      <style>{ARABIC_CSS}</style>
     </Page>
   )
 }
