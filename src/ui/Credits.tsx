@@ -3,6 +3,7 @@ import { load, POEMS } from '../data'
 /* Who made the outside material used in the app: animal sound recordings, banknote pictures and rhyme videos. */
 type Credit = { what: string; author: string; licence: string; source: string }
 const SOUNDS = load<Credit[]>('credits-sounds', [])
+const PHOTOS = load<Credit[]>('credits-photos', [])
 const NOTES = load<{ en: string; side?: string; author: string; licence: string; source: string; draw?: boolean }[]>('banknotes', []).filter(n => !n.draw)
 
 export default function Credits() {
@@ -18,6 +19,7 @@ export default function Credits() {
   return (
     <div style={{ display: 'grid', gap: 6 }}>
       <span style={{ fontWeight: 900, fontSize: 18 }}>Credits</span>
+      {sec('Animal photos, Wikimedia Commons', PHOTOS.map(c => ({ what: c.what, who: `${c.author}, ${c.licence}`, src: c.source })))}
       {sec('Animal sounds, Wikimedia Commons', SOUNDS.map(c => ({ what: c.what, who: `${c.author}, ${c.licence}`, src: c.source })))}
       {sec('Money pictures', NOTES.map(n => ({ what: `${n.en}${n.side ? ` (${n.side})` : ''}`, who: `${n.author}, ${n.licence}`, src: n.source || undefined })))}
       {sec('Rhyme and poem videos, played from these YouTube channels', channels.map(c => ({ what: c, who: `${POEMS.filter(p => p.channel === c).length} videos` })))}

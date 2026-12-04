@@ -6,7 +6,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bear_growl.ogg"
  },
  {
-  "what": "bee (bee buzzing; 20 s clip)",
+  "what": "bee (bee buzzing)",
   "author": "Free Sounds Library User Spanac",
   "licence": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bee_buzzing_sound_(animal_noises).opus"
@@ -24,10 +24,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Cri_du_chameau.ogg"
  },
  {
-  "what": "cat (Siamese cat meow; very short)",
-  "author": "freemaster2",
-  "licence": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav"
+  "what": "cat (house cat meowing)",
+  "author": "Tobias Puderer",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_meows.ogg"
  },
  {
   "what": "cow (single moo, farm in Pitlochry)",
@@ -42,7 +42,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:House_crow,_Corvus_splendens.ogg"
  },
  {
-  "what": "deer (red deer stags calling (roaring); 47 s clip)",
+  "what": "deer (red deer stags calling (roaring))",
   "author": "British Library (digital collections)",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Red_Deer_(Cervus_elaphus)_(W1CDR0001424_BD3).ogg"
@@ -54,13 +54,13 @@
   "source": "https://commons.wikimedia.org/wiki/File:Barking_of_a_dog_2.ogg"
  },
  {
-  "what": "dolphin (dolphin whistles/clicks underwater; 44 s clip)",
+  "what": "dolphin (dolphin whistles/clicks underwater)",
   "author": "felix.blume (Freesound user)",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav"
  },
  {
-  "what": "donkey (donkey braying; 22 s clip, bray position not verified)",
+  "what": "donkey (donkey braying)",
   "author": "felix-blume",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:157763_felix-blume_a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav"
@@ -96,25 +96,25 @@
   "source": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_-_Greater_Flamingo_XC432217.mp3"
  },
  {
-  "what": "fox (red fox barks; 43 s clip)",
+  "what": "fox (red fox barks)",
   "author": "British Library (digital collections)",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(W1CDR0001529_BD12).ogg"
  },
  {
-  "what": "frog (marsh frog croaking; 23 s clip)",
-  "author": "Llivermore",
+  "what": "frog (single croak)",
+  "author": "MichaeltheFox8621",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Marsh_frog_(Pelophylax_ridibundus)_call.ogg"
+  "source": "https://commons.wikimedia.org/wiki/File:Single_Frog_Croak.oga"
  },
  {
-  "what": "goat (herd of goats bleating; long clip, trim with max_sec)",
+  "what": "goat (herd of goats bleating; long clip)",
   "author": "stephan",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Herd_of_goats_bleating.ogg"
  },
  {
-  "what": "grasshopper (common field grasshopper stridulation; 26 s clip)",
+  "what": "grasshopper (common field grasshopper stridulation)",
   "author": "Baudewijn Odé",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Chorthippus_brunneus_-_sound.oga"
@@ -126,10 +126,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hen_announcing_shes_lain_an_egg.ogg"
  },
  {
-  "what": "horse (horse neighing)",
-  "author": "Hü.",
-  "licence": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Wiehern.ogg"
+  "what": "horse (stallion whinny)",
+  "author": "Lemasson A, Remeuf K, Trabalon M, Cuir F, Hausberger M",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s004.oga"
  },
  {
   "what": "lion (captive male lion roaring)",
@@ -138,10 +138,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg"
  },
  {
-  "what": "monkey (howler monkey calls (Guatemala), from video)",
-  "author": "David O'Hara",
-  "licence": "CC BY 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Howler_monkey.ogg"
+  "what": "monkey (mantled howler monkey calls)",
+  "author": "recorded in Santa Rosa National Park, Costa Rica (author named on the source page)",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mantled_Howler_Monkey_(Alouatta_palliata)_(W_ALOUATTA_PALLIATA_R1_C2).ogg"
  },
  {
   "what": "owl (male tawny owl hooting)",
@@ -180,31 +180,31 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg"
  },
  {
-  "what": "squirrel (grey squirrel chattering call; 66 s clip)",
+  "what": "squirrel (grey squirrel chattering call)",
   "author": "British Library (digital collections)",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Grey_Squirrel_(Sciurus_carolinensis)_(W1CDR0001470_BD12).ogg"
  },
  {
-  "what": "swan (whooper swan calls; 27 s clip)",
+  "what": "swan (whooper swan calls)",
   "author": "British Library (digital collections)",
   "licence": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Whooper_Swan_(Cygnus_cygnus)_(W_CYGNUS_CYGNUS_R1_C6).ogg"
  },
  {
-  "what": "tiger (captive tiger growling/snarling, reverb; 65 s clip)",
+  "what": "tiger (captive tiger growling/snarling, reverb)",
   "author": "schots",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:439280_schots_angry-tiger.wav"
  },
  {
-  "what": "whale (humpback whale song (hydrophone); 93 s clip)",
+  "what": "whale (humpback whale song (hydrophone))",
   "author": "Garland E, Gedamke J, Rekdahl M, Noad M, Garrigue C, Gales N",
   "licence": "CC BY 2.5",
   "source": "https://commons.wikimedia.org/wiki/File:Humpback-Whale-Song-on-the-Southern-Ocean-Feeding-Grounds-Implications-for-Cultural-Transmission-pone.0079422.s003.oga"
  },
  {
-  "what": "wolf (wolf howls; 28 s clip)",
+  "what": "wolf (wolf howls)",
   "author": "U.S. Fish and Wildlife Service",
   "licence": "Public domain (PD-USGov-FWS)",
   "source": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg"

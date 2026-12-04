@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import Art from '../art'
 import { animalSound, playAnimal } from '../animalSounds'
+import { AnimalPic } from '../animalPhotos'
 import { say, sfx, type Lang } from '../audio'
 import { WORLD, type WorldItem } from '../data'
 import Noor from '../noor/Noor'
@@ -50,7 +50,7 @@ export default function Category() {
             {g.items.map((it, k) => (
               <button key={it.id} className="tile pop-in" style={{ animationDelay: `${Math.min(k, 16) * 25}ms` }}
                 onClick={() => { sfx('pop'); speak(it); bumpProgress(`world:${c.id}`); setOpen(it) }}>
-                <Art id={it.art} size={96} className="art" />
+                <AnimalPic id={it.id} art={it.art} size={104} className="art" style={{ width: '100%', height: 'auto', aspectRatio: '4 / 3' }} />
                 <BiLabel en={it.en} ur={it.ur} />
               </button>
             ))}
@@ -60,7 +60,7 @@ export default function Category() {
       {open && (
         <div className="overlay" onClick={() => setOpen(null)}>
           <div className="card center pop-in" style={{ gap: 6 }} onClick={e => e.stopPropagation()}>
-            <Art id={open.art} size={240} className="bob" />
+            <AnimalPic id={open.id} art={open.art} size={260} wide style={{ maxWidth: '100%', height: 'auto', aspectRatio: '4 / 3' }} />
             <BiLabel en={open.en} ur={open.ur} roman={open.roman} size={40} />
             {animalSound(open.id)
               ? <button className="btn mint" onClick={() => playAnimal(open.id)}><Icon.speaker /> Hear the {open.en}</button>

@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo } from 'react'
+import ScreenGuard from './ui/ScreenGuard'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { ART_IDS } from './art'
 import { playMusic, stopMusic, unlockAudio } from './audio'
@@ -72,6 +73,7 @@ function Guarded() {
   if (!profile && loc.pathname !== '/' && !loc.pathname.startsWith('/parents')) return <Navigate to="/" replace />
   if (overLimit && !loc.pathname.startsWith('/parents')) return <RestScreen />
   return (
+    <ScreenGuard place={loc.pathname}>
     <Suspense fallback={<Loading />}>
       <Routes>
         <Route path="/" element={<Welcome />} />
@@ -115,6 +117,7 @@ function Guarded() {
         <Route path="*" element={<Navigate to="/home" replace />} />
       </Routes>
     </Suspense>
+    </ScreenGuard>
   )
 }
 

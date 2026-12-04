@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import Art from '../art'
 import { animalSound, playAnimal } from '../animalSounds'
+import { AnimalPic } from '../animalPhotos'
 import { say, sayBi, type Lang } from '../audio'
 import { allItems, COLOURS, NUMBERS, PHONICS, QAIDA, sample, SHAPES, shuffle, WORLD } from '../data'
 import { useStore } from '../store'
@@ -79,7 +80,7 @@ export function FindGame() {
         answer: ans.id,
         prompt: () => ins('find', ans),
         promptView: <BiLabel en={`Find the ${ans.en}`} ur={`${ans.ur} تلاش کریں`} size={30} />,
-        choices: shuffle(ch).map(c => ({ id: c.id, view: <Art id={c.art} size={120} />, say: () => sayBi(c, settings.lang) })),
+        choices: shuffle(ch).map(c => ({ id: c.id, view: <AnimalPic id={c.id} art={c.art} size={120} />, say: () => sayBi(c, settings.lang) })),
       }
     }} />
   )
@@ -102,7 +103,7 @@ export function SoundsGame() {
         promptView: useReal
           ? <span style={{ fontSize: 30, fontWeight: 800 }}>Listen. Who makes this sound?</span>
           : <span style={{ fontSize: 34, fontWeight: 800 }}>Who says "{ans.sound_en}"?</span>,
-        choices: shuffle(ch).map(c => ({ id: c.id, view: <Art id={c.art} size={120} />, say: () => say([c.en, 'en']) })),
+        choices: shuffle(ch).map(c => ({ id: c.id, view: <AnimalPic id={c.id} art={c.art} size={120} />, say: () => say([c.en, 'en']) })),
       }
     }} />
   )
