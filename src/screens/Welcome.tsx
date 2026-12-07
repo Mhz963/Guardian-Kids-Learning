@@ -64,10 +64,13 @@ export default function Welcome() {
         {adding && <ProfileForm onDone={() => { setAdding(false); nav('/home') }} onCancel={state.profiles.length ? () => setAdding(false) : undefined} />}
         {editProfile && <ProfileForm key={editProfile.id} initial={editProfile} onDone={() => setEditing(null)} onCancel={() => setEditing(null)} />}
 
-        <button className="pill" style={{ marginTop: 10 }} onClick={() => setGate('parents')}>
-          <span style={{ width: 26 }}><Icon.lock /></span> Parents
-        </button>
-        <p style={{ margin: 0, opacity: .75, fontSize: 16 }}>Free, no ads, works offline. By Guardian Angel. <a href="#/privacy" style={{ color: 'inherit', fontWeight: 700 }}>Privacy</a></p>
+        <div className="row" style={{ marginTop: 10, justifyContent: 'center', gap: 10 }}>
+          <button className="pill" onClick={() => setGate('parents')}>
+            <span style={{ width: 26 }}><Icon.lock /></span> Parents
+          </button>
+          <button className="pill" onClick={() => nav('/privacy')}>Privacy policy <span className="ur" style={{ fontSize: 15 }}>رازداری</span></button>
+        </div>
+        <p style={{ margin: 0, opacity: .75, fontSize: 16 }}>Free, no ads, works offline. By Guardian Angel.</p>
       </main>
       {gate && (
         <ParentGate

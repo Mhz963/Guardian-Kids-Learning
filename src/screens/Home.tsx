@@ -189,6 +189,7 @@ export default function Home() {
             </div>
           </section>
         ))}
+        <p className="home-foot">Free, no ads, works offline. By Guardian Angel. <button onClick={() => nav('/privacy')}>Privacy policy</button></p>
       </main>
       {card === 'view' && profile && (
         <div className="overlay" onClick={() => setCard(null)} style={{ overflowY: 'auto', alignItems: 'flex-start', paddingTop: 20, paddingBottom: 20 }}>
@@ -229,6 +230,8 @@ export default function Home() {
         </div>
       )}
       <style>{`
+        .home-foot { text-align: center; margin: 18px 0 0; font-size: 15px; opacity: .8; }
+        .home-foot button { font: inherit; font-weight: 800; color: inherit; background: none; border: 0; padding: 4px; text-decoration: underline; cursor: pointer; }
         .home-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
         .home-me { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,.85); border-radius: 999px; padding-block: 4px; padding-inline: 4px 18px; box-shadow: var(--shadow); border: 3px solid var(--line); }
         .home-me-face { width: 50px; height: 50px; flex: none; border-radius: 50%; overflow: hidden; display: grid; place-items: center; border: 2px solid var(--line); }
