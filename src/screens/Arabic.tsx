@@ -93,7 +93,7 @@ export default function Arabic() {
       <div className="row" style={{ justifyContent: 'center', marginBottom: 14 }}>
         {([['letters', 'Arabic letters', 'عربی حروف'], ['qaida', 'Noorani Qaida', 'نورانی قاعدہ'], ['surahs', 'Surahs', 'سورتیں']] as const).map(([id, en, ur]) => (
           <button key={id} className={`pill ${tab === id ? 'on' : ''}`} onClick={() => { sfx('tap'); setTab(id); setLesson(null); sayBi({ en, ur }, settings.lang) }}>
-            {en} <span className="ur" style={{ fontSize: 15 }}>{ur}</span>
+            {settings.lang !== 'ur' && en} {settings.lang !== 'en' && <span className="ur" style={{ fontSize: settings.lang === 'ur' ? 19 : 15 }}>{ur}</span>}
           </button>
         ))}
       </div>

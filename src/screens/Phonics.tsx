@@ -20,7 +20,7 @@ export default function Phonics() {
               onClick={() => { sfx('pop'); say([p.letter, 'en']); nav(`/abc/${p.letter}`) }}>
               <span style={{ fontSize: 50, fontWeight: 800, lineHeight: 1 }}>{p.upper}{p.lower}</span>
               <Art id={p.words[0]?.art} size={52} />
-              {done && <span style={{ position: 'absolute', top: 6, right: 8, width: 26 }}><StarMini /></span>}
+              {done && <span style={{ position: 'absolute', top: 6, insetInlineEnd: 8, width: 26 }}><StarMini /></span>}
             </button>
           )
         })}

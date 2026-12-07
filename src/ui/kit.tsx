@@ -54,7 +54,7 @@ export function BiLabel({ en, ur, roman, mode, size = 22 }: { en?: string; ur?: 
   return (
     <span className="bilingual">
       {m !== 'ur' && en && <span style={{ fontSize: size, fontWeight: 800 }}>{en}</span>}
-      {m !== 'en' && ur && <span className="ur" style={{ fontSize: size * 0.82 }}>{ur}</span>}
+      {m !== 'en' && ur && <span className="ur" style={{ fontSize: size * (m === 'ur' ? 1.1 : 0.82) }}>{ur}</span>}
       {roman && m !== 'en' && <span style={{ fontSize: size * 0.6, opacity: 0.65 }}>{roman}</span>}
     </span>
   )

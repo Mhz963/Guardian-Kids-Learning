@@ -5,10 +5,10 @@ export const Icon = {
     <svg viewBox="0 0 32 32"><path {...S} d="M5 15 16 6l11 9" /><path {...S} fill="#FFD966" d="M8 13v13h6v-7h4v7h6V13" /></svg>
   ),
   back: () => (
-    <svg viewBox="0 0 32 32"><path {...S} strokeWidth={4} d="M19 7 10 16l9 9" /></svg>
+    <svg viewBox="0 0 32 32" className="dir-flip"><path {...S} strokeWidth={4} d="M19 7 10 16l9 9" /></svg>
   ),
   next: () => (
-    <svg viewBox="0 0 32 32"><path {...S} strokeWidth={4} d="M13 7l9 9-9 9" /></svg>
+    <svg viewBox="0 0 32 32" className="dir-flip"><path {...S} strokeWidth={4} d="M13 7l9 9-9 9" /></svg>
   ),
   speaker: () => (
     <svg viewBox="0 0 32 32"><path {...S} fill="#FFD966" d="M5 12h5l7-6v20l-7-6H5z" /><path {...S} d="M21 11c2 2.5 2 7.5 0 10M24.5 8c4 4.5 4 11.5 0 16" /></svg>

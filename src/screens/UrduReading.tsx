@@ -17,7 +17,7 @@ export default function UrduReading() {
       <div className="row" style={{ justifyContent: 'center', marginBottom: 14 }}>
         {([['words', 'Join the letters', 'حروف جوڑیں'], ['sentences', 'Read sentences', 'جملے پڑھیں']] as const).map(([id, en, ur]) => (
           <button key={id} className={`pill ${tab === id ? 'on' : ''}`} onClick={() => { sfx('tap'); setTab(id); sayBi({ en, ur }, settings.lang) }}>
-            {en} <span className="ur" style={{ fontSize: 15 }}>{ur}</span>
+            {settings.lang !== 'ur' && en} {settings.lang !== 'en' && <span className="ur" style={{ fontSize: settings.lang === 'ur' ? 19 : 15 }}>{ur}</span>}
           </button>
         ))}
       </div>

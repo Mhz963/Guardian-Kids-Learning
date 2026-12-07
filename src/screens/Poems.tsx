@@ -31,7 +31,7 @@ export default function Poems() {
               {p.lang === 'ur' && p.title_ur
                 ? <><span className="ur label" style={{ fontSize: 21, lineHeight: 1.7 }}>{p.title_ur}</span><span style={{ fontSize: 13, fontWeight: 700, opacity: .7 }}>{p.title_en}</span></>
                 : <span className="label" style={{ fontSize: 18 }}>{p.title_en}</span>}
-              {heard && <span style={{ position: 'absolute', top: 8, right: 10, fontSize: 13, fontWeight: 800, opacity: .7 }}>watched</span>}
+              {heard && <span style={{ position: 'absolute', top: 8, insetInlineEnd: 10, fontSize: 13, fontWeight: 800, opacity: .7 }}>watched</span>}
             </button>
           )
         })}

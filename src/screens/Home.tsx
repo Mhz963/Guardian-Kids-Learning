@@ -38,6 +38,7 @@ export const SECTIONS: Section[] = [
     { to: '/weather', en: 'Weather and Seasons', ur: 'موسم', art: 'umbrella' },
     { to: '/opposites', en: 'Opposites', ur: 'الٹ', art: 'seesaw' },
     { to: '/habits', en: 'Good Habits', ur: 'اچھی عادتیں', art: 'toothbrush' },
+    { to: '/life-skills', en: 'Life Skills', ur: 'روزمرہ کی مہارتیں', art: 'shoe' },
     { to: '/computers', en: 'Computers', ur: 'کمپیوٹر', art: 'it_laptop' },
   ] },
   { id: 'play', short: ['Play', 'کھیل'], en: 'Play and Create', ur: 'کھیلیں اور بنائیں', art: 'ball', tint: '#FFF1C7', deep: '#D9A400', areas: [

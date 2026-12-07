@@ -556,10 +556,11 @@
   "title_en": "Nani Teri Morni Ko Mor Le Gaye",
   "art": "peacock",
   "color": "#FFE7A8",
-  "video_id": "GOdU6UkxxiY",
-  "channel": "Saregama Music",
-  "video_title": "Nani Teri Morni Ko with lyrics | नानी तेरी मौणी को के बोल | Ranu Mukherjee | Masoom | HD Song",
-  "title_ur": "نانی تیری مورنی کو مور لے گئے"
+  "video_id": "yrynT4T55Xc",
+  "channel": "Jingle Toons",
+  "video_title": "Hindi : Nani Teri Morni Ko Mor Le Gaye (नानी तेरी मोरनी)",
+  "title_ur": "نانی تیری مورنی کو مور لے گئے",
+  "embed": false
  },
  {
   "id": "ur_02_machhli_jal_ki_rani_hai",
@@ -580,10 +581,11 @@
   "title_en": "Lakdi Ki Kathi",
   "art": "horse",
   "color": "#F5C3E0",
-  "video_id": "wSs2n5abdmg",
-  "channel": "Shemaroo Filmi Gaane",
-  "video_title": "Lakdi Ki Kaathi - \"लकड़ी की काठी काठी पे घोडा\" | Masoom | Childrens Songs | Popular Kids HD Songs",
-  "title_ur": "لکڑی کی کاٹھی"
+  "video_id": "3bLfzgZ-wO8",
+  "channel": "Jingle Toons",
+  "video_title": "लकड़ी की काठी | Lakdi ki kathi | Popular Hindi Children Songs | Animated Songs by JingleToons",
+  "title_ur": "لکڑی کی کاٹھی",
+  "embed": false
  },
  {
   "id": "ur_04_chanda_mama_door_ke",
@@ -592,22 +594,34 @@
   "title_en": "Chanda Mama Door Ke",
   "art": "moon",
   "color": "#BFE8C8",
-  "video_id": "cVpY5tiTRtw",
-  "channel": "Asha Bhosle - Topic",
-  "video_title": "Chanda Mama Door Ke (From \"Vachan\")",
+  "video_id": "1_ACMSvlZy4",
+  "channel": "Riya Tiny Tunes",
+  "video_title": "Chanda Mama Door Ke | चंदा मामा दूर के | Hindi Nursery Rhymes | Popular Kids Songs",
   "title_ur": "چندا ماما دور کے"
  },
  {
   "id": "ur_05_aloo_miyan_aloo_miyan",
   "n": 5,
   "lang": "ur",
-  "title_en": "Aloo Miyan Aloo Miyan",
+  "title_en": "Aloo Kachaloo Beta",
   "art": "potato",
   "color": "#D9CCF5",
-  "video_id": "LKK2Qlr8ozY",
-  "channel": "Ladoo Kids Hindi Nursery Rhymes",
-  "video_title": "Aloo Mian Aloo Mian Kahan Gaye The | Ladoo Kids Rhymes | Aloo Kachaloo Bete Kahan Gaye The",
-  "title_ur": "آلو میاں آلو میاں"
+  "video_id": "uqpvOIQ11cw",
+  "channel": "BabyToon India",
+  "video_title": "Aloo Kachaloo Beta Kahan Gaye The | आलू कचालू | Hindi Rhymes for Kids | BabyToon India",
+  "title_ur": "آلو کچالو بیٹا"
+ },
+ {
+  "id": "ur_50_main_tota_hare_rang_ka",
+  "n": 50,
+  "lang": "ur",
+  "title_en": "Main Tota Hare Rang Ka",
+  "art": "parrot",
+  "color": "#BFE8C8",
+  "video_id": "tHpfTeAvwAc",
+  "channel": "Kids Channel India - Hindi Rhymes and Baby Songs",
+  "video_title": "Main Total Main Tota Hare Rang Ka + More Hindi Rhymes | Top 10 Hindi Poems Collection",
+  "title_ur": "میں توتا ہرے رنگ کا"
  },
  {
   "id": "ur_06_titli_udi_ud_na_saki",

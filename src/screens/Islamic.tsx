@@ -25,7 +25,7 @@ export default function Islamic() {
   return (
     <Page title="My Deen" titleUr="میرا دین" bg="desert" back="/home">
       <div className="row" style={{ justifyContent: 'center', marginBottom: 16 }}>
-        {TABS.map(t => <button key={t.id} className={`pill ${tab === t.id ? 'on' : ''}`} onClick={() => { sfx('tap'); setTab(t.id); setMcat(null) }}>{t.en} <span className="ur" style={{ fontSize: 15 }}>{t.ur}</span></button>)}
+        {TABS.map(t => <button key={t.id} className={`pill ${tab === t.id ? 'on' : ''}`} onClick={() => { sfx('tap'); setTab(t.id); setMcat(null) }}>{settings.lang !== 'ur' && t.en} {settings.lang !== 'en' && <span className="ur" style={{ fontSize: settings.lang === 'ur' ? 19 : 15 }}>{t.ur}</span>}</button>)}
       </div>
 
       {(tab === 'duas' || tab === 'kalimas') && (tab === 'duas'
@@ -41,7 +41,7 @@ export default function Islamic() {
               onClick={() => { sfx('pop'); bumpProgress(`dua:${d.id}`); setOpen({ d, rec: tab === 'kalimas' ? keys.kalima(k) : keys.dua(d.id) }); sayBi({ en: d.title_en, ur: d.title_ur }, settings.lang) }}>
               {d.art && <Art id={d.art} size={80} />}
               <BiLabel en={d.title_en} ur={d.title_ur} size={21} />
-              {d.quran && <span style={{ position: 'absolute', top: 8, right: 8, width: 26, height: 26, display: 'grid', opacity: .8 }} aria-label="Has a recitation"><Icon.speaker /></span>}
+              {d.quran && <span style={{ position: 'absolute', top: 8, insetInlineEnd: 8, width: 26, height: 26, display: 'grid', opacity: .8 }} aria-label="Has a recitation"><Icon.speaker /></span>}
             </button>
           ))}
         </div>

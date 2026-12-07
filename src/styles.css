@@ -183,6 +183,8 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
   .tile .label { font-size: 19px; }
   .round-btn { width: 54px; height: 54px; }
   .topbar-title { font-size: 21px; }
+  .topbar-title .ur { font-size: 16px; line-height: 1.7; }
+  .topbar-title > span.ur { padding: 0 8px; }
 }
 
 /* ---------- Story and poem animations ---------- */
@@ -220,7 +222,7 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
 @keyframes enter-drop { from { transform: translateY(-50vh); opacity: 0 } to { transform: none; opacity: 1 } }
 @keyframes enter-zoom { from { transform: scale(0); opacity: 0 } to { transform: none; opacity: 1 } }
 
-.zzz { position: absolute; right: -6%; top: -4%; font-weight: 800; color: #5B6B9A; font-size: 26px; animation: zzz 2.4s ease-in infinite; }
+.zzz { position: absolute; inset-inline-end: -6%; top: -4%; font-weight: 800; color: #5B6B9A; font-size: 26px; animation: zzz 2.4s ease-in infinite; }
 @keyframes zzz { 0% { opacity: 0; transform: translate(0, 10px) scale(.6) } 30% { opacity: 1 } 100% { opacity: 0; transform: translate(18px, -30px) scale(1.2) } }
 .sparkle { position: absolute; width: 14px; height: 14px; pointer-events: none; animation: sparkle 2.8s ease-in-out infinite; }
 @keyframes sparkle { 0%,100% { opacity: 0; transform: scale(.3) rotate(0) } 50% { opacity: 1; transform: scale(1) rotate(90deg) } }
@@ -239,3 +241,111 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
 
 /* Real animal photos: rounded, framed like the rest of the app */
 .animal-photo { display: block; object-fit: cover; border-radius: 20px; border: 3px solid var(--line); background: #EEF1F7; box-shadow: 0 4px 0 rgba(27,42,74,.12); }
+
+/* ---------- Life Skills ---------- */
+.life-stage { width: 100%; max-width: 640px; height: auto; background: #fff; border: 4px solid #2B3550; border-radius: 24px; touch-action: none; user-select: none; -webkit-user-select: none; display: block; }
+.life-stage.wide { max-width: 880px; }
+.life-stage.tall { max-width: 460px; }
+.life-glow { animation: life-glow 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes life-glow { 0%, 100% { transform: scale(.8); opacity: .25 } 50% { transform: scale(1.15); opacity: .5 } }
+.ride-controls .btn { min-width: 120px; min-height: 64px; touch-action: none; user-select: none; -webkit-user-select: none; }
+.btn.ride-go { background: #3FA968; color: #fff; }
+.btn.ride-stop { background: #E8705F; color: #fff; }
+.life-done { position: absolute; top: 8px; inset-inline-end: 10px; width: 34px; height: 34px; border-radius: 50%; background: #3FA968; color: #fff; font-weight: 900; font-size: 20px; display: grid; place-items: center; border: 3px solid #2B3550; pointer-events: none; }
+@media (max-width: 560px) {
+  .ride-controls { flex-wrap: nowrap; gap: 8px !important; }
+  .ride-controls .btn { min-width: 0; flex: 1 1 0; padding-inline: 8px; }
+}
+
+/* ---------- Urdu mode: right to left ---------- */
+[dir=rtl] .dir-flip { transform: scaleX(-1); }
+[dir=rtl] .topbar-title, [dir=rtl] .card, [dir=rtl] .tile { text-align: center; }
+/* mixed English and Urdu labels: each piece of text keeps its own direction (so "What time is it?" stays correct) */
+[dir=rtl] span, [dir=rtl] button, [dir=rtl] p, [dir=rtl] b, [dir=rtl] h1, [dir=rtl] h2, [dir=rtl] h3, [dir=rtl] label { unicode-bidi: plaintext; }
+
+/* ---------- Driving simulator ---------- */
+.drive { display: grid; gap: 10px; width: 100%; max-width: 1100px; margin: 0 auto; }
+.drive-guide { padding: 10px 16px; text-align: center; }
+.drive-step { font-weight: 900; font-size: 14px; opacity: .7; }
+.drive-tip { margin-top: 4px; padding: 4px 10px; border-radius: 12px; background: #FFF4D6; display: inline-block; }
+.drive-main { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: start; }
+.drive-side { display: grid; gap: 10px; align-content: start; }
+.drive-view { position: relative; }
+.drive-road { height: min(66vh, 600px); width: auto; aspect-ratio: 360 / 520; display: block; border: 4px solid #2B3550; border-radius: 22px; background: #BFE8A8; touch-action: none; }
+.drive-over { text-align: center; display: grid; gap: 10px; margin-top: 4px; }
+.drive-race-bar { position: absolute; left: 14px; right: 14px; top: 10px; height: 10px; border-radius: 6px; background: #ffffffaa; border: 2px solid #2B3550; overflow: hidden; }
+.drive-race-bar span { display: block; height: 100%; background: #3FA968; }
+.dash { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 14px; background: #2B3550; color: #fff; border-radius: 20px; padding: 12px; }
+.dash .bilingual, .dash .bilingual span { color: #fff; }
+.dash-speed { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.dash-speed b { font-size: 44px; line-height: 1; font-variant-numeric: tabular-nums; }
+.dash-rpm-bar { height: 14px; border-radius: 8px; background: #ffffff22; overflow: hidden; }
+.dash-rpm-bar span { display: block; height: 100%; transition: width .08s; }
+.dash-gear { display: flex; align-items: center; gap: 10px; }
+.dash-gear b { font-size: 40px; width: 64px; height: 56px; border-radius: 12px; background: #ffffff1a; display: grid; place-items: center; }
+.dash-gear.n b { color: #3FD27A; }
+.dash-lights { display: flex; gap: 6px; flex-wrap: wrap; grid-column: 1 / -1; }
+.dash-balance { grid-column: 2 / -1; }
+.dash-lights i { font-style: normal; font-weight: 900; font-size: 12px; padding: 2px 7px; border-radius: 8px; background: #ffffff14; color: #ffffff55; }
+.dash-lights i.on.amber { background: #FFB020; color: #2B3550; }
+.dash-lights i.on.green { background: #3FD27A; color: #2B3550; }
+.dash-lights i.on.red { background: #E8705F; color: #fff; }
+.dash-balance-bar { position: relative; height: 22px; border-radius: 12px; background: linear-gradient(90deg, #E8705F55, #3FA96855 40%, #3FA96855 60%, #E8705F55); }
+.dash-balance-bar span { position: absolute; top: 2px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; border: 2px solid #fff; }
+.drive-controls { display: grid; gap: 10px; }
+.dgroup { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: stretch; }
+.drive-row { align-items: center; }
+.dbtn { min-height: 52px; min-width: 64px; padding: 6px 12px; border-radius: 16px; border: 3px solid #2B3550; background: #fff; font-weight: 900; font-size: 18px; box-shadow: 0 4px 0 #2B3550; touch-action: none; user-select: none; -webkit-user-select: none; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer; }
+.dbtn small { font-size: 11px; opacity: .7; }
+.dbtn.on { background: #FFD966; }
+.dbtn.down, .dbtn:active { transform: translateY(3px); box-shadow: 0 1px 0 #2B3550; }
+.dbtn.hl, .dpair.hl, .dsteer.hl, .clutch.hl { animation: dhl 1s ease-in-out infinite; }
+@keyframes dhl { 0%, 100% { box-shadow: 0 0 0 0 #3FA968aa, 0 4px 0 #2B3550; } 50% { box-shadow: 0 0 0 8px #3FA96844, 0 4px 0 #2B3550; } }
+.dpair, .dsteer { display: inline-flex; align-items: center; gap: 6px; border-radius: 18px; padding: 2px 4px; }
+.dbtn.steer { min-width: 70px; min-height: 70px; font-size: 30px; }
+.hgate { display: grid; grid-template-columns: repeat(3, 46px); grid-template-rows: 44px 30px 44px; gap: 4px; padding: 6px; border-radius: 16px; background: #2B355014; }
+.hgate .g { min-width: 0; min-height: 0; padding: 0; font-size: 18px; }
+.hgate .g0 { grid-area: 1 / 1; } .hgate .g1 { grid-area: 1 / 2; } .hgate .g2 { grid-area: 1 / 3; }
+.hgate .g3 { grid-area: 3 / 1; } .hgate .g4 { grid-area: 3 / 2; } .hgate .g5 { grid-area: 3 / 3; }
+.hgate .gn { grid-area: 2 / 1 / 3 / 4; font-size: 14px; }
+.prnd, .bgear { display: flex; flex-direction: column; gap: 4px; }
+.prnd .g { min-height: 38px; font-size: 18px; }
+.bgear .dbtn { min-height: 42px; font-size: 14px; flex-direction: row; gap: 6px; }
+.dpedals { display: flex; gap: 8px; align-items: stretch; }
+.dbtn.brake { background: #E8705F; color: #fff; min-width: 86px; min-height: 86px; }
+.dbtn.accel { background: #3FA968; color: #fff; min-width: 96px; min-height: 96px; }
+.dbtn.brake .bilingual span, .dbtn.accel .bilingual span { color: #fff; }
+.dbtn.lever { background: #C7B3F5; min-width: 80px; }
+.dbtn.pedal { background: #C9E4F6; min-width: 86px; min-height: 86px; }
+.clutch { display: grid; justify-items: center; gap: 2px; border-radius: 16px; padding: 2px; }
+.clutch small { font-size: 11px; font-weight: 800; opacity: .7; }
+.clutch-track { position: relative; width: 58px; height: 130px; border-radius: 16px; border: 3px solid #2B3550; background: #EEF2F7; touch-action: none; cursor: ns-resize; }
+.clutch-bite { position: absolute; left: 4px; right: 4px; top: 38%; height: 18%; border-radius: 6px; background: #3FA96855; }
+.clutch-knob { position: absolute; left: 4px; right: 4px; height: 36px; border-radius: 10px; background: #FFD966; border: 3px solid #2B3550; pointer-events: none; }
+.road-hud { display: none; }
+.drive-keys { font-size: 13px; opacity: .65; text-align: center; margin: 0; }
+@media (hover: none) { .drive-keys { display: none; } }
+@media (max-width: 760px) {
+  .drive-main { grid-template-columns: 1fr; }
+  /* on a phone the road stays pinned at the top while the controls scroll up under it */
+  .drive-view { justify-self: center; position: sticky; top: 74px; z-index: 5; }
+  .drive-road { height: 24vh; }
+  .road-hud { display: inline; }
+  .clutch-track { height: 92px; }
+  .dash { grid-template-columns: auto 1fr auto; align-items: center; padding: 8px 10px; }
+  .dash-lights { grid-column: 1 / -1; }
+  .dash-speed b { font-size: 32px; }
+  .dash-gear b { font-size: 28px; width: 46px; height: 42px; }
+  .dbtn { min-height: 46px; min-width: 54px; font-size: 15px; padding: 4px 8px; }
+  .dbtn.steer { min-width: 58px; min-height: 58px; }
+  .dbtn.brake, .dbtn.pedal { min-width: 70px; min-height: 70px; }
+  .dbtn.accel { min-width: 76px; min-height: 76px; }
+}
+/* the Life Skills activity page: Watch, Learn, Drive, Race */
+.life-tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 12px; }
+.life-tabs .pill b { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #2B3550; color: #fff; font-size: 13px; margin-inline-end: 6px; }
+.life-video { width: 100%; max-width: 820px; margin: 0 auto; display: grid; gap: 10px; }
+.life-video .frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; border: 4px solid #2B3550; background: #000; }
+.life-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.life-group { margin: 6px 0 18px; }
+.life-group h2 { margin: 0 0 10px; font-size: 22px; text-align: start; }

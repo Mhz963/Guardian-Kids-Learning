@@ -1,0 +1,976 @@
+{
+  "title": {
+    "en": "Life Skills",
+    "ur": "روزمرہ کی مہارتیں"
+  },
+  "activities": [
+    {
+      "id": "shoelace",
+      "art": "shoe",
+      "color": "#FFD9A8",
+      "en": "Tie your shoelaces",
+      "ur": "جوتے کے تسمے باندھیں",
+      "video": {
+        "yt": "q44kByZmKDs",
+        "en": "How to tie your shoes",
+        "ur": "جوتوں کے تسمے باندھنے کا طریقہ"
+      }
+    },
+    {
+      "id": "tie",
+      "art": "necktie",
+      "color": "#FFC9C2",
+      "en": "Tie a necktie",
+      "ur": "ٹائی باندھیں",
+      "video": {
+        "yt": "thGMPoX29Vs",
+        "en": "How to tie a tie, the Windsor knot",
+        "ur": "ٹائی باندھنے کا طریقہ، ونڈسر گرہ",
+        "note": {
+          "en": "The video shows the Windsor knot. The practice here teaches a simpler knot that is easier to start with",
+          "ur": "ویڈیو میں ونڈسر گرہ دکھائی گئی ہے، یہاں کی مشق میں ایک آسان گرہ سکھائی گئی ہے"
+        }
+      }
+    },
+    {
+      "id": "cross",
+      "art": "road_cross",
+      "color": "#BFE8C8",
+      "en": "Cross the road",
+      "ur": "سڑک پار کریں"
+    },
+    {
+      "id": "cycle",
+      "art": "bicycle",
+      "color": "#C9E4F6",
+      "en": "Ride a bicycle",
+      "ur": "سائیکل چلائیں",
+      "video": {
+        "yt": "VsuShNWghXk",
+        "en": "How to ride a bicycle",
+        "ur": "سائیکل چلانے کا طریقہ"
+      }
+    },
+    {
+      "id": "motorbike",
+      "art": "motorbike",
+      "color": "#D9CCF5",
+      "en": "Ride a motorbike",
+      "ur": "موٹر سائیکل چلائیں",
+      "video": {
+        "yt": "Rj0C8IfwX9o",
+        "en": "How to ride a 70cc bike, in Urdu",
+        "ur": "ستر سی سی موٹر سائیکل چلانے کا طریقہ، اردو میں"
+      }
+    },
+    {
+      "id": "car_manual",
+      "art": "car",
+      "color": "#FFE7A8",
+      "en": "Drive a manual car",
+      "ur": "مینوئل گاڑی چلائیں",
+      "video": {
+        "yt": "phBsG-3RC14",
+        "en": "How to drive a manual car",
+        "ur": "مینوئل گاڑی چلانے کا طریقہ",
+        "note": {
+          "en": "This video is from a country where cars drive on the right. In Pakistan we keep to the left",
+          "ur": "یہ ویڈیو ایسے ملک کی ہے جہاں گاڑیاں دائیں طرف چلتی ہیں، پاکستان میں ہم بائیں طرف چلتے ہیں"
+        }
+      }
+    },
+    {
+      "id": "car_auto",
+      "art": "car_auto",
+      "color": "#FFE0B3",
+      "en": "Drive an automatic car",
+      "ur": "آٹومیٹک گاڑی چلائیں",
+      "video": {
+        "yt": "3aiAxE53yhA",
+        "en": "How to drive an automatic car",
+        "ur": "آٹومیٹک گاڑی چلانے کا طریقہ",
+        "note": {
+          "en": "This video is from a country where cars drive on the right. In Pakistan we keep to the left",
+          "ur": "یہ ویڈیو ایسے ملک کی ہے جہاں گاڑیاں دائیں طرف چلتی ہیں، پاکستان میں ہم بائیں طرف چلتے ہیں"
+        }
+      }
+    },
+    {
+      "id": "swim",
+      "art": "swim",
+      "color": "#BFE3F7",
+      "en": "Learn to swim",
+      "ur": "تیرنا سیکھیں",
+      "video": {
+        "yt": "FCYA8AgyuDg",
+        "en": "How to swim",
+        "ur": "تیرنے کا طریقہ"
+      }
+    }
+  ],
+  "hint": {
+    "en": "Drag the shining dot along the dotted line",
+    "ur": "چمکتے نقطے کو نقطوں والی لکیر پر کھینچیں"
+  },
+  "shoelace": {
+    "steps": [
+      {
+        "en": "Cross the laces to make an X",
+        "ur": "تسموں کو ایک دوسرے کے اوپر سے گزار کر کراس بنائیں"
+      },
+      {
+        "en": "Tuck the blue lace under, and pull both laces tight",
+        "ur": "نیلا تسمہ نیچے سے نکالیں، اور دونوں تسمے کس کر کھینچیں"
+      },
+      {
+        "en": "Make a loop with the blue lace, like a bunny ear",
+        "ur": "نیلے تسمے سے خرگوش کے کان جیسا چھلا بنائیں"
+      },
+      {
+        "en": "Make a loop with the orange lace too",
+        "ur": "نارنجی تسمے سے بھی چھلا بنائیں"
+      },
+      {
+        "en": "Cross the orange loop over the blue loop",
+        "ur": "نارنجی چھلے کو نیلے چھلے کے اوپر سے گزاریں"
+      },
+      {
+        "en": "Push the orange loop down through the hole",
+        "ur": "نارنجی چھلے کو نیچے سوراخ میں سے نکالیں"
+      },
+      {
+        "en": "Pull both loops tight to make a bow",
+        "ur": "دونوں چھلوں کو کس کر کھینچیں، تاکہ بو بن جائے"
+      }
+    ],
+    "done": {
+      "en": "Well done, you tied your shoelaces",
+      "ur": "شاباش، آپ نے تسمے باندھ لیے"
+    }
+  },
+  "tie": {
+    "steps": [
+      {
+        "en": "Cross the wide end over the thin end",
+        "ur": "چوڑا سرا پتلے سرے کے اوپر سے گزاریں"
+      },
+      {
+        "en": "Take the wide end round the back",
+        "ur": "چوڑا سرا پیچھے کی طرف سے گھمائیں"
+      },
+      {
+        "en": "Bring it across the front again",
+        "ur": "اسے دوبارہ آگے کی طرف سے گزاریں"
+      },
+      {
+        "en": "Push it up through the loop at your neck",
+        "ur": "اسے گلے والے چھلے میں سے اوپر نکالیں"
+      },
+      {
+        "en": "Bring it down through the knot at the front",
+        "ur": "اسے آگے والی گرہ میں سے نیچے لائیں"
+      },
+      {
+        "en": "Slide the knot up to your collar",
+        "ur": "گرہ کو کالر تک اوپر سرکائیں"
+      }
+    ],
+    "done": {
+      "en": "Well done, your tie looks smart",
+      "ur": "شاباش، آپ کی ٹائی بہت اچھی لگ رہی ہے"
+    }
+  },
+  "cross": {
+    "hand": {
+      "en": "Hold a grown-up's hand. Tap their hand",
+      "ur": "کسی بڑے کا ہاتھ پکڑیں، ان کے ہاتھ کو چھوئیں"
+    },
+    "edge": {
+      "en": "Walk to the edge of the pavement, and stop",
+      "ur": "فٹ پاتھ کے کنارے تک چلیں، اور رک جائیں"
+    },
+    "look_right": {
+      "en": "Look right",
+      "ur": "دائیں طرف دیکھیں"
+    },
+    "look_left": {
+      "en": "Now look left",
+      "ur": "اب بائیں طرف دیکھیں"
+    },
+    "look_right_again": {
+      "en": "Look right again",
+      "ur": "دوبارہ دائیں طرف دیکھیں"
+    },
+    "walk": {
+      "en": "When no cars are coming, tap Walk",
+      "ur": "جب کوئی گاڑی نہ آ رہی ہو، تو چلیں کا بٹن دبائیں"
+    },
+    "car_coming": {
+      "en": "Wait, a car is coming",
+      "ur": "رکیں، گاڑی آ رہی ہے"
+    },
+    "keep_looking": {
+      "en": "Keep looking and listening as you cross",
+      "ur": "سڑک پار کرتے ہوئے دیکھتے اور سنتے رہیں"
+    },
+    "done": {
+      "en": "Well done, you crossed the road safely",
+      "ur": "شاباش، آپ نے بحفاظت سڑک پار کر لی"
+    },
+    "btn_right": {
+      "en": "Look right",
+      "ur": "دائیں دیکھیں"
+    },
+    "btn_left": {
+      "en": "Look left",
+      "ur": "بائیں دیکھیں"
+    },
+    "btn_walk": {
+      "en": "Walk",
+      "ur": "چلیں"
+    }
+  },
+  "groups": [
+    {
+      "id": "dress",
+      "en": "Getting ready",
+      "ur": "تیار ہونا",
+      "items": [
+        "shoelace",
+        "tie"
+      ]
+    },
+    {
+      "id": "road",
+      "en": "On the road",
+      "ur": "سڑک پر",
+      "items": [
+        "cross",
+        "cycle",
+        "motorbike",
+        "car_manual",
+        "car_auto"
+      ]
+    },
+    {
+      "id": "water",
+      "en": "In the water",
+      "ur": "پانی میں",
+      "items": [
+        "swim"
+      ]
+    }
+  ],
+  "tabs": {
+    "watch": {
+      "en": "Watch",
+      "ur": "دیکھیں"
+    },
+    "learn": {
+      "en": "Learn step by step",
+      "ur": "قدم بہ قدم سیکھیں"
+    },
+    "practise": {
+      "en": "Practise",
+      "ur": "مشق کریں"
+    },
+    "drive": {
+      "en": "Drive to school",
+      "ur": "اسکول تک جائیں"
+    },
+    "race": {
+      "en": "Race",
+      "ur": "ریس"
+    }
+  },
+  "video_offline": {
+    "en": "Videos need the internet. Ask a grown-up to connect",
+    "ur": "ویڈیو کے لیے انٹرنیٹ چاہیے، کسی بڑے سے کہیں کہ انٹرنیٹ لگا دیں"
+  },
+  "safety_note": {
+    "en": "Practise here first. Real riding and driving is only with a grown-up, and when you are old enough",
+    "ur": "پہلے یہاں مشق کریں، اصل میں سواری اور ڈرائیونگ صرف کسی بڑے کے ساتھ اور مناسب عمر میں کریں"
+  },
+  "drive": {
+    "vehicles": {
+      "bike70": {
+        "en": "70cc bike",
+        "ur": "ستر سی سی"
+      },
+      "bike125": {
+        "en": "125cc bike",
+        "ur": "ایک سو پچیس سی سی"
+      }
+    },
+    "lessons": {
+      "cycle": [
+        {
+          "id": "helmet",
+          "en": "Put on your helmet. Tap the helmet button",
+          "ur": "ہیلمٹ پہنیں، ہیلمٹ کا بٹن دبائیں"
+        },
+        {
+          "id": "brake_check",
+          "en": "Squeeze the brakes to check they work. Hold the brake",
+          "ur": "بریک دبا کر دیکھیں کہ ٹھیک کام کر رہی ہیں، بریک دبائے رکھیں"
+        },
+        {
+          "id": "push_off",
+          "en": "Push the pedals, left then right, again and again, to start moving",
+          "ur": "پیڈل چلائیں، بایاں پھر دایاں، بار بار، تاکہ سائیکل چل پڑے"
+        },
+        {
+          "id": "balance",
+          "en": "Keep your balance. If the cycle leans to one side, turn the handle a little the same way",
+          "ur": "توازن رکھیں، اگر سائیکل ایک طرف جھکے تو ہینڈل تھوڑا سا اسی طرف موڑیں"
+        },
+        {
+          "id": "keep_left",
+          "en": "Ride on the left side of the road, near the edge",
+          "ur": "سڑک کے بائیں طرف، کنارے کے قریب چلائیں"
+        },
+        {
+          "id": "bell",
+          "en": "Ring your bell so people know you are coming",
+          "ur": "گھنٹی بجائیں تاکہ لوگوں کو پتا چلے کہ آپ آ رہے ہیں"
+        },
+        {
+          "id": "stop",
+          "en": "Stop pedalling, squeeze the brakes gently, and stop",
+          "ur": "پیڈل روکیں، آہستہ سے بریک دبائیں، اور رک جائیں"
+        },
+        {
+          "id": "foot",
+          "en": "Put one foot down on the ground",
+          "ur": "ایک پاؤں زمین پر رکھیں"
+        }
+      ],
+      "bike70": [
+        {
+          "id": "helmet",
+          "en": "Put on your helmet and fasten the strap",
+          "ur": "ہیلمٹ پہنیں اور اس کی پٹی باندھیں"
+        },
+        {
+          "id": "key",
+          "en": "Turn the key to ON",
+          "ur": "چابی گھما کر آن کریں"
+        },
+        {
+          "id": "neutral",
+          "en": "See the green N light. The bike is in neutral, so it is safe to start",
+          "ur": "سبز این کی بتی دیکھیں، موٹر سائیکل نیوٹرل میں ہے، اس لیے اسٹارٹ کرنا محفوظ ہے"
+        },
+        {
+          "id": "kick",
+          "en": "Kick start the engine. Tap Kick",
+          "ur": "کک مار کر انجن اسٹارٹ کریں، کک کا بٹن دبائیں"
+        },
+        {
+          "id": "gear1",
+          "en": "Close the throttle, and press the gear pedal down once, for first gear",
+          "ur": "ریس بند رکھیں، اور گیئر پیڈل ایک بار نیچے دبائیں، پہلا گیئر"
+        },
+        {
+          "id": "go",
+          "en": "Slowly twist the throttle to move off",
+          "ur": "آہستہ آہستہ ریس دیں تاکہ موٹر سائیکل چل پڑے"
+        },
+        {
+          "id": "gear2",
+          "en": "Let go of the throttle, and press the gear pedal down again, for second gear",
+          "ur": "ریس چھوڑیں، اور گیئر پیڈل دوبارہ نیچے دبائیں، دوسرا گیئر"
+        },
+        {
+          "id": "gear3",
+          "en": "Speed up a little, then change to third gear the same way",
+          "ur": "تھوڑی رفتار بڑھائیں، پھر اسی طرح تیسرا گیئر لگائیں"
+        },
+        {
+          "id": "keep_left",
+          "en": "Ride on the left side of the road",
+          "ur": "سڑک کے بائیں طرف چلائیں"
+        },
+        {
+          "id": "indicator",
+          "en": "Before you turn, show the indicator",
+          "ur": "مڑنے سے پہلے اشارہ دیں"
+        },
+        {
+          "id": "slow",
+          "en": "Close the throttle, and use both brakes to slow down",
+          "ur": "ریس بند کریں، اور دونوں بریکیں لگا کر رفتار کم کریں"
+        },
+        {
+          "id": "down",
+          "en": "Change down to first: press the back of the gear pedal with your heel",
+          "ur": "پہلے گیئر پر آئیں، گیئر پیڈل کا پچھلا حصہ ایڑی سے دبائیں"
+        },
+        {
+          "id": "stop_n",
+          "en": "Stop, and press the heel once more for neutral",
+          "ur": "رک جائیں، اور نیوٹرل کے لیے ایڑی سے ایک بار اور دبائیں"
+        },
+        {
+          "id": "off",
+          "en": "Turn the key off",
+          "ur": "چابی گھما کر بند کریں"
+        }
+      ],
+      "bike125": [
+        {
+          "id": "helmet",
+          "en": "Put on your helmet and fasten the strap",
+          "ur": "ہیلمٹ پہنیں اور اس کی پٹی باندھیں"
+        },
+        {
+          "id": "key",
+          "en": "Turn the key to ON",
+          "ur": "چابی گھما کر آن کریں"
+        },
+        {
+          "id": "neutral",
+          "en": "See the green N light. The bike is in neutral, so it is safe to start",
+          "ur": "سبز این کی بتی دیکھیں، موٹر سائیکل نیوٹرل میں ہے، اس لیے اسٹارٹ کرنا محفوظ ہے"
+        },
+        {
+          "id": "kick",
+          "en": "Kick start the engine. Tap Kick",
+          "ur": "کک مار کر انجن اسٹارٹ کریں، کک کا بٹن دبائیں"
+        },
+        {
+          "id": "gear1",
+          "en": "Pull the clutch lever and hold it. Press the gear pedal down, for first gear",
+          "ur": "کلچ دبا کر پکڑے رکھیں، اور گیئر پیڈل نیچے دبائیں، پہلا گیئر"
+        },
+        {
+          "id": "go",
+          "en": "Twist the throttle a little, and slowly let go of the clutch",
+          "ur": "تھوڑی سی ریس دیں، اور آہستہ آہستہ کلچ چھوڑیں"
+        },
+        {
+          "id": "gear2",
+          "en": "Close the throttle, pull the clutch, and lift the gear pedal up, for second gear. Then let go of the clutch",
+          "ur": "ریس بند کریں، کلچ دبائیں، اور گیئر پیڈل اوپر اٹھائیں، دوسرا گیئر، پھر کلچ چھوڑ دیں"
+        },
+        {
+          "id": "gear3",
+          "en": "Speed up a little, then change up to third gear the same way",
+          "ur": "تھوڑی رفتار بڑھائیں، پھر اسی طرح تیسرا گیئر لگائیں"
+        },
+        {
+          "id": "keep_left",
+          "en": "Ride on the left side of the road",
+          "ur": "سڑک کے بائیں طرف چلائیں"
+        },
+        {
+          "id": "indicator",
+          "en": "Before you turn, show the indicator",
+          "ur": "مڑنے سے پہلے اشارہ دیں"
+        },
+        {
+          "id": "slow",
+          "en": "Close the throttle, and use both brakes to slow down",
+          "ur": "ریس بند کریں، اور دونوں بریکیں لگا کر رفتار کم کریں"
+        },
+        {
+          "id": "down",
+          "en": "Pull the clutch, and press the gear pedal down to change down to first",
+          "ur": "کلچ دبائیں، اور گیئر پیڈل نیچے دبا کر پہلے گیئر پر آئیں"
+        },
+        {
+          "id": "stop_n",
+          "en": "Stop. Neutral is half a step up from first. Tap N",
+          "ur": "رک جائیں، نیوٹرل پہلے گیئر سے آدھا قدم اوپر ہے، این دبائیں"
+        },
+        {
+          "id": "off",
+          "en": "Turn the key off",
+          "ur": "چابی گھما کر بند کریں"
+        }
+      ],
+      "manual": [
+        {
+          "id": "belt",
+          "en": "Sit up straight, and fasten your seat belt",
+          "ur": "سیدھے بیٹھیں، اور سیٹ بیلٹ باندھیں"
+        },
+        {
+          "id": "mirrors",
+          "en": "Check your mirrors",
+          "ur": "شیشوں میں دیکھیں"
+        },
+        {
+          "id": "clutch_in",
+          "en": "Press the clutch pedal all the way down, with your left foot",
+          "ur": "بائیں پاؤں سے کلچ پورا نیچے دبائیں"
+        },
+        {
+          "id": "start",
+          "en": "Check the gear is in neutral, then turn the key to start the engine",
+          "ur": "دیکھیں کہ گیئر نیوٹرل میں ہے، پھر چابی گھما کر انجن اسٹارٹ کریں"
+        },
+        {
+          "id": "first",
+          "en": "Keep the clutch down, and move the gear lever to first",
+          "ur": "کلچ دبائے رکھیں، اور گیئر لیور کو پہلے گیئر میں ڈالیں"
+        },
+        {
+          "id": "indicate",
+          "en": "Show the right indicator, because you are pulling out",
+          "ur": "دایاں اشارہ دیں، کیونکہ آپ سڑک پر نکل رہے ہیں"
+        },
+        {
+          "id": "handbrake",
+          "en": "Look in the mirror, then release the handbrake",
+          "ur": "شیشے میں دیکھیں، پھر ہینڈ بریک چھوڑیں"
+        },
+        {
+          "id": "bite",
+          "en": "Press the accelerator a little, and slowly lift the clutch until the car starts to move",
+          "ur": "ایکسلریٹر تھوڑا سا دبائیں، اور کلچ آہستہ آہستہ اٹھائیں یہاں تک کہ گاڑی چلنے لگے"
+        },
+        {
+          "id": "clutch_up",
+          "en": "Now lift your foot off the clutch completely",
+          "ur": "اب کلچ سے پاؤں پوری طرح ہٹا لیں"
+        },
+        {
+          "id": "second",
+          "en": "At about 20, press the clutch, change to second, then lift the clutch",
+          "ur": "تقریباً بیس کی رفتار پر کلچ دبائیں، دوسرا گیئر لگائیں، پھر کلچ چھوڑیں"
+        },
+        {
+          "id": "third",
+          "en": "At about 35, change to third the same way",
+          "ur": "تقریباً پینتیس پر اسی طرح تیسرا گیئر لگائیں"
+        },
+        {
+          "id": "keep_left",
+          "en": "Keep to the left lane",
+          "ur": "بائیں لین میں رہیں"
+        },
+        {
+          "id": "slow",
+          "en": "Take your foot off the accelerator, and brake gently",
+          "ur": "ایکسلریٹر سے پاؤں ہٹائیں، اور آہستہ سے بریک لگائیں"
+        },
+        {
+          "id": "stop",
+          "en": "Press the clutch and the brake together, and stop",
+          "ur": "کلچ اور بریک ایک ساتھ دبائیں، اور رک جائیں"
+        },
+        {
+          "id": "park",
+          "en": "Put the gear in neutral, and pull up the handbrake",
+          "ur": "گیئر نیوٹرل میں کریں، اور ہینڈ بریک کھینچ لیں"
+        },
+        {
+          "id": "off",
+          "en": "Turn the key to switch off the engine",
+          "ur": "چابی گھما کر انجن بند کریں"
+        }
+      ],
+      "auto": [
+        {
+          "id": "belt",
+          "en": "Sit up straight, and fasten your seat belt",
+          "ur": "سیدھے بیٹھیں، اور سیٹ بیلٹ باندھیں"
+        },
+        {
+          "id": "brake_hold",
+          "en": "Press and hold the brake pedal with your right foot",
+          "ur": "دائیں پاؤں سے بریک دبا کر رکھیں"
+        },
+        {
+          "id": "start",
+          "en": "Keep pressing the brake, and turn the key to start the engine",
+          "ur": "بریک دبائے رکھیں، اور چابی گھما کر انجن اسٹارٹ کریں"
+        },
+        {
+          "id": "drive",
+          "en": "Keep pressing the brake, and move the gear lever from P to D",
+          "ur": "بریک دبائے رکھیں، اور گیئر لیور کو پی سے ڈی پر لائیں"
+        },
+        {
+          "id": "indicate",
+          "en": "Show the right indicator, because you are pulling out",
+          "ur": "دایاں اشارہ دیں، کیونکہ آپ سڑک پر نکل رہے ہیں"
+        },
+        {
+          "id": "handbrake",
+          "en": "Look in the mirror, then release the handbrake",
+          "ur": "شیشے میں دیکھیں، پھر ہینڈ بریک چھوڑیں"
+        },
+        {
+          "id": "creep",
+          "en": "Lift your foot off the brake. The car starts to move slowly by itself",
+          "ur": "بریک سے پاؤں ہٹائیں، گاڑی خود آہستہ آہستہ چلنے لگے گی"
+        },
+        {
+          "id": "accel",
+          "en": "Gently press the accelerator to go faster. The car changes gear by itself",
+          "ur": "رفتار بڑھانے کے لیے آہستہ سے ایکسلریٹر دبائیں، گاڑی خود گیئر بدلتی ہے"
+        },
+        {
+          "id": "keep_left",
+          "en": "Keep to the left lane",
+          "ur": "بائیں لین میں رہیں"
+        },
+        {
+          "id": "slow",
+          "en": "Take your foot off the accelerator, and brake gently",
+          "ur": "ایکسلریٹر سے پاؤں ہٹائیں، اور آہستہ سے بریک لگائیں"
+        },
+        {
+          "id": "stop",
+          "en": "Keep pressing the brake until the car stops",
+          "ur": "گاڑی رکنے تک بریک دبائے رکھیں"
+        },
+        {
+          "id": "park",
+          "en": "Keep the brake pressed, move the lever to P, and pull up the handbrake",
+          "ur": "بریک دبائے رکھیں، لیور کو پی پر لائیں، اور ہینڈ بریک کھینچ لیں"
+        },
+        {
+          "id": "off",
+          "en": "Turn the key to switch off the engine",
+          "ur": "چابی گھما کر انجن بند کریں"
+        }
+      ]
+    },
+    "msg": {
+      "step_done": {
+        "en": "Well done",
+        "ur": "شاباش"
+      },
+      "lesson_done": {
+        "en": "Well done, you finished the lesson. Now try driving to school",
+        "ur": "شاباش، سبق مکمل ہو گیا، اب اسکول تک جا کر دیکھیں"
+      },
+      "stall": {
+        "en": "The engine stopped. Press the clutch, put it in neutral, and start again",
+        "ur": "انجن بند ہو گیا، کلچ دبائیں، نیوٹرل میں کریں، اور دوبارہ اسٹارٹ کریں"
+      },
+      "stall_bike": {
+        "en": "The engine stopped. Let go of the clutch more slowly, with a little throttle",
+        "ur": "انجن بند ہو گیا، تھوڑی ریس کے ساتھ کلچ زیادہ آہستہ چھوڑیں"
+      },
+      "grind": {
+        "en": "Press the clutch before you change gear",
+        "ur": "گیئر بدلنے سے پہلے کلچ دبائیں"
+      },
+      "throttle_shift": {
+        "en": "Close the throttle when you change gear",
+        "ur": "گیئر بدلتے وقت ریس بند رکھیں"
+      },
+      "too_fast_rpm": {
+        "en": "The engine is working too hard. Change up a gear",
+        "ur": "انجن بہت تیز چل رہا ہے، اگلا گیئر لگائیں"
+      },
+      "too_slow_rpm": {
+        "en": "The engine is too slow for this gear. Change down",
+        "ur": "اس گیئر کے لیے انجن بہت آہستہ ہے، گیئر کم کریں"
+      },
+      "handbrake_on": {
+        "en": "The handbrake is still on. Release it",
+        "ur": "ہینڈ بریک ابھی لگی ہوئی ہے، اسے چھوڑیں"
+      },
+      "offroad": {
+        "en": "Keep on the road, on the left side",
+        "ur": "سڑک پر رہیں، بائیں طرف"
+      },
+      "wrong_side": {
+        "en": "Keep left. That side is for traffic coming towards you",
+        "ur": "بائیں رہیں، وہ طرف سامنے سے آنے والی گاڑیوں کی ہے"
+      },
+      "no_belt": {
+        "en": "Fasten your seat belt first",
+        "ur": "پہلے سیٹ بیلٹ باندھیں"
+      },
+      "no_helmet": {
+        "en": "Put on your helmet first",
+        "ur": "پہلے ہیلمٹ پہنیں"
+      },
+      "need_brake_p": {
+        "en": "Press the brake to move the gear lever",
+        "ur": "گیئر لیور ہلانے کے لیے بریک دبائیں"
+      },
+      "start_clutch": {
+        "en": "Press the clutch before you start the engine",
+        "ur": "انجن اسٹارٹ کرنے سے پہلے کلچ دبائیں"
+      },
+      "start_neutral": {
+        "en": "Put the gear in neutral before you start",
+        "ur": "اسٹارٹ کرنے سے پہلے گیئر نیوٹرل میں کریں"
+      },
+      "start_p": {
+        "en": "Put the lever in P and press the brake to start",
+        "ur": "اسٹارٹ کرنے کے لیے لیور پی پر رکھیں اور بریک دبائیں"
+      },
+      "no_engine": {
+        "en": "Start the engine first",
+        "ur": "پہلے انجن اسٹارٹ کریں"
+      },
+      "no_key": {
+        "en": "Turn the key on first",
+        "ur": "پہلے چابی آن کریں"
+      },
+      "neutral_go": {
+        "en": "You are in neutral. Put it in first gear to move",
+        "ur": "آپ نیوٹرل میں ہیں، چلنے کے لیے پہلا گیئر لگائیں"
+      },
+      "fell": {
+        "en": "Oops, you fell. Pedal a bit faster, and turn the handle the way the cycle leans",
+        "ur": "اوہ، آپ گر گئے، تھوڑا تیز پیڈل چلائیں، اور ہینڈل اسی طرف موڑیں جدھر سائیکل جھکے"
+      },
+      "red": {
+        "en": "Red light. Stop before the white line",
+        "ur": "لال بتی ہے، سفید لکیر سے پہلے رک جائیں"
+      },
+      "green": {
+        "en": "Green light. You can go",
+        "ur": "ہری بتی ہو گئی، اب چلیں"
+      },
+      "ran_red": {
+        "en": "Oops, we must always stop at a red light",
+        "ur": "اوہ، لال بتی پر ہمیشہ رکنا ہوتا ہے"
+      },
+      "zebra": {
+        "en": "Someone is crossing. Stop and let them cross",
+        "ur": "کوئی سڑک پار کر رہا ہے، رکیں اور انہیں گزرنے دیں"
+      },
+      "ran_zebra": {
+        "en": "Oops, always stop for people crossing the road",
+        "ur": "اوہ، سڑک پار کرنے والوں کے لیے ہمیشہ رکیں"
+      },
+      "crossed": {
+        "en": "Thank you for waiting. Now you can go",
+        "ur": "انتظار کرنے کا شکریہ، اب چلیں"
+      },
+      "bump_ahead": {
+        "en": "Speed breaker ahead. Slow down",
+        "ur": "آگے اسپیڈ بریکر ہے، رفتار کم کریں"
+      },
+      "bump_hard": {
+        "en": "Too fast over the speed breaker. Always slow down for it",
+        "ur": "اسپیڈ بریکر پر رفتار بہت تیز تھی، اس پر ہمیشہ آہستہ چلیں"
+      },
+      "bump_good": {
+        "en": "Nice and slow over the speed breaker",
+        "ur": "اسپیڈ بریکر پر بالکل ٹھیک آہستہ گزرے"
+      },
+      "arrived": {
+        "en": "Well done, you reached school safely",
+        "ur": "شاباش، آپ بحفاظت اسکول پہنچ گئے"
+      },
+      "drive_start": {
+        "en": "Get ready, then drive to school. Follow the road signs",
+        "ur": "تیار ہو جائیں، پھر اسکول تک جائیں، سڑک کے اشاروں پر عمل کریں"
+      },
+      "race_ready": {
+        "en": "Get ready to race. When the light turns green, go",
+        "ur": "ریس کے لیے تیار ہو جائیں، بتی ہری ہوتے ہی چلیں"
+      },
+      "race_go": {
+        "en": "Go",
+        "ur": "چلیں"
+      },
+      "race_won": {
+        "en": "You won the race. Well done",
+        "ur": "آپ ریس جیت گئے، شاباش"
+      },
+      "race_done": {
+        "en": "You finished the race. Try again to come first",
+        "ur": "آپ نے ریس مکمل کر لی، پہلے نمبر پر آنے کے لیے دوبارہ کوشش کریں"
+      },
+      "bumped": {
+        "en": "Careful, keep a safe distance from other vehicles",
+        "ur": "دھیان رکھیں، دوسری گاڑیوں سے فاصلہ رکھیں"
+      },
+      "next": {
+        "en": "Next",
+        "ur": "اگلا"
+      }
+    },
+    "ctl": {
+      "helmet": {
+        "en": "Helmet",
+        "ur": "ہیلمٹ"
+      },
+      "belt": {
+        "en": "Seat belt",
+        "ur": "سیٹ بیلٹ"
+      },
+      "key": {
+        "en": "Key",
+        "ur": "چابی"
+      },
+      "kick": {
+        "en": "Kick",
+        "ur": "کک"
+      },
+      "mirrors": {
+        "en": "Mirrors",
+        "ur": "شیشے"
+      },
+      "handbrake": {
+        "en": "Handbrake",
+        "ur": "ہینڈ بریک"
+      },
+      "horn": {
+        "en": "Horn",
+        "ur": "ہارن"
+      },
+      "bell": {
+        "en": "Bell",
+        "ur": "گھنٹی"
+      },
+      "brake": {
+        "en": "Brake",
+        "ur": "بریک"
+      },
+      "accel": {
+        "en": "Accelerator",
+        "ur": "ایکسلریٹر"
+      },
+      "throttle": {
+        "en": "Throttle",
+        "ur": "ریس"
+      },
+      "clutch": {
+        "en": "Clutch",
+        "ur": "کلچ"
+      },
+      "pedal_l": {
+        "en": "Left pedal",
+        "ur": "بایاں پیڈل"
+      },
+      "pedal_r": {
+        "en": "Right pedal",
+        "ur": "دایاں پیڈل"
+      },
+      "foot": {
+        "en": "Foot down",
+        "ur": "پاؤں نیچے"
+      },
+      "gear_down": {
+        "en": "Gear pedal down",
+        "ur": "گیئر نیچے"
+      },
+      "gear_up": {
+        "en": "Gear pedal up",
+        "ur": "گیئر اوپر"
+      },
+      "heel": {
+        "en": "Heel back",
+        "ur": "ایڑی سے"
+      },
+      "steer": {
+        "en": "Steering",
+        "ur": "اسٹیئرنگ"
+      },
+      "indicator": {
+        "en": "Indicator",
+        "ur": "اشارہ"
+      },
+      "gear": {
+        "en": "Gear",
+        "ur": "گیئر"
+      },
+      "speed": {
+        "en": "Speed",
+        "ur": "رفتار"
+      },
+      "balance": {
+        "en": "Balance",
+        "ur": "توازن"
+      },
+      "lesson_step": {
+        "en": "Step",
+        "ur": "قدم"
+      }
+    }
+  },
+  "swim": {
+    "steps": [
+      {
+        "id": "grownup",
+        "en": "Always swim with a grown-up watching. Tap the grown-up",
+        "ur": "ہمیشہ کسی بڑے کی نگرانی میں تیریں، بڑے کو چھوئیں"
+      },
+      {
+        "id": "bubbles",
+        "en": "Hold the side, put your face in the water, and blow bubbles. Tap Bubbles three times",
+        "ur": "کنارہ پکڑیں، چہرہ پانی میں ڈالیں، اور بلبلے بنائیں، بلبلے کا بٹن تین بار دبائیں"
+      },
+      {
+        "id": "float",
+        "en": "Float like a star. Hold Float, and stay still",
+        "ur": "ستارے کی طرح تیریں، فلوٹ دبائے رکھیں، اور ساکت رہیں"
+      },
+      {
+        "id": "kick",
+        "en": "Kick your legs, straight and quick. Tap Kick again and again",
+        "ur": "ٹانگیں سیدھی اور تیزی سے چلائیں، کک بار بار دبائیں"
+      },
+      {
+        "id": "arms",
+        "en": "Pull the water with one arm, then the other",
+        "ur": "ایک بازو سے پانی کھینچیں، پھر دوسرے سے"
+      },
+      {
+        "id": "breathe",
+        "en": "Turn your head to the side to breathe in, then blow out in the water",
+        "ur": "سانس لینے کے لیے سر ایک طرف موڑیں، پھر پانی میں سانس باہر نکالیں"
+      },
+      {
+        "id": "swim",
+        "en": "Now swim to the other side: kick, pull, and breathe",
+        "ur": "اب دوسرے کنارے تک تیریں، ٹانگیں چلائیں، بازو کھینچیں، اور سانس لیں"
+      }
+    ],
+    "btn": {
+      "bubbles": {
+        "en": "Bubbles",
+        "ur": "بلبلے"
+      },
+      "float": {
+        "en": "Float",
+        "ur": "فلوٹ"
+      },
+      "kick": {
+        "en": "Kick",
+        "ur": "کک"
+      },
+      "arm_l": {
+        "en": "Left arm",
+        "ur": "بایاں بازو"
+      },
+      "arm_r": {
+        "en": "Right arm",
+        "ur": "دایاں بازو"
+      },
+      "breathe": {
+        "en": "Breathe",
+        "ur": "سانس"
+      }
+    },
+    "sinking": {
+      "en": "You are sinking. Kick your legs",
+      "ur": "آپ ڈوب رہے ہیں، ٹانگیں چلائیں"
+    },
+    "need_air": {
+      "en": "You need air. Turn your head and breathe",
+      "ur": "آپ کو ہوا چاہیے، سر موڑ کر سانس لیں"
+    },
+    "done": {
+      "en": "Well done, you swam to the other side",
+      "ur": "شاباش، آپ تیر کر دوسرے کنارے پہنچ گئے"
+    },
+    "safety": {
+      "en": "Never go into the water alone. Always swim with a grown-up",
+      "ur": "کبھی اکیلے پانی میں نہ جائیں، ہمیشہ کسی بڑے کے ساتھ تیریں"
+    }
+  }
+}

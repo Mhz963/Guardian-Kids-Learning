@@ -10,7 +10,7 @@ import Scene from '../ui/Scene'
 
 const AREAS: [string, string][] = [
   ['abc', 'English letters'], ['qaida', 'Urdu letters'], ['trace', 'Tracing'], ['song', 'Songs'], ['story', 'Stories'],
-  ['game', 'Games'], ['world', 'My World'], ['habit', 'Good habits'], ['dua', 'Duas'], ['colouring', 'Colouring'],
+  ['game', 'Games'], ['world', 'My World'], ['habit', 'Good habits'], ['life', 'Life skills'], ['dua', 'Duas'], ['colouring', 'Colouring'],
 ]
 
 export default function Parents() {

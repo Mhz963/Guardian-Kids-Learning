@@ -33,7 +33,7 @@ function Tabs<T extends string>({ tabs, value, onPick }: { tabs: [T, string, str
     <div className="row" style={{ justifyContent: 'center', marginBottom: 14 }}>
       {tabs.map(([id, en, ur]) => (
         <button key={id} className={`pill ${value === id ? 'on' : ''}`} onClick={() => { sfx('tap'); onPick(id); sayBi({ en, ur }, settings.lang) }}>
-          {en} <span className="ur" style={{ fontSize: 15 }}>{ur}</span>
+          {settings.lang !== 'ur' && en} {settings.lang !== 'en' && <span className="ur" style={{ fontSize: settings.lang === 'ur' ? 19 : 15 }}>{ur}</span>}
         </button>
       ))}
     </div>

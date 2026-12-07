@@ -32,7 +32,17 @@ export default function PoemPlayer() {
           <span style={{ fontSize: p.title_ur ? 17 : 'clamp(22px, 5vw, 30px)', fontWeight: 800, opacity: p.title_ur ? .75 : 1 }}>{p.title_en}</span>
         </div>
         <div className="card" style={{ width: 'min(96vw, 900px)', padding: 8 }}>
-          {online ? (
+          {online && p.embed === false ? (
+            // the channel only lets this video play on YouTube itself
+            <div className="center" style={{ aspectRatio: '16 / 9', gap: 10, padding: 16 }}>
+              <Noor mood="wave" size={130} />
+              <span style={{ fontSize: 20, fontWeight: 800, textAlign: 'center' }}>This video plays on YouTube</span>
+              <span className="ur" style={{ fontSize: 21 }}>یہ ویڈیو یوٹیوب پر چلے گی</span>
+              <a className="btn" href={`https://www.youtube.com/watch?v=${p.video_id}`} target="_blank" rel="noopener noreferrer" onClick={() => sfx('tap')}>
+                Watch on YouTube <span className="ur" style={{ fontSize: 17 }}>یوٹیوب پر دیکھیں</span>
+              </a>
+            </div>
+          ) : online ? (
             <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', borderRadius: 14, overflow: 'hidden', background: '#000' }}>
               <iframe key={p.video_id} title={p.video_title}
                 src={`https://www.youtube-nocookie.com/embed/${p.video_id}?rel=0&modestbranding=1&playsinline=1&autoplay=1`}

@@ -120,7 +120,7 @@ function TapTask({ onDone }: { onDone: () => void }) {
   const [x, y] = SPOTS[n % SPOTS.length]
   return (
     <>
-      <div style={{ position: 'absolute', top: 10, right: 16, fontSize: 26, fontWeight: 800 }}>{n} / 3</div>
+      <div style={{ position: 'absolute', top: 10, insetInlineEnd: 16, fontSize: 26, fontWeight: 800 }}>{n} / 3</div>
       {n < 3 && (
         <button key={n} className="pop-in" aria-label="star" onPointerDown={() => { sfx('pop'); const k = n + 1; setN(k); if (k === 3) onDone() }}
           style={{ position: 'absolute', left: `${x}%`, top: `${y}%`, transform: 'translate(-50%,-50%)', background: 'none', border: 0, cursor: 'pointer' }}>

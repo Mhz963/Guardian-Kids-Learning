@@ -41,6 +41,7 @@ const MoneyScreen = lazy(() => Everyday().then(m => ({ default: m.MoneyScreen })
 const UrduReading = lazy(() => import('./screens/UrduReading'))
 const Computers = lazy(() => import('./screens/Computers'))
 const Habits = lazy(() => import('./screens/Habits'))
+const LifeSkills = lazy(() => import('./screens/LifeSkills'))
 const Islamic = lazy(() => import('./screens/Islamic'))
 const Stickers = lazy(() => import('./screens/Stickers'))
 const Certificate = lazy(() => import('./screens/Stickers').then(m => ({ default: m.Certificate })))
@@ -109,6 +110,8 @@ function Guarded() {
         <Route path="/urdu-reading" element={<UrduReading />} />
         <Route path="/computers" element={<Computers />} />
         <Route path="/habits" element={<Habits />} />
+        <Route path="/life-skills" element={<LifeSkills />} />
+        <Route path="/life-skills/:id" element={<LifeSkills />} />
         <Route path="/islamic" element={<Islamic />} />
         <Route path="/stickers" element={<Stickers />} />
         <Route path="/certificate/:id" element={<Certificate />} />

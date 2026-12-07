@@ -1,3 +1,4 @@
+import LIFE from './data/lifeskills.json'
 import { EVERYDAY, HABITS, ISLAMIC, PHONICS, POEMS, QURAN, SONGS, STORIES, TECH_CATS, URDU_READING, WORLD } from './data'
 
 /* Each section has a sticker page: one sticker per thing the child has done there.
@@ -20,6 +21,7 @@ export function sections(): Section[] {
     { id: 'habits', en: 'Good Habits', ur: 'اچھی عادتیں', art: 'toothbrush', color: '#8FDCC2', items: HABITS.map(h => ({ key: `habit:${h.id}`, art: h.art ?? h.steps[0]?.art, label: h.en })) },
     { id: 'duas', en: 'Duas', ur: 'دعائیں', art: 'mosque', color: '#BFE8C8', islamic: true, items: ISLAMIC.duas.map(d => ({ key: `dua:${d.id}`, art: d.art, label: d.title_en })) },
     { id: 'surahs', en: 'Surahs', ur: 'سورتیں', art: 'rehal', color: '#CDEBD5', islamic: true, items: QURAN.surahs.map(s => ({ key: `quran:${s.n}`, art: 'rehal', label: s.name_en })) },
+    { id: 'life', en: 'Life Skills', ur: 'روزمرہ کی مہارتیں', art: 'shoe', color: '#FFD9A8', items: LIFE.activities.map(a => ({ key: `life:${a.id}`, art: a.art, label: a.en })) },
     { id: 'computers', en: 'Computers', ur: 'کمپیوٹر', art: 'it_laptop', color: '#BFE3F7', items: TECH_CATS.map(c => ({ key: `tech:${c.id}`, art: c.art, label: c.en })) },
     { id: 'urdu_reading', en: 'Urdu Reading', ur: 'اردو پڑھنا', art: 'urdu_book', color: '#FFD9A8', items: [...URDU_READING.words.map(w => ({ key: `uread:${w.id}`, art: w.art, label: w.ur })), ...URDU_READING.sentences.map(s => ({ key: `usent:${s.id}`, art: s.art, label: s.ur }))] },
     { id: 'time', en: 'Time and Days', ur: 'وقت اور دن', art: 'clock', color: '#C9E4F6', items: [

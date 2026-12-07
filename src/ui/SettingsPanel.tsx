@@ -21,7 +21,7 @@ export default function SettingsPanel() {
   )
   const vol = settings.musicVol ?? 0.22
   return (
-    <div style={{ width: '100%', textAlign: 'left' }}>
+    <div style={{ width: '100%', textAlign: 'start' }}>
       {row('Background music', 'پس منظر کی دھن', onOff(settings.music, () => set({ music: !settings.music })))}
       {settings.music && row('Music loudness', 'دھن کی آواز', ([[0.1, 'Quiet'], [0.22, 'Medium'], [0.4, 'Loud']] as const).map(([v, l]) =>
         <button key={l} className={`pill ${Math.abs(vol - v) < 0.01 ? 'on' : ''}`} onClick={() => set({ musicVol: v })}>{l}</button>))}

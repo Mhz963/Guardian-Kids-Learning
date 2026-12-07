@@ -61,7 +61,7 @@ export default function ProfileForm({ initial, onDone, onCancel }: { initial?: P
   }
 
   return (
-    <div className="card pop-in" style={{ width: '100%', maxWidth: 680, display: 'grid', gap: 16, textAlign: 'left' }}>
+    <div className="card pop-in" style={{ width: '100%', maxWidth: 680, display: 'grid', gap: 16, textAlign: 'start' }}>
       <div className="row" style={{ flexWrap: 'nowrap', gap: 14 }}>
         <div style={{ background: color, borderRadius: 28, border: '4px solid #2B3550', padding: 6, flexShrink: 0 }}>
           <Avatar p={{ avatar, photo }} size={96} />

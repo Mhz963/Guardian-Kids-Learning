@@ -47,7 +47,7 @@ export type Islamic = {
 }
 export type StoryPage = { en: string; ur: string; bg: string; art: string[]; moves?: string[]; noor?: boolean }
 /** A rhyme or poem played from its YouTube video (the channel is always credited). */
-export type Poem = { id: string; n: number; lang: 'en' | 'ur'; title_en: string; title_ur?: string; art: string; color: string; video_id: string; channel: string; video_title: string }
+export type Poem = { id: string; n: number; lang: 'en' | 'ur'; title_en: string; title_ur?: string; art: string; color: string; video_id: string; channel: string; video_title: string; embed?: boolean }
 export type Story = {
   id: string; title_en: string; title_ur: string; age: string; color: string; cover_art?: string
   moral_en: string; moral_ur: string; pages: StoryPage[]

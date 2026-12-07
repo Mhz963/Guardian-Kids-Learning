@@ -83,10 +83,10 @@ export function BanknoteViewer({ currency }: { currency: string }) {
               // a note on an upright phone: turn it sideways so it fills the screen
               ? { width: 'calc(100vh - 150px)', maxWidth: 'none', maxHeight: '94vw', objectFit: 'contain', borderRadius: 10, transform: 'rotate(90deg)' }
               : { maxWidth: '100%', maxHeight: '100%', width: n.kind === 'note' ? '100%' : 'auto', height: n.kind === 'note' ? 'auto' : 'min(86vw, 80vh)', objectFit: 'contain', borderRadius: n.kind === 'coin' ? '50%' : 10, touchAction: 'pinch-zoom' }} />
-          <button className="btn white" onClick={e => { e.stopPropagation(); setFull(false) }} aria-label="Close" style={{ position: 'absolute', top: 10, right: 10, padding: '8px 16px' }}>Close</button>
-          <button className="btn white" onClick={e => { e.stopPropagation(); go(-1) }} aria-label="Previous" style={{ position: 'absolute', left: 10, bottom: 12, padding: '10px 14px' }}><Icon.back /></button>
+          <button className="btn white" onClick={e => { e.stopPropagation(); setFull(false) }} aria-label="Close" style={{ position: 'absolute', top: 10, insetInlineEnd: 10, padding: '8px 16px' }}>Close</button>
+          <button className="btn white" onClick={e => { e.stopPropagation(); go(-1) }} aria-label="Previous" style={{ position: 'absolute', insetInlineStart: 10, bottom: 12, padding: '10px 14px' }}><Icon.back /></button>
           <span style={{ position: 'absolute', bottom: 22, left: 0, right: 0, textAlign: 'center', color: '#fff', fontWeight: 900, fontSize: 20, pointerEvents: 'none' }}>{title}</span>
-          <button className="btn" onClick={e => { e.stopPropagation(); go(1) }} aria-label="Next" style={{ position: 'absolute', right: 10, bottom: 12, padding: '10px 14px' }}><Icon.next /></button>
+          <button className="btn" onClick={e => { e.stopPropagation(); go(1) }} aria-label="Next" style={{ position: 'absolute', insetInlineEnd: 10, bottom: 12, padding: '10px 14px' }}><Icon.next /></button>
         </div>
       ), document.body)}
     </div>

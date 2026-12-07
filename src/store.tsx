@@ -103,6 +103,9 @@ export function StoreProvider({ children, stickerPool }: { children: ReactNode; 
     const s = state.settings
     configureAudio({ sound: s.sound, music: s.music, voice: s.voice, rate: s.speechRate, lang: s.lang, musicVol: s.musicVol ?? 0.22 })
     document.documentElement.classList.toggle('calm', !!s.calm)
+    // Urdu reads from right to left, so in Urdu mode the whole app (rows, grids, lists of days and months) starts from the right
+    document.documentElement.dir = s.lang === 'ur' ? 'rtl' : 'ltr'
+    document.documentElement.lang = s.lang === 'ur' ? 'ur' : 'en'
   }, [state.settings])
 
   const profile = state.profiles.find(p => p.id === state.current) ?? null
