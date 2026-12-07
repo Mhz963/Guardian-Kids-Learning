@@ -1,3 +1,4 @@
+import { Capacitor } from '@capacitor/core'
 import { VOICE_MAP } from './data'
 
 const BASE = import.meta.env.BASE_URL || './'
@@ -174,8 +175,9 @@ export function playRecording(src: string, maxSec?: number, startSec?: number, f
   stopVoice()
   const my = ++token
   setSpeaking(true)
+  const local = keptRecitation(src)
   return new Promise<boolean>(resolve => {
-    const a = new Audio(src)
+    const a = new Audio()
     current = a
     let done = false
     const end = (ok: boolean) => { if (done) return; done = true; if (my === token) setSpeaking(false); resolve(ok) }
@@ -187,12 +189,33 @@ export function playRecording(src: string, maxSec?: number, startSec?: number, f
         if (left <= 0) { a.pause(); end(true) }
       }
     }
-    if (startSec) a.currentTime = startSec
     a.onended = () => end(true)
     a.onerror = () => end(false)
     a.onpause = () => { if (!a.ended) end(false) }
-    a.play().catch(() => end(false))
+    void local.then(file => {
+      if (done || my !== token) return end(false)
+      a.src = file ?? src
+      if (file) a.addEventListener('emptied', () => URL.revokeObjectURL(file), { once: true })
+      if (startSec) a.currentTime = startSec
+      a.play().catch(() => end(false))
+    })
   })
+}
+
+/* In the Android and iOS apps there is no service worker, so Qari recitation streamed from EveryAyah is kept here
+ * instead: the file is stored exactly as downloaded after its first play, and played from the phone after that,
+ * so it works offline like the website. Returns a local URL when the verse is already kept. */
+const RECITATION_CACHE = 'quran-recitation'
+async function keptRecitation(src: string): Promise<string | undefined> {
+  if (!Capacitor.isNativePlatform() || !src.startsWith('https://everyayah.com/') || typeof caches === 'undefined') return undefined
+  try {
+    const cache = await caches.open(RECITATION_CACHE)
+    const hit = await cache.match(src)
+    if (hit) return URL.createObjectURL(await hit.blob())
+    // not kept yet: play straight from the internet now, and keep a copy in the background for next time
+    void fetch(src).then(r => (r.ok ? cache.put(src, r) : undefined)).catch(() => {})
+  } catch { /* storage not available: just stream */ }
+  return undefined
 }
 
 /** Says an item in the parent's chosen language mode. */

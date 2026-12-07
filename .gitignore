@@ -29,3 +29,6 @@ dist-ssr
 .vercel
 *.jks
 *.keystore
+
+# Android release builds (uploaded to Play by hand)
+release/

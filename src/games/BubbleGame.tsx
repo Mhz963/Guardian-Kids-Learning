@@ -70,7 +70,7 @@ export default function BubbleGame() {
           <span className={modeLocked === 'ur' ? 'ur' : ''} style={{ fontSize: 54, fontWeight: 800, lineHeight: modeLocked === 'ur' ? 1.6 : 1 }}>{target.label}</span>
         </button>
       </div>
-      <div style={{ position: 'fixed', inset: '170px 0 0 0', zIndex: 2, overflow: 'hidden' }}>
+      <div style={{ position: 'fixed', inset: 'calc(170px + var(--sat)) 0 0 0', zIndex: 2, overflow: 'hidden' }}>
         {bubbles.map(b => (
           <button key={b.id} onPointerDown={() => pop(b)} className="bubble" style={{ left: `${b.x}%`, animationDuration: `${b.dur}s` }}>
             <span className={`bubble-skin ${popped.includes(b.id) ? 'popped' : ''}`} style={{ background: `radial-gradient(circle at 30% 30%, #ffffffcc, ${b.color}cc 60%, ${b.color})` }}>

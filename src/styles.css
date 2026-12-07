@@ -40,16 +40,24 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
 .ur { font-family: var(--ur); direction: rtl; line-height: 2.1; }
 .en { font-family: var(--en); }
 
+/* phone status bar and gesture bar: the app runs edge to edge, so fixed bars keep clear of them.
+ * Capacitor sets --safe-area-inset-*; in a browser env() gives the same values (0 on a desktop). */
+:root {
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --sal: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+  --sar: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+}
 .app { position: relative; min-height: 100%; overflow-x: hidden; overflow-x: clip; }
 
 /* ---------- page shell ---------- */
-.page { position: relative; min-height: 100dvh; padding: 88px 20px 40px; }
+.page { position: relative; min-height: 100dvh; padding: calc(88px + var(--sat)) calc(20px + var(--sar)) calc(40px + var(--sab)) calc(20px + var(--sal)); }
 .page-inner { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
 
 .topbar {
-  position: fixed; inset: 0 0 auto 0; z-index: 30; height: 76px;
+  position: fixed; inset: 0 0 auto 0; z-index: 30; height: calc(76px + var(--sat));
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 10px 16px calc(10px) 16px;
+  padding: calc(10px + var(--sat)) calc(16px + var(--sar)) 10px calc(16px + var(--sal));
   pointer-events: none;
 }
 .topbar > * { pointer-events: auto; }
@@ -159,7 +167,7 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
 }
 
 /* ---------- overlays ---------- */
-.overlay { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 20px; background: rgba(27,42,74,.45); }
+.overlay { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: calc(20px + var(--sat)) 20px calc(20px + var(--sab)); background: rgba(27,42,74,.45); }
 .overlay .card { max-width: 520px; width: 100%; }
 
 .confetti { position: fixed; inset: 0; pointer-events: none; z-index: 70; overflow: hidden; }
@@ -185,13 +193,15 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
 
 /* small screens */
 @media (max-width: 560px) {
-  .page { padding: 82px 12px 30px; }
+  .page { padding: calc(82px + var(--sat)) calc(12px + var(--sar)) calc(30px + var(--sab)) calc(12px + var(--sal)); }
   .grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
   .tile { min-height: 130px; }
   .tile .art { width: 76px; height: 76px; }
   .tile .label { font-size: 19px; }
   .round-btn { width: 54px; height: 54px; }
-  .topbar-title { font-size: 21px; }
+  .topbar-title { font-size: 19px; min-width: 0; }
+  /* long titles wrap to two short lines instead of spilling out of the bar */
+  .topbar-title > span:not(.ur) { display: -webkit-inline-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; line-height: 1.05; padding: 2px 12px; }
   .topbar-title .ur { font-size: 16px; line-height: 1.7; }
   .topbar-title > span.ur { padding: 0 8px; }
 }
@@ -337,7 +347,7 @@ button:focus-visible { outline: 4px solid var(--sky-d); outline-offset: 3px; }
 @media (max-width: 760px) {
   .drive-main { grid-template-columns: 1fr; }
   /* on a phone the road stays pinned at the top while the controls scroll up under it */
-  .drive-view { justify-self: center; position: sticky; top: 74px; z-index: 5; }
+  .drive-view { justify-self: center; position: sticky; top: calc(74px + var(--sat)); z-index: 5; }
   .drive-road { height: 24vh; }
   .road-hud { display: inline; }
   .clutch-track { height: 92px; }

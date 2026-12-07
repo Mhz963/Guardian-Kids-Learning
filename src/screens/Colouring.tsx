@@ -314,7 +314,7 @@ function Canvas({ id, item, onBack }: { id: string; item: LibraryItem | null; on
           <button className="btn" onClick={done} disabled={!drawn} style={{ opacity: drawn ? 1 : .5 }}><Icon.check /> Done</button>
         </div>
       </div>
-      {note && <div className="pill on pop-in" role="status" style={{ position: 'fixed', bottom: 24, left: '50%', transform: 'translateX(-50%)', zIndex: 50 }}>{note}</div>}
+      {note && <div className="pill on pop-in" role="status" style={{ position: 'fixed', bottom: 'calc(24px + var(--sab))', left: '50%', transform: 'translateX(-50%)', zIndex: 50 }}>{note}</div>}
       {mixer && <Mixer onPick={addMine} onClose={() => setMixer(false)} />}
       <style>{`
         .colour-wrap { display: grid; gap: 14px; grid-template-columns: 1fr; justify-items: center; }

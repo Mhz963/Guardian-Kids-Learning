@@ -7,7 +7,10 @@ import '@fontsource/noto-naskh-arabic/500.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App'
+import { setupNative } from './native'
 import './styles.css'
+
+setupNative()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

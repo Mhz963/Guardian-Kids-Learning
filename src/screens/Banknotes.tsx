@@ -77,7 +77,7 @@ export function BanknoteViewer({ currency }: { currency: string }) {
 
       {full && createPortal((
         <div role="dialog" aria-label={title} {...sw} onClick={() => setFull(false)}
-          style={{ position: 'fixed', inset: 0, zIndex: 1000, background: 'rgba(10, 16, 32, .94)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '56px 8px 70px' }}>
+          style={{ position: 'fixed', inset: 0, zIndex: 1000, background: 'rgba(10, 16, 32, .94)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 'calc(56px + var(--sat)) 8px calc(70px + var(--sab))' }}>
           <img src={img} alt={title} onClick={e => e.stopPropagation()} draggable={false}
             style={turn
               // a note on an upright phone: turn it sideways so it fills the screen

@@ -3,11 +3,14 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 // Relative base so the same build runs on Vercel, from a file:// webview, or any sub path.
-export default defineConfig({
+// `vite build --mode native` makes the build for the Android and iOS apps: everything ships inside the app,
+// so the web service worker is left out.
+export default defineConfig(({ mode }) => ({
   base: './',
   plugins: [
     react(),
     VitePWA({
+      disable: mode === 'native',
       registerType: 'autoUpdate',
       injectRegister: 'auto',
       includeAssets: ['icon.svg'],
@@ -54,4 +57,4 @@ export default defineConfig({
     }),
   ],
   build: { chunkSizeWarningLimit: 2000 },
-})
+}))
