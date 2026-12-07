@@ -11,6 +11,7 @@ import Welcome from './screens/Welcome'
 import Home from './screens/Home'
 
 const Songs = lazy(() => import('./screens/Songs'))
+const Privacy = lazy(() => import('./screens/Privacy'))
 const SongPlayer = lazy(() => import('./screens/SongPlayer'))
 const Phonics = lazy(() => import('./screens/Phonics'))
 const Letter = lazy(() => import('./screens/Letter'))
@@ -71,8 +72,10 @@ function MusicDirector() {
 function Guarded() {
   const { profile, overLimit } = useStore()
   const loc = useLocation()
-  if (!profile && loc.pathname !== '/' && !loc.pathname.startsWith('/parents')) return <Navigate to="/" replace />
-  if (overLimit && !loc.pathname.startsWith('/parents')) return <RestScreen />
+  // the privacy policy is always reachable, with or without a child chosen and after screen time is up
+  const open = loc.pathname.startsWith('/parents') || loc.pathname === '/privacy'
+  if (!profile && loc.pathname !== '/' && !open) return <Navigate to="/" replace />
+  if (overLimit && !open) return <RestScreen />
   return (
     <ScreenGuard place={loc.pathname}>
     <Suspense fallback={<Loading />}>
@@ -116,6 +119,7 @@ function Guarded() {
         <Route path="/stickers" element={<Stickers />} />
         <Route path="/certificate/:id" element={<Certificate />} />
         <Route path="/parents" element={<Parents />} />
+        <Route path="/privacy" element={<Privacy />} />
         {import.meta.env.DEV && <Route path="/noor-lab" element={<NoorLab />} />}
         <Route path="*" element={<Navigate to="/home" replace />} />
       </Routes>

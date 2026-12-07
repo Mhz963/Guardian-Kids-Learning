@@ -67,7 +67,7 @@ export default function Welcome() {
         <button className="pill" style={{ marginTop: 10 }} onClick={() => setGate('parents')}>
           <span style={{ width: 26 }}><Icon.lock /></span> Parents
         </button>
-        <p style={{ margin: 0, opacity: .75, fontSize: 16 }}>Free, no ads, works offline. By Guardian Angel.</p>
+        <p style={{ margin: 0, opacity: .75, fontSize: 16 }}>Free, no ads, works offline. By Guardian Angel. <a href="#/privacy" style={{ color: 'inherit', fontWeight: 700 }}>Privacy</a></p>
       </main>
       {gate && (
         <ParentGate

@@ -90,6 +90,7 @@ function Dashboard() {
           <p style={{ margin: 0, fontSize: 16, opacity: .75 }}>
             Rhymes and poems play the original videos from their YouTube channels, which are named under each video, and need the internet. Animal sounds come from Wikimedia Commons under free licences. Money pictures are shown only for learning; their sources are listed in Credits. Recitation is by Sheikh Mahmoud Khalil Al-Husary from EveryAyah.com. All other music, art and songs are Guardian Kids originals.
           </p>
+          <div className="row"><button className="btn white" onClick={() => nav('/privacy')}>Privacy policy</button></div>
           <Credits />
           <div className="row">
             {!confirmReset
