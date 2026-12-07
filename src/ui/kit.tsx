@@ -21,10 +21,17 @@ type PageProps = {
 export function Page({ title, titleUr, bg = 'sky', back = -1, children, right, className = '' }: PageProps) {
   const nav = useNavigate()
   const { profile, settings } = useStore()
+  // once the page scrolls, the top bar gets a frosted glass backing so cards passing under it don't clash with the buttons
+  const [scrolled, setScrolled] = useState(false)
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > 6)
+    on(); window.addEventListener('scroll', on, { passive: true })
+    return () => window.removeEventListener('scroll', on)
+  }, [])
   return (
     <div className={`page ${className}`}>
       <Scene bg={bg} />
-      <header className="topbar">
+      <header className={`topbar ${scrolled ? 'scrolled' : ''}`}>
         <button className="round-btn" aria-label="Back" onClick={() => { stopVoice(); sfx('tap'); typeof back === 'number' ? nav(back) : nav(back) }}>
           <Icon.back />
         </button>

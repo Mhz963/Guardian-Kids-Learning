@@ -21,7 +21,8 @@ export default function Poems() {
           <button className={`pill ${lang === 'ur' ? 'on' : ''}`} onClick={() => { sfx('tap'); setLang('ur') }}>Urdu poems <span className="ur" style={{ fontSize: 15 }}>اردو نظمیں</span></button>
         </div>
       )}
-      <div className="grid">
+      {/* Urdu poems read from the right, like an Urdu book */}
+      <div className="grid" dir={lang === 'ur' ? 'rtl' : 'ltr'}>
         {list.map((p, k) => {
           const heard = (profile?.progress[`poem:${p.id}`] ?? 0) > 0
           return (
